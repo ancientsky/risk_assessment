@@ -1,0 +1,1747 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="epi-risk-agent 0.1.0">
+<title>中國新疆烏魯木齊 3 例中東呼吸症候群冠狀病毒感染症（MERS）：官方通報查證與我國快速風險評估</title>
+<style>/* ---------- tokens --------------------------------------------------- */
+:root {
+  color-scheme: light;
+  --page: #f9f9f7;
+  --surface: #fcfcfb;
+  --surface-2: #f2f1ed;
+  --ink: #0b0b0b;
+  --ink-2: #52514e;
+  --muted: #6b6a66;
+  --grid: #e1e0d9;
+  --axis: #c3c2b7;
+  --border: rgba(11, 11, 11, 0.12);
+  --accent: #2a78d6;
+  --accent-ink: #1c5cab;
+  --focus: #2a78d6;
+  /* status palette: level colours (always paired with icon + text) */
+  --lv-none: #898781;
+  --lv-vlow: #0ca30c;
+  --lv-low: #6aa84f;
+  --lv-mod: #fab219;
+  --lv-high: #ec835a;
+  --lv-vhigh: #d03b3b;
+  --lv-none-bg: #f2f1ed;
+  --lv-vlow-bg: #e3f4e3;
+  --lv-low-bg: #eef6dc;
+  --lv-mod-bg: #fdf1d3;
+  --lv-high-bg: #fde6d2;
+  --lv-vhigh-bg: #f5c6c6;
+  --lv-none-ink: #52514e;
+  --lv-vlow-ink: #0a5c0a;
+  --lv-low-ink: #3d6b1e;
+  --lv-mod-ink: #6b4a00;
+  --lv-high-ink: #8a3412;
+  --lv-vhigh-ink: #8f1f1f;
+  --ok: #006300;
+  --bad: #b02a2a;
+  --warn-bg: #fff6dc;
+  --warn-border: #e7b84a;
+  --err-bg: #fbe5e5;
+  --bar: #2a78d6;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) {
+    color-scheme: dark;
+    --page: #0d0d0d;
+    --surface: #1a1a19;
+    --surface-2: #232321;
+    --ink: #f0efec;
+    --ink-2: #c3c2b7;
+    --muted: #a3a29a;
+    --grid: #2c2c2a;
+    --axis: #383835;
+    --border: rgba(255, 255, 255, 0.12);
+    --accent: #3987e5;
+    --accent-ink: #86b6ef;
+    --focus: #86b6ef;
+    --lv-none-bg: #232321;
+    --lv-vlow-bg: #15301a;
+    --lv-none-ink: #c3c2b7;
+    --lv-vlow-ink: #9be09b;
+    --lv-low-bg: #26331a;
+    --lv-mod-bg: #3a2f10;
+    --lv-high-bg: #3d2614;
+    --lv-vhigh-bg: #521c1c;
+    --lv-low-ink: #c5e3a0;
+    --lv-mod-ink: #ffd77a;
+    --lv-high-ink: #f6b496;
+    --lv-vhigh-ink: #f3a3a3;
+    --ok: #0ca30c;
+    --bad: #e66767;
+    --warn-bg: #33290f;
+    --warn-border: #a7811f;
+    --err-bg: #3a1a1a;
+    --bar: #3987e5;
+    --shadow: none;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #0d0d0d;
+  --surface: #1a1a19;
+  --surface-2: #232321;
+  --ink: #f0efec;
+  --ink-2: #c3c2b7;
+  --muted: #a3a29a;
+  --grid: #2c2c2a;
+  --axis: #383835;
+  --border: rgba(255, 255, 255, 0.12);
+  --accent: #3987e5;
+  --accent-ink: #86b6ef;
+  --focus: #86b6ef;
+  --lv-none-bg: #232321;
+  --lv-vlow-bg: #15301a;
+  --lv-none-ink: #c3c2b7;
+  --lv-vlow-ink: #9be09b;
+  --lv-low-bg: #26331a;
+  --lv-mod-bg: #3a2f10;
+  --lv-high-bg: #3d2614;
+  --lv-vhigh-bg: #521c1c;
+  --lv-low-ink: #c5e3a0;
+  --lv-mod-ink: #ffd77a;
+  --lv-high-ink: #f6b496;
+  --lv-vhigh-ink: #f3a3a3;
+  --ok: #0ca30c;
+  --bad: #e66767;
+  --warn-bg: #33290f;
+  --warn-border: #a7811f;
+  --err-bg: #3a1a1a;
+  --bar: #3987e5;
+  --shadow: none;
+}
+
+/* ---------- base ------------------------------------------------------ */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, "Segoe UI", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+a { color: var(--accent-ink); }
+a:hover { text-decoration-thickness: 2px; }
+[id] { scroll-margin-top: 72px; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 3px; }
+h1, h2, h3, h4 { line-height: 1.35; }
+h2 { font-size: 1.35rem; margin: 0 0 0.9rem; display: flex; align-items: center; gap: 0.5rem; }
+h3 { font-size: 1.1rem; margin: 1.4rem 0 0.6rem; }
+h4 { font-size: 1rem; margin: 0.8rem 0 0.4rem; }
+p { margin: 0.4rem 0 0.7rem; }
+ul, ol { padding-left: 1.3rem; margin: 0.3rem 0 0.8rem; }
+code { font-size: 0.82em; background: var(--surface-2); padding: 0 0.3em; border-radius: 4px; margin-left: 0.4em; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 16px; }
+.muted { color: var(--muted); }
+.small { font-size: 0.86rem; }
+.strong { font-weight: 600; }
+.label { font-size: 0.8rem; color: var(--muted); letter-spacing: 0.02em; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.skip { position: absolute; left: -999px; top: 0; background: var(--surface); padding: 0.5rem 1rem; z-index: 10; }
+.skip:focus { left: 8px; top: 8px; }
+.ic { width: 1em; height: 1em; flex: none; vertical-align: -0.12em; }
+
+/* ---------- header ---------------------------------------------------- */
+.topbar { background: var(--surface); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 5; }
+.topbar-inner { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; min-height: 52px; flex-wrap: wrap; }
+.brand { font-weight: 700; }
+.brand-sub { font-weight: 500; font-size: 0.78rem; margin-left: 0.6rem; padding: 0.05rem 0.5rem; border: 1px solid var(--warn-border); background: var(--warn-bg); border-radius: 999px; }
+.toolbar { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.btn { font: inherit; font-size: 0.88rem; color: var(--ink); background: var(--surface-2); border: 1px solid var(--border); border-radius: 8px; padding: 0.35rem 0.8rem; cursor: pointer; min-height: 36px; }
+.btn:hover { border-color: var(--axis); }
+.disclaimer { display: flex; gap: 0.7rem; align-items: flex-start; background: var(--warn-bg); border: 1px solid var(--warn-border); border-radius: 10px; padding: 0.75rem 1rem; margin: 1rem 0; font-size: 0.92rem; }
+.disclaimer .ic { width: 1.4em; height: 1.4em; margin-top: 0.1em; }
+.toc ol { display: flex; flex-wrap: wrap; gap: 0.3rem 1.2rem; list-style: decimal inside; padding: 0; font-size: 0.9rem; }
+.report-title { font-size: 1.65rem; margin: 0.6rem 0 0.2rem; }
+.meta-line { color: var(--ink-2); margin-top: 0; }
+
+/* ---------- cards ----------------------------------------------------- */
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 1.25rem 1.4rem; margin: 1.1rem 0; box-shadow: var(--shadow); }
+.secno { display: inline-grid; place-items: center; width: 1.7rem; height: 1.7rem; border-radius: 50%; background: var(--surface-2); border: 1px solid var(--border); font-size: 0.9rem; }
+
+/* ---------- level badges & chips ------------------------------------- */
+.lv { display: inline-flex; align-items: center; gap: 0.35em; font-weight: 700; padding: 0.05em 0.6em; border-radius: 999px; border: 1.5px solid; line-height: 1.6; white-space: nowrap; }
+.lv-none { color: var(--lv-none-ink); background: var(--lv-none-bg); border-color: var(--lv-none); border-style: dashed; }
+.lv-none .ic { color: var(--lv-none); }
+.lv-vlow { color: var(--lv-vlow-ink); background: var(--lv-vlow-bg); border-color: var(--lv-vlow); }
+.lv-vlow .ic { color: var(--lv-vlow); }
+.lv-low { color: var(--lv-low-ink); background: var(--lv-low-bg); border-color: var(--lv-low); }
+.lv-low .ic { color: var(--lv-low); }
+.lv-mod { color: var(--lv-mod-ink); background: var(--lv-mod-bg); border-color: var(--lv-mod); }
+.lv-mod .ic { color: var(--lv-mod); }
+.lv-high { color: var(--lv-high-ink); background: var(--lv-high-bg); border-color: var(--lv-high); }
+.lv-high .ic { color: var(--lv-high); }
+.lv-vhigh { color: var(--lv-vhigh-ink); background: var(--lv-vhigh-bg); border-color: var(--lv-vhigh); }
+.lv-vhigh .ic { color: var(--lv-vhigh); }
+.lv-na { color: var(--muted); border-color: var(--axis); }
+.lv-lg { font-size: 1.1rem; }
+.lv-xl { font-size: 2.6rem; padding: 0.05em 0.5em; border-width: 3px; }
+.chip { display: inline-block; font-size: 0.78rem; padding: 0 0.5em; border-radius: 6px; background: var(--surface-2); border: 1px solid var(--border); color: var(--ink-2); margin-left: 0.25em; white-space: nowrap; }
+.chip-uncited { background: var(--warn-bg); border-color: var(--warn-border); color: var(--ink); }
+.chip-err { background: var(--err-bg); border-color: var(--bad); color: var(--ink); }
+.cites { white-space: nowrap; }
+.cite { font-size: 0.78em; vertical-align: super; text-decoration: none; margin-left: 0.1em; }
+.vd { display: inline-flex; align-items: center; gap: 0.3em; font-size: 0.85rem; font-weight: 600; padding: 0.05em 0.55em; border-radius: 6px; border: 1.5px solid; white-space: nowrap; }
+.vd-ok { color: var(--lv-low-ink); background: var(--lv-low-bg); border-color: var(--lv-low); }
+.vd-partial { color: var(--lv-mod-ink); background: var(--lv-mod-bg); border-color: var(--lv-mod); }
+.vd-unk { color: var(--ink-2); background: var(--surface-2); border-color: var(--axis); border-style: dashed; }
+.vd-bad { color: var(--lv-vhigh-ink); background: var(--lv-vhigh-bg); border-color: var(--lv-vhigh); }
+.vd-old { color: var(--ink-2); background: var(--surface-2); border-color: var(--axis); }
+.legend-row { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.8rem 0; }
+.flag { display: flex; gap: 0.4rem; align-items: flex-start; padding: 0.45rem 0.65rem; border-radius: 8px; margin: 0.5rem 0; }
+.flag .ic { margin-top: 0.25em; }
+.flag-warn { background: var(--warn-bg); border: 1px solid var(--warn-border); }
+
+/* ---------- BLUF ------------------------------------------------------ */
+.bluf { border-width: 2px; }
+.bluf-grid { display: grid; grid-template-columns: minmax(240px, 320px) 1fr; gap: 1.5rem; }
+.bluf-level { border-right: 1px solid var(--grid); padding-right: 1.2rem; }
+.hero-level { margin: 0.3rem 0 0.6rem; }
+.bluf-level .sub { margin: 0.35rem 0; font-size: 0.92rem; }
+.lead { font-size: 1.05rem; }
+.findings li { margin-bottom: 0.35rem; }
+.bluf-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.8rem 1.2rem; margin-top: 1rem; padding-top: 0.9rem; border-top: 1px solid var(--grid); }
+.star { color: #c98500; margin-right: 0.25em; }
+.strata-hl ul { padding-left: 1rem; }
+
+/* ---------- decision -------------------------------------------------- */
+.options { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 0.9rem; }
+.option { border: 1px solid var(--border); border-radius: 12px; padding: 0.9rem 1rem; background: var(--surface); }
+.option header { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
+.option h3 { margin: 0; font-size: 1.02rem; flex: 1 1 auto; }
+.opt-id { font-weight: 700; color: var(--ink-2); }
+.option-rec { border: 2.5px solid var(--accent); background: color-mix(in srgb, var(--accent) 5%, var(--surface)); }
+.rec-tag { display: inline-flex; gap: 0.3em; align-items: center; font-size: 0.82rem; font-weight: 700; padding: 0.05em 0.55em; border-radius: 999px; background: var(--accent); color: #fff; }
+.proscons { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; font-size: 0.92rem; }
+.proscons h4 { margin: 0.3rem 0; font-size: 0.88rem; color: var(--ink-2); }
+.kv { display: flex; flex-wrap: wrap; gap: 0.3rem 1.2rem; margin: 0.5rem 0 0; font-size: 0.9rem; }
+.kv dt { display: inline; color: var(--muted); }
+.kv dt::after { content: "："; }
+.kv dd { display: inline; margin: 0; font-weight: 600; }
+.question { font-size: 1.02rem; }
+.dir { font-weight: 700; white-space: nowrap; }
+.dir-up { color: var(--bad); }
+.dir-down { color: var(--ok); }
+
+/* ---------- tables ---------------------------------------------------- */
+.table-wrap { width: 100%; }
+.tbl { width: 100%; border-collapse: collapse; font-size: 0.93rem; }
+.tbl th, .tbl td { border-bottom: 1px solid var(--grid); padding: 0.55rem 0.6rem; text-align: left; vertical-align: top; }
+.tbl thead th { font-size: 0.82rem; color: var(--ink-2); border-bottom: 1.5px solid var(--axis); background: var(--surface-2); }
+.tbl caption { text-align: left; font-weight: 600; padding: 0.3rem 0; }
+.tbl .num { text-align: right; font-variant-numeric: tabular-nums; }
+.tbl-kv th { width: 26%; color: var(--ink-2); font-weight: 600; }
+.risk-table th[scope="row"] { width: 17%; font-weight: 700; }
+.risk-table td.result { width: 21%; }
+.risk-table td ul { margin: 0; padding-left: 1rem; }
+.risk-table .defs { list-style: none; padding-left: 0; font-size: 0.88rem; }
+.risk-table .defs li { margin-bottom: 0.3rem; }
+.dash { list-style: none; padding-left: 0 !important; }
+.dash > li { position: relative; padding-left: 0.9rem; margin-bottom: 0.3rem; }
+.dash > li::before { content: "-"; position: absolute; left: 0; color: var(--muted); }
+.item-n { display: inline-grid; place-items: center; width: 1.5rem; height: 1.5rem; border-radius: 50%; background: var(--ink); color: var(--surface); font-size: 0.8rem; margin-right: 0.4rem; }
+.algpath { font-size: 0.8rem; color: var(--ink-2); background: var(--surface-2); border-radius: 6px; padding: 0.15rem 0.45rem; margin: 0.25rem 0; }
+.hairs-summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0.6rem 1.2rem; margin: 0.6rem 0 0.9rem; }
+.compact-line { font-size: 0.86rem; font-weight: 600; background: var(--surface-2); border: 1px solid var(--border); border-radius: 8px; padding: 0.3rem 0.5rem; margin: 0.2rem 0 0.4rem; }
+.who, .synthesis { margin-top: 1.6rem; padding-top: 0.6rem; border-top: 2px solid var(--grid); }
+.who-matrix { max-width: 560px; margin-top: 0.6rem; }
+.who-matrix .cell { height: 3.2rem; }
+.marker.static { display: inline-grid; place-items: center; cursor: default; font-size: 0.75rem; width: auto; min-width: 1.9rem; padding: 0 0.3rem; border-radius: 999px; }
+.row-group td { background: color-mix(in srgb, var(--surface-2) 60%, transparent); }
+.synth-kv { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 0.6rem 1.2rem; margin: 0.9rem 0; }
+.synth-kv dt { font-size: 0.82rem; color: var(--muted); }
+.synth-kv dd { margin: 0.2rem 0 0; }
+.synth-kv ul { margin: 0.2rem 0; padding-left: 1.1rem; font-size: 0.9rem; }
+.synth-note { background: var(--warn-bg); border: 1px solid var(--warn-border); border-radius: 10px; padding: 0.6rem 0.9rem; }
+.mrisk { margin-top: 0.3rem; padding-top: 0.3rem; border-top: 1px dashed var(--grid); }
+.strata { list-style: none; padding: 0; margin: 0.4rem 0; font-size: 0.86rem; }
+.strata li { margin: 0.2rem 0; }
+.overall-row { background: var(--surface-2); }
+.why summary { cursor: pointer; color: var(--accent-ink); }
+.ans { font-weight: 700; padding: 0 0.5em; border-radius: 6px; border: 1.5px solid var(--axis); white-space: nowrap; }
+.ans-y { border-color: var(--lv-high); background: var(--lv-high-bg); color: var(--lv-high-ink); }
+.ans-n { border-color: var(--lv-low); background: var(--lv-low-bg); color: var(--lv-low-ink); }
+.ans-u { border-style: dashed; }
+.ans-y::before { content: "● "; }
+.ans-n::before { content: "○ "; }
+.ans-u::before { content: "? "; }
+
+/* ---------- claims ---------------------------------------------------- */
+.newsbox { background: var(--surface-2); border-radius: 10px; padding: 0.8rem 1rem; }
+.cred { margin: 0.9rem 0; }
+.claims { list-style: none; padding: 0; }
+.claim { border: 1px solid var(--border); border-radius: 10px; margin: 0.5rem 0; background: var(--surface); }
+.claim summary { cursor: pointer; padding: 0.6rem 0.8rem; display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; list-style: none; }
+.claim summary::-webkit-details-marker { display: none; }
+.claim summary::before { content: "▸"; color: var(--muted); }
+.claim details[open] summary::before { content: "▾"; }
+.claim-id { font-weight: 700; color: var(--ink-2); }
+.claim-text { flex: 1 1 100%; }
+.claim-body { padding: 0 0.9rem 0.8rem; border-top: 1px solid var(--grid); }
+.evlist { list-style: none; padding: 0; }
+.ev { border-left: 3px solid var(--axis); padding: 0.3rem 0 0.3rem 0.7rem; margin: 0.5rem 0; }
+.ev-sup { border-left-color: var(--lv-low); }
+.ev-con { border-left-color: var(--lv-vhigh); }
+.stance { font-weight: 700; font-size: 0.82rem; margin-right: 0.3rem; }
+.ev blockquote { margin: 0.25rem 0 0; color: var(--ink-2); font-size: 0.92rem; }
+
+/* ---------- situation ------------------------------------------------- */
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 0.7rem; margin-bottom: 1rem; }
+.tile { border: 1px solid var(--border); border-radius: 12px; padding: 0.7rem 0.9rem; background: var(--surface); }
+.tile-label { font-size: 0.84rem; color: var(--ink-2); }
+.tile-value { font-size: 1.7rem; font-weight: 650; line-height: 1.3; margin: 0.15rem 0; }
+.tile-meta, .tile-note { font-size: 0.78rem; color: var(--muted); }
+.two-col { display: grid; grid-template-columns: 1.2fr 1fr; gap: 1.4rem; }
+.bullets li { margin-bottom: 0.35rem; }
+.timeline { list-style: none; padding: 0; border-left: 2px solid var(--axis); margin-left: 0.4rem; }
+.timeline li { position: relative; padding: 0 0 0.7rem 1rem; display: grid; grid-template-columns: 6.2rem 1fr; gap: 0.5rem; font-size: 0.92rem; }
+.timeline li::before { content: ""; position: absolute; left: -7px; top: 0.45rem; width: 12px; height: 12px; border-radius: 50%; background: var(--accent); border: 2px solid var(--surface); }
+.timeline time { font-variant-numeric: tabular-nums; color: var(--ink-2); font-weight: 600; }
+.tw-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 0.4rem 1.4rem; }
+.chart { margin: 1rem 0; }
+.chart figcaption { margin-bottom: 0.5rem; }
+.bars { display: grid; gap: 6px; }
+.bar-row { display: grid; grid-template-columns: minmax(5rem, 9rem) 1fr 4rem; align-items: center; gap: 0.5rem; padding: 2px 0; border-radius: 4px; }
+.bar-row:hover, .bar-row:focus { background: var(--surface-2); }
+.bar-label { font-size: 0.9rem; }
+.bar-track { height: 18px; }
+.bar { display: block; height: 100%; max-width: 100%; background: var(--bar); border-radius: 0 4px 4px 0; min-width: 2px; }
+.bar-val { font-variant-numeric: tabular-nums; font-size: 0.9rem; }
+.tableview summary { cursor: pointer; color: var(--accent-ink); font-size: 0.9rem; margin-top: 0.4rem; }
+.ts-chart svg { width: 100%; height: auto; display: block; }
+.tooltip { position: fixed; z-index: 20; pointer-events: none; background: var(--ink); color: var(--surface); padding: 0.3rem 0.6rem; border-radius: 6px; font-size: 0.85rem; max-width: 260px; }
+
+/* ---------- matrix ---------------------------------------------------- */
+.matrix-layout { display: grid; grid-template-columns: minmax(0, 520px) minmax(0, 1fr); gap: 1.2rem; align-items: start; }
+.matrix-wrap { position: relative; }
+.matrix .corner { font-size: 0.7rem; color: var(--muted); line-height: 1.3; vertical-align: bottom; }
+.matrix .corner span { display: block; }
+.matrix .corner span:first-child { text-align: right; }
+.matrix { border-collapse: separate; border-spacing: 2px; width: 100%; table-layout: fixed; }
+.matrix th { font-size: 0.78rem; color: var(--ink-2); font-weight: 600; text-align: center; padding: 2px; }
+.matrix thead td { width: 3.4rem; }
+.matrix th[scope="row"] { width: 3.4rem; }
+.matrix .ax { display: block; font-weight: 400; color: var(--muted); font-size: 0.72rem; }
+.cell { height: 4.4rem; border-radius: 4px; vertical-align: top; padding: 3px 4px; position: relative; }
+.cell-none { background: var(--lv-none-bg); }
+.cell-vlow { background: var(--lv-vlow-bg); }
+.cell-low { background: var(--lv-low-bg); }
+.cell-mod { background: var(--lv-mod-bg); }
+.cell-high { background: var(--lv-high-bg); background-image: repeating-linear-gradient(45deg, transparent 0 7px, color-mix(in srgb, var(--lv-high) 18%, transparent) 7px 8px); }
+.cell-vhigh { background: var(--lv-vhigh-bg); background-image: repeating-linear-gradient(135deg, transparent 0 5px, color-mix(in srgb, var(--lv-vhigh) 22%, transparent) 5px 6px); }
+.cell-lv { font-size: 0.72rem; color: var(--ink-2); font-weight: 600; }
+.markers { display: flex; flex-wrap: wrap; gap: 3px; margin-top: 2px; }
+.marker { font: inherit; font-size: 0.85rem; font-weight: 700; width: 1.9rem; height: 1.9rem; border-radius: 50%; border: 2px solid var(--surface); background: var(--ink); color: var(--surface); cursor: pointer; box-shadow: 0 0 0 1px var(--ink); }
+.marker:hover, .marker[aria-pressed="true"] { background: var(--accent); box-shadow: 0 0 0 2px var(--accent); }
+.marker.ghost { background: transparent; color: var(--ink); border: 2px dashed var(--ink); box-shadow: none; }
+.matrix-detail { border: 1px solid var(--border); border-radius: 10px; padding: 0.8rem 1rem; min-height: 8rem; background: var(--surface-2); }
+.matrix-detail h4 { margin-top: 0; }
+.matrix-legend { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin: 0.7rem 0; }
+.whatif { margin-top: 1.4rem; border: 2px dashed var(--axis); border-radius: 12px; padding: 0.9rem 1rem; }
+.whatif h3 { margin-top: 0; }
+.trial-tag { display: inline-block; font-size: 0.8rem; background: var(--ink); color: var(--surface); padding: 0 0.5em; border-radius: 4px; margin-right: 0.4rem; vertical-align: 0.1em; }
+.wi-controls, .filters { display: flex; flex-wrap: wrap; gap: 0.6rem 1rem; align-items: flex-end; }
+.wi-controls label, .filters label { display: flex; flex-direction: column; font-size: 0.82rem; color: var(--ink-2); gap: 0.2rem; }
+select { font: inherit; font-size: 0.92rem; color: var(--ink); background: var(--surface); border: 1px solid var(--axis); border-radius: 8px; padding: 0.3rem 0.5rem; min-height: 36px; max-width: 100%; }
+.wi-out { margin-top: 0.8rem; }
+.wi-out .delta { font-weight: 700; }
+
+/* ---------- scenarios / recs / refs ---------------------------------- */
+.scenarios { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0.9rem; }
+.scn { border: 1px solid var(--border); border-radius: 12px; padding: 0.8rem 1rem; border-top-width: 4px; }
+.scn h3 { margin-top: 0.2rem; display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap; }
+.scn-best { border-top-color: var(--lv-low); }
+.scn-likely { border-top-color: var(--accent); }
+.scn-worst { border-top-color: var(--lv-vhigh); }
+.ihr-result { font-size: 1.02rem; }
+.recs { list-style: none; padding: 0; display: grid; gap: 0.6rem; margin-top: 0.8rem; }
+.rec { border: 1px solid var(--border); border-radius: 10px; padding: 0.6rem 0.9rem; }
+.rec-head { display: flex; flex-wrap: wrap; gap: 0.35rem; align-items: center; }
+.rec-head .chip { margin-left: 0; }
+.pri { font-size: 0.78rem; font-weight: 700; padding: 0 0.5em; border-radius: 6px; border: 1.5px solid; }
+.pri-h { color: var(--lv-vhigh-ink); border-color: var(--lv-vhigh); background: var(--lv-vhigh-bg); }
+.pri-m { color: var(--lv-mod-ink); border-color: var(--lv-mod); background: var(--lv-mod-bg); }
+.pri-l { color: var(--ink-2); border-color: var(--axis); }
+.issues summary { cursor: pointer; font-weight: 600; }
+.issues ul { list-style: none; padding: 0; font-size: 0.9rem; }
+.iss { padding: 0.3rem 0.5rem; border-left: 3px solid var(--axis); margin: 0.25rem 0; }
+.iss-error { border-left-color: var(--lv-vhigh); background: var(--err-bg); }
+.iss-warning { border-left-color: var(--warn-border); background: var(--warn-bg); }
+.iss-sev { font-weight: 700; margin-right: 0.5rem; }
+.method li { margin-bottom: 0.4rem; }
+.mini-matrix { max-width: 640px; text-align: center; }
+.mini-matrix td { text-align: center; }
+.refs { padding-left: 1.6rem; }
+.refs li { margin-bottom: 0.55rem; }
+.ref-id { font-size: 0.75rem; color: var(--muted); margin-right: 0.3rem; }
+.url { color: var(--muted); word-break: break-all; }
+.refs li:target { background: var(--warn-bg); outline: 2px solid var(--warn-border); border-radius: 4px; }
+.disclaimer.final { margin-top: 1.4rem; }
+
+/* ---------- responsive ------------------------------------------------ */
+@media (max-width: 860px) {
+  .bluf-grid, .two-col, .matrix-layout { grid-template-columns: 1fr; }
+  .bluf-level { border-right: 0; padding-right: 0; border-bottom: 1px solid var(--grid); padding-bottom: 1rem; }
+}
+@media (max-width: 700px) {
+  .topbar { position: static; }
+  .card { padding: 1rem; border-radius: 12px; }
+  .report-title { font-size: 1.35rem; }
+  .bluf-facts, .proscons { grid-template-columns: 1fr; }
+  .lv-xl { font-size: 2.1rem; }
+  /* stacked tables: each row becomes a card, header text shown inline */
+  .risk-table, .risk-table tbody, .risk-table tr, .risk-table th, .risk-table td,
+  .tbl-stack, .tbl-stack tbody, .tbl-stack tr, .tbl-stack td { display: block; width: 100% !important; }
+  .risk-table thead, .tbl-stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .risk-table tr, .tbl-stack tr { border: 1px solid var(--border); border-radius: 10px; margin-bottom: 0.8rem; padding: 0.3rem 0.2rem; }
+  .risk-table td[data-th]::before, .tbl-stack td[data-th]::before { content: attr(data-th); display: block; font-size: 0.76rem; color: var(--muted); font-weight: 600; margin-bottom: 0.15rem; }
+  .risk-table th, .risk-table td, .tbl-stack td { border-bottom: 1px dashed var(--grid); }
+  .timeline li { grid-template-columns: 1fr; gap: 0; }
+  .bar-row { grid-template-columns: 5.5rem 1fr 3rem; }
+  .cell { height: 3.6rem; padding: 2px; }
+  .matrix thead td, .matrix th[scope="row"] { width: 2.6rem; }
+  .marker { width: 1.7rem; height: 1.7rem; font-size: 0.78rem; }
+  .marker.static { width: auto; min-width: 1.6rem; }
+}
+
+/* ---------- print (A4) ----------------------------------------------- */
+@page { size: A4; margin: 14mm 12mm; }
+@media print {
+  :root, :root[data-theme="dark"] {
+    color-scheme: light;
+    --page: #fff; --surface: #fff; --surface-2: #f4f4f2; --ink: #000; --ink-2: #333; --muted: #555;
+    --grid: #ccc; --axis: #999; --border: #bbb; --accent: #1c5cab; --accent-ink: #1c5cab;
+    --lv-none-bg: #f2f1ed; --lv-vlow-bg: #e3f4e3; --lv-low-bg: #eef6dc; --lv-mod-bg: #fdf1d3; --lv-high-bg: #fde6d2; --lv-vhigh-bg: #f5c6c6;
+    --lv-none-ink: #52514e; --lv-vlow-ink: #0a5c0a; --lv-low-ink: #3d6b1e; --lv-mod-ink: #6b4a00; --lv-high-ink: #8a3412; --lv-vhigh-ink: #8f1f1f;
+    --warn-bg: #fff6dc; --err-bg: #fbe5e5;
+  }
+  body { font-size: 10.5pt; background: #fff; }
+  .topbar, .toc, .whatif, .filters, .skip, .tooltip { display: none !important; }
+  .marker { background: #000 !important; color: #fff !important; }
+  .card { border: 1px solid #bbb; box-shadow: none; break-inside: auto; padding: 0.8rem 1rem; }
+  .option, .scn, .tile, .claim, .rec, tr { break-inside: avoid; }
+  h2, h3 { break-after: avoid; }
+  a { color: #000; }
+  .refs a::after { content: ""; }
+  .matrix-layout { grid-template-columns: 1fr; }
+  .matrix-detail { display: none; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+@media (forced-colors: active) {
+  .lv, .vd, .ans, .pri { border: 2px solid CanvasText; }
+  .marker { forced-color-adjust: none; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="lvicon-none" viewBox="0 0 16 16"><rect x="2" y="7" width="12" height="2.4" rx="1" fill="currentColor"/></symbol>
+  <symbol id="lvicon-vlow" viewBox="0 0 16 16"><circle cx="8" cy="8" r="5" fill="none" stroke="currentColor" stroke-width="2.2"/></symbol>
+  <symbol id="lvicon-low" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6" fill="currentColor"/></symbol>
+  <symbol id="lvicon-mod" viewBox="0 0 16 16"><path d="M8 1.5 15 14.5H1z" fill="currentColor"/></symbol>
+  <symbol id="lvicon-high" viewBox="0 0 16 16"><path d="M8 .8 15.2 8 8 15.2.8 8z" fill="currentColor"/></symbol>
+  <symbol id="lvicon-vhigh" viewBox="0 0 16 16"><rect x="1.5" y="1.5" width="13" height="13" rx="2" fill="currentColor"/><rect x="7" y="3.8" width="2" height="5.6" fill="#fff"/><rect x="7" y="10.6" width="2" height="2" fill="#fff"/></symbol>
+  <symbol id="i-check" viewBox="0 0 16 16"><path d="M3 8.5 6.5 12 13 4.5" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-half" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="2" fill="none"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></symbol>
+  <symbol id="i-question" viewBox="0 0 16 16"><path d="M5.5 6a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .8-1 1.5V10" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/><circle cx="8" cy="13" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-cross" viewBox="0 0 16 16"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="2" fill="none"/><path d="M8 4.5V8l2.5 1.8" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></symbol>
+  <symbol id="i-warn" viewBox="0 0 16 16"><path d="M8 1.5 15 14.5H1z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><rect x="7.2" y="6" width="1.6" height="4.4" fill="currentColor"/><rect x="7.2" y="11.4" width="1.6" height="1.6" fill="currentColor"/></symbol>
+  <symbol id="i-star" viewBox="0 0 16 16"><path d="M8 1.2l2 4.3 4.7.6-3.4 3.2.9 4.6L8 11.6 3.8 13.9l.9-4.6L1.3 6.1 6 5.5z" fill="currentColor"/></symbol>
+</svg>
+
+<a class="skip" href="#main">跳至主要內容</a>
+
+<header class="topbar" role="banner">
+  <div class="wrap topbar-inner">
+    <div class="brand">疫情風險評估報告<span class="brand-sub">AI 草稿・待審</span></div>
+    <div class="toolbar">
+      <button type="button" class="btn" id="themeBtn" aria-label="切換顯示主題">主題：自動</button>
+      <button type="button" class="btn" id="printBtn">列印／存 PDF</button>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="disclaimer" role="note">
+    <svg class="ic" aria-hidden="true"><use href="#i-warn"/></svg>
+    <div><strong>本報告為 AI 產生之草稿，尚未經流行病學專業人員審閱，不得逕作為正式決策依據。</strong>
+    資料截止：2026-12-18 17:10（UTC+08:00）；產出：2026-12-18 17:30（UTC+08:00）。
+</div>
+  </div>
+
+  <nav class="toc" aria-label="報告目錄">
+    <ol>
+      <li><a href="#sec-bluf">決策摘要</a></li>
+      <li><a href="#sec-decision">長官下一步決策建議</a></li>
+      <li><a href="#sec-verify">新聞查證</a></li>
+      <li><a href="#sec-situation">疫情概況</a></li>
+      <li><a href="#sec-risk">風險評估表</a></li>
+      <li><a href="#sec-scenario">情境分析與 IHR</a></li>
+      <li><a href="#sec-recs">建議事項</a></li>
+      <li><a href="#sec-limits">限制、方法與參考資料</a></li>
+    </ol>
+  </nav>
+</div>
+
+<main id="main" class="wrap">
+<h1 class="report-title">中國新疆烏魯木齊 3 例中東呼吸症候群冠狀病毒感染症（MERS）：官方通報查證與我國快速風險評估</h1>
+<p class="meta-line">事件：烏魯木齊市通報 3 例 MERS 確定病例（1 例死亡），感染來源未公布｜地點：中國新疆維吾爾自治區烏魯木齊市｜危害：中東呼吸症候群冠狀病毒（MERS-CoV）</p>
+
+<!-- 1. BLUF ============================================================ -->
+<section id="sec-bluf" class="card bluf" aria-labelledby="h-bluf">
+  <h2 id="h-bluf"><span class="secno">1</span>決策摘要</h2>
+  <div class="bluf-grid">
+    <div class="bluf-level">
+      <div class="label">綜合等級（ECDC 2019 為主要方法）</div>
+      <div class="hero-level"><span class="lv lv-low lv-xl"><svg class="ic" aria-hidden="true"><use href="#lvicon-low"/></svg><span>低</span></span></div>
+<div class="compact-line" aria-label="各架構結果">ECDC 低｜WHO 中｜HAIRS 機率中・衝擊中｜文章式判斷 低｜審慎上限 中</div>
+      <div class="sub">各架構一致性：<strong>部分一致</strong>　<a href="#synthesis-h">見綜合評估</a></div>      <div class="sub">矩陣等級：<span class="lv lv-low "><svg class="ic" aria-hidden="true"><use href="#lvicon-low"/></svg><span>低</span></span>
+        <span class="muted">（ECDC 圖 4：機率 極低 × 衝擊 低）</span></div>
+      <div class="sub">信心程度：<strong>低（不足）</strong>
+<span class="muted">（受「境外移入風險」信心程度「低」限制）</span></div>
+      <div class="sub muted">評估者建議與規則計算一致（低）。</div>
+      <div class="strata-hl"><div class="label">矩陣風險高於整體之分層</div>
+        <ul><li>境外移入風險／曾於烏魯木齊就醫、探病、於當地醫療機構工作，或接觸駱駝者：發生機率 <span class="lv lv-mod "><svg class="ic" aria-hidden="true"><use href="#lvicon-mod"/></svg><span>中</span></span>；矩陣風險（機率 3 × 衝擊 2）<span class="lv lv-mod "><svg class="ic" aria-hidden="true"><use href="#lvicon-mod"/></svg><span>中</span></span></li></ul></div>
+    </div>
+    <div class="bluf-body">
+      <p class="lead">烏魯木齊 3 例 MERS 為中國 2015 年以來首見，1 例死亡，通報稱無新增病例。依現有資訊，未來 3 個月我國出現移入、社區流行或院內感染之機率皆極低，綜合研判整體風險為低。但此判斷建立在單一市級通報之上，感染來源、3 例間之關聯與接觸者人數均未公布，信心程度為低；曾於當地就醫、探病或接觸駱駝者之風險為中。在取得感染來源資訊前，應以審慎上限（中）作為整備依據，並於 1 週內再評估。</p>
+      <h3>重點發現</h3>
+      <ol class="findings"><li>通報內容有多家媒體報導，但均源自同一份市級通報，尚無 WHO 或中國國家級機關之獨立說明；路透社稱國家疾控局未回覆詢問。新聞可信度為中。</li><li>通報未交代感染來源、旅遊史、駱駝接觸史、3 例間之關聯與接觸者人數——這些正是判斷風險最需要之資訊。3 例中 2 例為高齡女性，與 MERS 典型個案輪廓不同。</li><li>自首例發現（11/30）至確診（12/17）歷時 17 天，顯示在非傳統流行區 MERS 不易被及早懷疑；我國醫界之警覺亦以中東旅遊史為主。</li><li>依 ECDC 演算法，我國一般民眾之移入、社區流行與院內感染機率皆為極低，整體風險為低；高暴露族群為中。WHO 矩陣因較重視後果，結果為中。</li><li>我國對卡達 2 例散發病例已於 12/04 列第一級注意；中國目前未列 MERS 旅遊疫情建議等級。</li></ol>
+      <div class="bluf-facts">
+        <div><div class="label">建議決策</div>
+<div class="strong"><svg class="ic star" aria-hidden="true"><use href="#i-star"/></svg>查證＋致醫界通函＋新疆列第一級注意</div>
+          <div class="muted">主責：疾管署（建議：疫情中心會同急性傳染病組、公關室）｜時程：24小時</div></div>
+        <div><div class="label">新聞可信度</div>
+          <div><span class="lv lv-mod "><svg class="ic" aria-hidden="true"><use href="#lvicon-mod"/></svg><span>中</span></span> <span class="muted">（規則計算；評估者建議：中）</span></div></div>
+        <div><div class="label">建議再評估日期</div><div class="strong">2026-12-25</div>
+          <div class="muted">或任一觸發指標出現時立即再評估</div></div>
+        <div><div class="label">IHR 附件二篩檢</div>
+          <div>2／4 項「是」（達門檻）</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. Decision ======================================================== -->
+<section id="sec-decision" class="card" aria-labelledby="h-decision">
+  <h2 id="h-decision"><span class="secno">2</span>長官下一步決策建議</h2>
+  <p class="question"><strong>決策問題：</strong>在感染來源尚未公布之情況下，是否立即對中國新疆（烏魯木齊）發布 MERS 旅遊疫情建議並擴大醫界通報警覺？</p>
+  <div class="options">
+    <article class="option" aria-label="選項 D1：維持現狀，待中方或 WHO 公布調查結果">
+      <header>
+        <span class="opt-id">D1</span>
+        <h3>維持現狀，待中方或 WHO 公布調查結果</h3>
+      </header>
+      <p>僅持續監測，暫不調整旅遊疫情建議與通報警覺範圍。</p>
+      <div class="proscons">
+        <div><h4>優點</h4><ul><li>避免在資訊不足時過度反應</li><li>不需額外資源</li></ul></div>
+        <div><h4>缺點／代價</h4><ul><li>若存在未掌握之傳播鏈，我國在資訊空窗期內無任何攔截機制</li><li>與 12/04 對卡達 2 例即列第一級之作法不一致</li><li>烏魯木齊歷時 17 天才確診，等待之代價可能是延遲辨識</li></ul></div>
+      </div>
+      <dl class="kv">
+        <div><dt>主責單位</dt><dd>疾管署（建議：疫情中心）</dd></div>
+        <div><dt>時程</dt><dd>1週</dd></div>
+      </dl>
+    </article>
+    <article class="option option-rec" aria-label="選項 D2：查證＋致醫界通函＋新疆列第一級注意（建議方案）">
+      <header>
+        <span class="opt-id">D2</span>
+        <h3>查證＋致醫界通函＋新疆列第一級注意</h3>
+<span class="rec-tag"><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg>建議方案</span>      </header>
+      <p>24 小時內經 IHR 管道查證並發布致醫界通函（A1、A3）；1 週內將新疆（烏魯木齊）列第一級注意並檢視通報定義（A4、A5）；同步對外說明（A7）。</p>
+      <div class="proscons">
+        <div><h4>優點</h4><ul><li>以最低強度措施補上「新疆旅遊史不在警覺範圍」之缺口</li><li>與卡達之處理一致，易於對外說明</li><li>措施可逆：確認為個別境外移入且無新增後即可解除</li></ul></div>
+        <div><h4>缺點／代價</h4><ul><li>可能增加少數疑似通報與檢驗量</li><li>需訂定並追蹤解除條件</li></ul></div>
+      </div>
+      <dl class="kv">
+        <div><dt>主責單位</dt><dd>疾管署（建議：疫情中心會同急性傳染病組、公關室）</dd></div>
+        <div><dt>時程</dt><dd>24小時</dd></div>
+<div><dt>所需資源</dt><dd>致醫界通函 1 則、新聞稿 1 則、旅遊疫情建議公告 1 則；既有人力可支應</dd></div>      </dl>
+    </article>
+    <article class="option" aria-label="選項 D3：新疆列第二級警示並對自當地入境者加強檢疫">
+      <header>
+        <span class="opt-id">D3</span>
+        <h3>新疆列第二級警示並對自當地入境者加強檢疫</h3>
+      </header>
+      <p>提升至第二級警示，對自新疆入境旅客實施主動健康監測。</p>
+      <div class="proscons">
+        <div><h4>優點</h4><ul><li>在最壞情境下提供較強之攔截</li></ul></div>
+        <div><h4>缺點／代價</h4><ul><li>目前無續發或持續傳播之證據，強度與證據不相稱</li><li>WHO 未建議任何限制</li><li>可能引發不必要之恐慌</li></ul></div>
+      </div>
+      <dl class="kv">
+        <div><dt>主責單位</dt><dd>疾管署（建議：疫情中心會同檢疫單位）</dd></div>
+        <div><dt>時程</dt><dd>1週</dd></div>
+<div><dt>所需資源</dt><dd>檢疫人力與入境旅客追蹤量能</dd></div>      </dl>
+    </article>
+  </div>
+  <p class="rec-reason"><strong>建議理由：</strong>整體風險為低，但信心程度低，且關鍵不確定性（感染來源、是否有院內傳播）一旦往不利方向發展，後果為院內群聚。D2 之措施成本低、可逆，且直接處理我國唯一明顯之弱點——具新疆旅遊史之病人不會被聯想到 MERS。D3 待出現續發病例或確認當地有持續感染來源時再啟動。</p>
+
+  <h3>觸發指標（出現時應調整風險等級並再評估）</h3>
+  <div class="table-wrap">
+  <table class="tbl tbl-stack">
+    <thead><tr><th scope="col">方向</th><th scope="col">觀察指標</th><th scope="col">門檻</th><th scope="col">監測來源</th><th scope="col">目前狀態</th></tr></thead>
+    <tbody>
+      <tr>
+        <td data-th="方向"><span class="dir dir-up">▲ 升級</span></td>
+        <td data-th="觀察指標">烏魯木齊或中國其他地區出現新增 MERS 病例，或密切接觸者發病</td>
+        <td data-th="門檻">任 1 例經官方或 WHO 證實</td>
+        <td data-th="監測來源">中國國家疾控局、新疆／烏魯木齊官方通報、WHO 疾病爆發新聞</td>
+        <td data-th="目前狀態">通報稱無新增（未經獨立證實）</td>
+      </tr>
+      <tr>
+        <td data-th="方向"><span class="dir dir-up">▲ 升級</span></td>
+        <td data-th="觀察指標">官方或 WHO 證實 3 例間有人傳人，或涉及醫療機構內傳播</td>
+        <td data-th="門檻">經證實</td>
+        <td data-th="監測來源">WHO 疾病爆發新聞、官方通報</td>
+        <td data-th="目前狀態">未公布</td>
+      </tr>
+      <tr>
+        <td data-th="方向"><span class="dir dir-up">▲ 升級</span></td>
+        <td data-th="觀察指標">當地駱駝或其他動物檢出 MERS-CoV</td>
+        <td data-th="門檻">經證實</td>
+        <td data-th="監測來源">官方通報、WOAH、文獻</td>
+        <td data-th="目前狀態">未公布；既往文獻新疆雙峰駱駝血清陰性</td>
+      </tr>
+      <tr>
+        <td data-th="方向"><span class="dir dir-up">▲ 升級</span></td>
+        <td data-th="觀察指標">我國通報具新疆旅遊史之 MERS 疑似個案</td>
+        <td data-th="門檻">檢驗陽性 1 例</td>
+        <td data-th="監測來源">法定傳染病通報</td>
+        <td data-th="目前狀態">無</td>
+      </tr>
+      <tr>
+        <td data-th="方向"><span class="dir dir-down">▼ 降級</span></td>
+        <td data-th="觀察指標">感染來源確認為境外（中東）移入，且最後一例隔離後滿 28 天（2 個最長潛伏期）無新增</td>
+        <td data-th="門檻">兩項皆成立</td>
+        <td data-th="監測來源">WHO 疾病爆發新聞、官方通報</td>
+        <td data-th="目前狀態">感染來源未公布</td>
+      </tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<!-- 3. Verification ==================================================== -->
+<section id="sec-verify" class="card" aria-labelledby="h-verify">
+  <h2 id="h-verify"><span class="secno">3</span>新聞查證</h2>
+  <div class="newsbox">
+    <div class="label">被查證之新聞</div>
+<div class="strong"><a href="https://www.wlmq.gov.cn/wlmqs/c119054/202612/1f17bf8f205e42b7b5b2755fafce4a09.shtml" rel="noopener noreferrer">关于乌鲁木齐市3例中东呼吸综合征病例的情况通报</a></div>
+    <div class="muted">烏魯木齊市疾病預防控制中心（烏魯木齊市人民政府網站）｜2026-12-18｜官方衛生機關/國際組織｜取得方式：全文</div>    <p>烏魯木齊市疾控中心 12/18 通報：11/30 起先後發現 3 名原因不明肺炎患者，經中國疾控中心複核，12/17 確診為 MERS；1 例治癒、1 例（79 歲女性、多重慢性病）死亡、1 例（83 歲女性）好轉；稱無新增病例、密切接觸者健康監測無異常。通報未說明感染來源、旅遊史或 3 例間之關聯。</p>
+    <p class="muted">分流（triage）：<strong>進行完整評估</strong>——高致死率之第五類法定傳染病、發生於非傳統流行區、感染來源與傳播鏈未公布，且為中國 2015 年以來首見，需立即評估並決定是否調整我國因應。</p>
+  </div>
+  <div class="cred">
+    <div><span class="label">整體新聞可信度</span> <span class="lv lv-mod "><svg class="ic" aria-hidden="true"><use href="#lvicon-mod"/></svg><span>中</span></span></div>
+    <div class="muted">規則：關鍵陳述平均查證分數 0.51（已證實=1、部分證實=0.6、過時=0.4、無法證實=0.25、不符=0）</div>
+    <div class="muted">評估者說明（建議「中」）：來源為事件所在地之官方通報，個案資料具體且經國家級實驗室複核；但所有報導皆源自同一通報，尚無 WHO 或國家級機關之獨立說明，且通報未交代感染來源、流行病學關聯與接觸者人數等判斷風險所需之關鍵資訊，故評為中。</div>
+  </div>
+  <div class="legend-row" aria-label="查證結果圖例">
+<span class="vd vd-ok"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>已證實</span><span class="vd vd-partial"><svg class="ic" aria-hidden="true"><use href="#i-half"/></svg>部分證實</span><span class="vd vd-unk"><svg class="ic" aria-hidden="true"><use href="#i-question"/></svg>無法證實</span><span class="vd vd-bad"><svg class="ic" aria-hidden="true"><use href="#i-cross"/></svg>與官方資訊不符</span><span class="vd vd-old"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg>過時</span>  </div>
+  <ol class="claims">
+    <li class="claim">
+      <details>
+        <summary>
+          <span class="claim-id">C1</span>
+          <span class="vd vd-partial"><svg class="ic" aria-hidden="true"><use href="#i-half"/></svg>部分證實</span>
+<span class="chip">關鍵</span>          <span class="claim-text">烏魯木齊自 11 月 30 日起先後發現 3 名原因不明肺炎患者，經中國疾控中心複核，12 月 17 日確診為 MERS。</span>
+        </summary>
+        <div class="claim-body">
+          <p><strong>判定理由：</strong>新華社、路透社等均報導此事，但內容皆轉述同一份市級通報，並非獨立查證；路透社稱中國國家疾控局未立即回覆其詢問。WHO 尚未發布疾病爆發新聞，ECDC 最新更新（截至 11/30）亦未納入。</p>
+<p class="flag flag-warn"><svg class="ic" aria-hidden="true"><use href="#i-warn"/></svg>支持來源僅取得搜尋摘要，未讀取全文</p>          <p class="muted">獨立來源數：2｜最佳支持來源等級：主流媒體</p>
+          <ul class="evlist">
+            <li class="ev ev-sup">
+              <span class="stance">支持</span>
+<a href="#ref-S3" class="cite">[3]</a>
+<a href="https://www.yahoo.com/news/world/articles/china-confirms-three-mers-cases-104400152.html" rel="noopener noreferrer">Reuters（Yahoo News 轉載）</a>              <span class="muted">｜2026-12-18｜主流媒體｜搜尋摘要</span>              <blockquote>搜尋摘要：路透社引官媒與烏魯木齊疾控中心，報導新疆確認 3 例 MERS、1 例死亡；國家疾控局未立即回覆感染途徑或是否為境外移入之詢問。</blockquote>
+            </li>
+            <li class="ev ev-sup">
+              <span class="stance">支持</span>
+<a href="#ref-S2" class="cite">[2]</a>
+<a href="https://www.news.cn/local/20261218/c267bac2a95741d99bda1964f1a50ee4/c.html" rel="noopener noreferrer">新華網</a>              <span class="muted">｜2026-12-18｜主流媒體｜搜尋摘要</span>              <blockquote>新華網轉載通報全文（搜尋摘要）。</blockquote>
+            </li>
+            <li class="ev ev-ctx">
+              <span class="stance">背景</span>
+<a href="#ref-S1" class="cite">[1]</a>
+<a href="https://www.wlmq.gov.cn/wlmqs/c119054/202612/1f17bf8f205e42b7b5b2755fafce4a09.shtml" rel="noopener noreferrer">烏魯木齊市疾病預防控制中心（烏魯木齊市人民政府網站）</a>              <span class="muted">｜2026-12-18｜官方衛生機關/國際組織｜全文</span>              <blockquote>「12 月 17 日，确诊为中东呼吸综合征」</blockquote>
+            </li>
+          </ul>
+        </div>
+      </details>
+    </li>
+    <li class="claim">
+      <details>
+        <summary>
+          <span class="claim-id">C2</span>
+          <span class="vd vd-partial"><svg class="ic" aria-hidden="true"><use href="#i-half"/></svg>部分證實</span>
+<span class="chip">關鍵</span>          <span class="claim-text">3 例分別為 54 歲男性（已臨床治癒）、79 歲具多重慢性病之女性（死亡）、83 歲女性（病情好轉）。</span>
+        </summary>
+        <div class="claim-body">
+          <p><strong>判定理由：</strong>媒體報導之個案資料與通報一致，但均源自同一通報；個案之發病日、暴露史與彼此關聯未公布，無從另行核對。</p>
+<p class="flag flag-warn"><svg class="ic" aria-hidden="true"><use href="#i-warn"/></svg>支持來源僅取得搜尋摘要，未讀取全文</p>          <p class="muted">獨立來源數：1｜最佳支持來源等級：主流媒體</p>
+          <ul class="evlist">
+            <li class="ev ev-sup">
+              <span class="stance">支持</span>
+<a href="#ref-S3" class="cite">[3]</a>
+<a href="https://www.yahoo.com/news/world/articles/china-confirms-three-mers-cases-104400152.html" rel="noopener noreferrer">Reuters（Yahoo News 轉載）</a>              <span class="muted">｜2026-12-18｜主流媒體｜搜尋摘要</span>              <blockquote>搜尋摘要：79 歲具嚴重基礎疾病女性死亡；54 歲男性臨床康復；83 歲女性病情好轉。</blockquote>
+            </li>
+            <li class="ev ev-ctx">
+              <span class="stance">背景</span>
+<a href="#ref-S1" class="cite">[1]</a>
+<a href="https://www.wlmq.gov.cn/wlmqs/c119054/202612/1f17bf8f205e42b7b5b2755fafce4a09.shtml" rel="noopener noreferrer">烏魯木齊市疾病預防控制中心（烏魯木齊市人民政府網站）</a>              <span class="muted">｜2026-12-18｜官方衛生機關/國際組織｜全文</span>              <blockquote>「病例 2：女，79 岁……经抢救无效死亡」</blockquote>
+            </li>
+          </ul>
+        </div>
+      </details>
+    </li>
+    <li class="claim">
+      <details>
+        <summary>
+          <span class="claim-id">C3</span>
+          <span class="vd vd-unk"><svg class="ic" aria-hidden="true"><use href="#i-question"/></svg>無法證實</span>
+<span class="chip">關鍵</span>          <span class="claim-text">截至通報時無新增病例，所有密切接觸者健康監測均無異常。</span>
+        </summary>
+        <div class="claim-body">
+          <p><strong>判定理由：</strong>僅見於通報本身；通報未提供密切接觸者人數、監測起迄日或檢驗結果，亦無第三方（WHO、國家級機關）說明可資佐證。首例發現至今 18 天，已超過 1 個最長潛伏期（14 天），但各例發病日與最後暴露日不明。</p>
+          <p class="muted">獨立來源數：0</p>
+          <ul class="evlist">
+            <li class="ev ev-ctx">
+              <span class="stance">背景</span>
+<a href="#ref-S1" class="cite">[1]</a>
+<a href="https://www.wlmq.gov.cn/wlmqs/c119054/202612/1f17bf8f205e42b7b5b2755fafce4a09.shtml" rel="noopener noreferrer">烏魯木齊市疾病預防控制中心（烏魯木齊市人民政府網站）</a>              <span class="muted">｜2026-12-18｜官方衛生機關/國際組織｜全文</span>              <blockquote>「截至目前，无新增病例，所有密切接触者健康监测均无异常。」</blockquote>
+            </li>
+            <li class="ev ev-ctx">
+              <span class="stance">背景</span>
+<a href="#ref-S5" class="cite">[5]</a>
+<a href="https://www.cdc.gov.tw/Category/Page/gVEmUF0UzFMFcsMeTn_bHg" rel="noopener noreferrer">衛生福利部疾病管制署</a>              <span class="muted">｜2026-08-20｜官方衛生機關/國際組織｜全文</span>              <blockquote>潛伏期 2~14 天（中位數為 5~6 天）。</blockquote>
+            </li>
+          </ul>
+        </div>
+      </details>
+    </li>
+    <li class="claim">
+      <details>
+        <summary>
+          <span class="claim-id">C4</span>
+          <span class="vd vd-ok"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>已證實</span>
+          <span class="claim-text">全球已有 20 多個國家報告 2600 餘例確診病例，絕大多數於中東國家，並曾多次隨旅行者輸入其他國家。</span>
+        </summary>
+        <div class="claim-body">
+          <p><strong>判定理由：</strong>與疾管署及 WHO 資料相符：27 國通報、截至 2026 年 1 月累計 2,635 例，沙烏地阿拉伯占 84%，中東以外病例多具中東旅遊史。</p>
+          <p class="muted">獨立來源數：2｜最佳支持來源等級：官方衛生機關/國際組織</p>
+          <ul class="evlist">
+            <li class="ev ev-sup">
+              <span class="stance">支持</span>
+<a href="#ref-S5" class="cite">[5]</a>
+<a href="https://www.cdc.gov.tw/Category/Page/gVEmUF0UzFMFcsMeTn_bHg" rel="noopener noreferrer">衛生福利部疾病管制署</a>              <span class="muted">｜2026-08-20｜官方衛生機關/國際組織｜全文</span>              <blockquote>「截至2026年1月，全球累計 2,635例確診，964例死亡（致死率37%），疫情高度集中於阿拉伯半島……中東以外地區之病例多具中東旅遊史。」</blockquote>
+            </li>
+            <li class="ev ev-sup">
+              <span class="stance">支持</span>
+<a href="#ref-S6" class="cite">[6]</a>
+<a href="https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus-(mers-cov)" rel="noopener noreferrer">World Health Organization</a>              <span class="muted">｜日期不明｜官方衛生機關/國際組織｜全文</span>              <blockquote>&#34;More than 84% of all human cases have been reported by Saudi Arabia&#34;</blockquote>
+            </li>
+          </ul>
+        </div>
+      </details>
+    </li>
+    <li class="claim">
+      <details>
+        <summary>
+          <span class="claim-id">C5</span>
+          <span class="vd vd-partial"><svg class="ic" aria-hidden="true"><use href="#i-half"/></svg>部分證實</span>
+<span class="chip">關鍵</span>          <span class="claim-text">目前未發現社區存在持續人際傳播，傳播能力遠低於流感等常見呼吸道病毒。</span>
+        </summary>
+        <div class="claim-body">
+          <p><strong>判定理由：</strong>社區無持續人傳人之說法與 WHO、疾管署資料相符；但通報未提及 MERS 最主要之擴大途徑——醫療機構內傳播（2015 年韓國單一移入個案造成 186 人感染、39 人死亡）。就本事件而言，3 例間是否有傳播關係亦未說明。</p>
+          <p class="muted">獨立來源數：2｜最佳支持來源等級：官方衛生機關/國際組織</p>
+          <ul class="evlist">
+            <li class="ev ev-sup">
+              <span class="stance">支持</span>
+<a href="#ref-S6" class="cite">[6]</a>
+<a href="https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus-(mers-cov)" rel="noopener noreferrer">World Health Organization</a>              <span class="muted">｜日期不明｜官方衛生機關/國際組織｜全文</span>              <blockquote>&#34;as a result of direct or indirect contact with infected dromedary camels or with infected individuals in health-care facilities.&#34;</blockquote>
+            </li>
+            <li class="ev ev-sup">
+              <span class="stance">支持</span>
+<a href="#ref-S5" class="cite">[5]</a>
+<a href="https://www.cdc.gov.tw/Category/Page/gVEmUF0UzFMFcsMeTn_bHg" rel="noopener noreferrer">衛生福利部疾病管制署</a>              <span class="muted">｜2026-08-20｜官方衛生機關/國際組織｜全文</span>              <blockquote>「中東地區以外最大規模的疫情為2015年5月韓國的院內感染群聚事件，造成186人感染及39人死亡。」</blockquote>
+            </li>
+          </ul>
+        </div>
+      </details>
+    </li>
+  </ol>
+</section>
+
+<!-- 4. Situation ======================================================= -->
+<section id="sec-situation" class="card" aria-labelledby="h-sit">
+  <h2 id="h-sit"><span class="secno">4</span>疫情概況</h2>
+  <div class="tiles">
+    <div class="tile">
+      <div class="tile-label">烏魯木齊確定病例</div>
+      <div class="tile-value">3 例</div>
+      <div class="tile-meta">截至 2026-12-18 <span class="cites"><a class="cite" href="#ref-S1" title="烏魯木齊市疾病預防控制中心（烏魯木齊市人民政府網站）：关于乌鲁木齐市3例中东呼吸综合征病例的情况通报">[1]</a></span></div>
+<div class="tile-note">1 例死亡、1 例治癒、1 例好轉</div>    </div>
+    <div class="tile">
+      <div class="tile-label">首例發現至確診</div>
+      <div class="tile-value">17 天</div>
+      <div class="tile-meta">截至 2026-12-17 <span class="cites"><a class="cite" href="#ref-S1" title="烏魯木齊市疾病預防控制中心（烏魯木齊市人民政府網站）：关于乌鲁木齐市3例中东呼吸综合征病例的情况通报">[1]</a></span></div>
+<div class="tile-note">11/30 發現，12/17 確診</div>    </div>
+    <div class="tile">
+      <div class="tile-label">密切接觸者</div>
+      <div class="tile-value">人數未公布</div>
+      <div class="tile-meta">截至 2026-12-18 <span class="cites"><a class="cite" href="#ref-S1" title="烏魯木齊市疾病預防控制中心（烏魯木齊市人民政府網站）：关于乌鲁木齐市3例中东呼吸综合征病例的情况通报">[1]</a></span></div>
+<div class="tile-note">通報稱健康監測均無異常</div>    </div>
+    <div class="tile">
+      <div class="tile-label">全球累計確診</div>
+      <div class="tile-value">2,635 例</div>
+      <div class="tile-meta">截至 2026-01 <span class="cites"><a class="cite" href="#ref-S5" title="衛生福利部疾病管制署：疾病介紹－中東呼吸症候群冠狀病毒感染症">[5]</a></span></div>
+<div class="tile-note">964 例死亡，致死率 37%</div>    </div>
+    <div class="tile">
+      <div class="tile-label">2026 年全球病例（不含本事件）</div>
+      <div class="tile-value">10 例</div>
+      <div class="tile-meta">截至 2026-11-30 <span class="cites"><a class="cite" href="#ref-S7" title="European Centre for Disease Prevention and Control：Updates for Middle East respiratory syndrome coronavirus (MERS-CoV)">[7]</a></span></div>
+<div class="tile-note">ECDC；含卡達 2 例</div>    </div>
+    <div class="tile">
+      <div class="tile-label">我國確定病例</div>
+      <div class="tile-value">0 例</div>
+      <div class="tile-meta">截至 2026-08-20 <span class="cites"><a class="cite" href="#ref-S5" title="衛生福利部疾病管制署：疾病介紹－中東呼吸症候群冠狀病毒感染症">[5]</a></span></div>
+<div class="tile-note">迄今無確定病例</div>    </div>
+  </div>
+
+  <div class="two-col">
+    <div>
+      <h3>國際疫情概況</h3>
+      <ul class="bullets"><li>烏魯木齊 3 例：11/30 起先後發現，12/17 經國家、自治區、市專家組確診；1 例治癒、1 例死亡、1 例好轉。自首例發現至確診歷時 17 天。 <span class="cites"><a class="cite" href="#ref-S1" title="烏魯木齊市疾病預防控制中心（烏魯木齊市人民政府網站）：关于乌鲁木齐市3例中东呼吸综合征病例的情况通报">[1]</a></span></li><li>通報未說明：感染來源、旅遊史、駱駝或動物接觸史、3 例間之流行病學關聯、各例發病日、是否涉及醫療機構內傳播、密切接觸者人數及病毒基因定序結果。 <span class="cites"><a class="cite" href="#ref-S1" title="烏魯木齊市疾病預防控制中心（烏魯木齊市人民政府網站）：关于乌鲁木齐市3例中东呼吸综合征病例的情况通报">[1]</a></span></li><li>路透社報導，中國國家疾控局未立即回覆感染途徑及是否為境外移入之詢問。 <span class="cites"><a class="cite" href="#ref-S3" title="Reuters（Yahoo News 轉載）：China confirms three MERS cases in Xinjiang, says no new cases detected">[3]</a></span></li><li>媒體稱此為中國 2015 年以來首見之 MERS 病例。 <span class="cites"><a class="cite" href="#ref-S4" title="Free Malaysia Today：China confirms first MERS cases since 2015, with 1 death">[4]</a></span></li><li>3 例中 2 例為 79 歲與 83 歲女性，與 MERS 典型個案輪廓（男性 70%、年齡中位數 53 歲、多具駱駝或中東暴露）不同；此差異可能指向家戶或醫療機構內暴露，但通報資訊不足以判斷。 <span class="cites"><a class="cite" href="#ref-S1" title="烏魯木齊市疾病預防控制中心（烏魯木齊市人民政府網站）：关于乌鲁木齐市3例中东呼吸综合征病例的情况通报">[1]</a><a class="cite" href="#ref-S5" title="衛生福利部疾病管制署：疾病介紹－中東呼吸症候群冠狀病毒感染症">[5]</a></span><span class="chip">推論</span></li><li>全球背景：ECDC 統計 2026 年截至 11/30 共 10 例、1 例死亡（含卡達 7、8 月發病之 2 例），尚未納入本事件；全球累計 2,635 例、964 例死亡（截至 2026 年 1 月）。 <span class="cites"><a class="cite" href="#ref-S7" title="European Centre for Disease Prevention and Control：Updates for Middle East respiratory syndrome coronavirus (MERS-CoV)">[7]</a><a class="cite" href="#ref-S5" title="衛生福利部疾病管制署：疾病介紹－中東呼吸症候群冠狀病毒感染症">[5]</a></span></li><li>WHO 尚未就本事件發布疾病爆發新聞或風險評估（截至本報告資料截止時間）。 <span class="chip chip-uncited" title="此項評估內容未引用任何來源">未引證</span><span class="chip">推論</span></li></ul>
+      <h3>國際機構既有評估</h3>
+      <ul class="bullets"><li>WHO、ECDC 及我國疾管署截至資料截止時間均未就本事件發布評估；疾管署新聞稿列表未見相關新聞稿。 <span class="cites"><a class="cite" href="#ref-S11" title="衛生福利部疾病管制署：疾管署新聞稿列表">[11]</a><a class="cite" href="#ref-S7" title="European Centre for Disease Prevention and Control：Updates for Middle East respiratory syndrome coronavirus (MERS-CoV)">[7]</a></span></li><li>通報方之說法：未發現社區持續人際傳播，傳播能力遠低於流感。 <span class="cites"><a class="cite" href="#ref-S1" title="烏魯木齊市疾病預防控制中心（烏魯木齊市人民政府網站）：关于乌鲁木齐市3例中东呼吸综合征病例的情况通报">[1]</a></span></li></ul>
+    </div>
+    <div>
+      <h3>事件時序</h3>
+      <ol class="timeline">
+        <li><time datetime="2026-11-30">2026-11-30</time><span>烏魯木齊發現首名原因不明肺炎患者，啟動風險排查 <span class="cites"><a class="cite" href="#ref-S1" title="烏魯木齊市疾病預防控制中心（烏魯木齊市人民政府網站）：关于乌鲁木齐市3例中东呼吸综合征病例的情况通报">[1]</a></span></span></li>
+        <li><time datetime="2026-12-04">2026-12-04</time><span>我國將卡達 MERS 旅遊疫情建議列為第一級注意 <span class="cites"><a class="cite" href="#ref-S8" title="衛生福利部疾病管制署：國際間旅遊疫情建議等級開放資料（JSON）">[8]</a></span></span></li>
+        <li><time datetime="2026-12-17">2026-12-17</time><span>3 例經專家組確診為 MERS <span class="cites"><a class="cite" href="#ref-S1" title="烏魯木齊市疾病預防控制中心（烏魯木齊市人民政府網站）：关于乌鲁木齐市3例中东呼吸综合征病例的情况通报">[1]</a></span></span></li>
+        <li><time datetime="2026-12-18">2026-12-18</time><span>烏魯木齊市疾控中心發布通報；國際媒體報導 <span class="cites"><a class="cite" href="#ref-S1" title="烏魯木齊市疾病預防控制中心（烏魯木齊市人民政府網站）：关于乌鲁木齐市3例中东呼吸综合征病例的情况通报">[1]</a><a class="cite" href="#ref-S3" title="Reuters（Yahoo News 轉載）：China confirms three MERS cases in Xinjiang, says no new cases detected">[3]</a></span></span></li>
+      </ol>
+    </div>
+  </div>
+
+  <figure class="chart" aria-labelledby="cc-title">
+    <figcaption id="cc-title"><strong>各國病例數</strong>（2026-11-30 至 12-18）</figcaption>
+    <div class="bars" role="list">
+      <div class="bar-row" role="listitem" tabindex="0" data-tip="中國（烏魯木齊）：3 例，死亡 1（2026-11-30 至 12-18）">
+        <span class="bar-label">中國（烏魯木齊）</span>
+        <span class="bar-track"><span class="bar" style="width: 100.0%"></span></span>
+        <span class="bar-val">3</span>
+      </div>
+      <div class="bar-row" role="listitem" tabindex="0" data-tip="卡達：2 例，死亡 0（2026 年 7–8 月發病）">
+        <span class="bar-label">卡達</span>
+        <span class="bar-track"><span class="bar" style="width: 66.7%"></span></span>
+        <span class="bar-val">2</span>
+      </div>
+    </div>
+    <details class="tableview"><summary>表格檢視</summary>
+      <table class="tbl"><thead><tr><th scope="col">國家</th><th scope="col">病例</th><th scope="col">死亡</th><th scope="col">期間</th><th scope="col">來源</th></tr></thead>
+      <tbody><tr><td>中國（烏魯木齊）</td><td class="num">3</td><td class="num">1</td><td>2026-11-30 至 12-18</td><td><span class="cites"><a class="cite" href="#ref-S1" title="烏魯木齊市疾病預防控制中心（烏魯木齊市人民政府網站）：关于乌鲁木齐市3例中东呼吸综合征病例的情况通报">[1]</a></span></td></tr><tr><td>卡達</td><td class="num">2</td><td class="num">0</td><td>2026 年 7–8 月發病</td><td><span class="cites"><a class="cite" href="#ref-S7" title="European Centre for Disease Prevention and Control：Updates for Middle East respiratory syndrome coronavirus (MERS-CoV)">[7]</a></span></td></tr></tbody></table>
+    </details>
+  </figure>
+
+
+  <h3>病原與傳播特性</h3>
+  <p>MERS-CoV 為 beta 冠狀病毒，單峰駱駝為主要宿主，人類經直接或間接接觸受感染駱駝而感染；人傳人以醫療機構內傳播為主，社區無持續傳播。通報病例致死率約 37%，長者與具慢性病者風險最高。無核准疫苗與特效治療。</p>
+  <div class="table-wrap">
+  <table class="tbl tbl-kv">
+    <tbody><tr><th scope="row">主要宿主</th><td>單峰駱駝；病毒基因序列與人類確診個案高度相似 <span class="cites"><a class="cite" href="#ref-S5" title="衛生福利部疾病管制署：疾病介紹－中東呼吸症候群冠狀病毒感染症">[5]</a></span></td></tr><tr><th scope="row">傳播途徑</th><td>直接或間接接觸受感染之單峰駱駝，或醫療機構內人傳人 <span class="cites"><a class="cite" href="#ref-S5" title="衛生福利部疾病管制署：疾病介紹－中東呼吸症候群冠狀病毒感染症">[5]</a><a class="cite" href="#ref-S6" title="World Health Organization：Middle East respiratory syndrome coronavirus (MERS-CoV) fact sheet">[6]</a></span></td></tr><tr><th scope="row">潛伏期</th><td>2–14 天（中位數 5–6 天） <span class="cites"><a class="cite" href="#ref-S5" title="衛生福利部疾病管制署：疾病介紹－中東呼吸症候群冠狀病毒感染症">[5]</a></span></td></tr><tr><th scope="row">致死率</th><td>通報病例約 37%；具共病者 50%，入住加護病房者 67%（WHO 指出 37% 可能高估，因輕症易被漏失） <span class="cites"><a class="cite" href="#ref-S5" title="衛生福利部疾病管制署：疾病介紹－中東呼吸症候群冠狀病毒感染症">[5]</a><a class="cite" href="#ref-S6" title="World Health Organization：Middle East respiratory syndrome coronavirus (MERS-CoV) fact sheet">[6]</a></span></td></tr><tr><th scope="row">個案特徵</th><td>男性 70%、年齡中位數 53 歲、醫護占 17%、56% 具糖尿病、高血壓、慢性肺疾、心臟或腎臟疾病等共病 <span class="cites"><a class="cite" href="#ref-S5" title="衛生福利部疾病管制署：疾病介紹－中東呼吸症候群冠狀病毒感染症">[5]</a></span></td></tr><tr><th scope="row">病毒分支</th><td>阿拉伯半島之 A、B 分支與非洲之 C 分支；A 分支約自 2015 年後未再被偵測 <span class="cites"><a class="cite" href="#ref-S5" title="衛生福利部疾病管制署：疾病介紹－中東呼吸症候群冠狀病毒感染症">[5]</a></span></td></tr><tr><th scope="row">新疆之駱駝</th><td>文獻指新疆無單峰駱駝；92 份新疆雙峰駱駝血清 MERS-CoV 抗體均陰性，惟作者認為雙峰及雜交駱駝仍為潛在感染來源（搜尋摘要） <span class="cites"><a class="cite" href="#ref-S10" title="mSphere（PubMed Central）：Middle East Respiratory Syndrome Coronavirus Antibodies in Bactrian and Hybrid Camels from Dubai (mSphere 2020)">[10]</a></span></td></tr></tbody>
+  </table>
+  </div>
+
+  <h3>我國現況</h3>
+<p><strong>法定傳染病分類：</strong>第五類法定傳染病，醫師應於 24 小時內通報</p>  <div class="tw-grid">
+    <div class="tw-block"><h4>監測與通報</h4>
+      <ul class="bullets"><li>臺灣迄今無 MERS 確定病例。 <span class="cites"><a class="cite" href="#ref-S5" title="衛生福利部疾病管制署：疾病介紹－中東呼吸症候群冠狀病毒感染症">[5]</a></span></li><li>符合通報定義之病例，醫師應於 24 小時內通報；工作手冊之處置流程以「發病前 14 日內具疾病流行地區旅遊史」為流行病學判斷依據之一。 <span class="cites"><a class="cite" href="#ref-S9" title="衛生福利部疾病管制署：傳染病防治工作手冊：中東呼吸症候群冠狀病毒感染症">[9]</a></span></li><li>現行通報定義所列之流行地區是否涵蓋中國新疆，本次未取得（載於另一份病例定義文件）；若未涵蓋，具烏魯木齊旅遊史之病人可能不會被聯想到 MERS。 <span class="cites"><a class="cite" href="#ref-S9" title="衛生福利部疾病管制署：傳染病防治工作手冊：中東呼吸症候群冠狀病毒感染症">[9]</a></span><span class="chip">推論</span></li></ul></div>
+    <div class="tw-block"><h4>檢驗量能</h4>
+      <ul class="bullets"><li>疑似個案檢體送疾管署實驗室檢驗；本次未查得現行檢驗方法對各病毒分支之涵蓋情形。 <span class="cites"><a class="cite" href="#ref-S9" title="衛生福利部疾病管制署：傳染病防治工作手冊：中東呼吸症候群冠狀病毒感染症">[9]</a></span><span class="chip">推論</span></li></ul></div>
+    <div class="tw-block"><h4>病媒／宿主分布</h4>
+      <ul class="bullets"><li>主要宿主為單峰駱駝；我國駱駝飼養與輸入情形本次未查得。 <span class="cites"><a class="cite" href="#ref-S5" title="衛生福利部疾病管制署：疾病介紹－中東呼吸症候群冠狀病毒感染症">[5]</a></span><span class="chip">推論</span></li></ul></div>
+    <div class="tw-block"><h4>邊境檢疫與旅遊疫情建議</h4>
+      <ul class="bullets"><li>我國現行 MERS 旅遊疫情建議：沙烏地阿拉伯、卡達為第一級注意（卡達於 2026-12-04 列入）；中國未列 MERS 等級。 <span class="cites"><a class="cite" href="#ref-S8" title="衛生福利部疾病管制署：國際間旅遊疫情建議等級開放資料（JSON）">[8]</a></span></li><li>我國對卡達 2 例散發病例即列第一級注意；本事件為 3 例、1 例死亡且感染來源不明。 <span class="cites"><a class="cite" href="#ref-S8" title="衛生福利部疾病管制署：國際間旅遊疫情建議等級開放資料（JSON）">[8]</a><a class="cite" href="#ref-S1" title="烏魯木齊市疾病預防控制中心（烏魯木齊市人民政府網站）：关于乌鲁木齐市3例中东呼吸综合征病例的情况通报">[1]</a><a class="cite" href="#ref-S7" title="European Centre for Disease Prevention and Control：Updates for Middle East respiratory syndrome coronavirus (MERS-CoV)">[7]</a></span></li><li>臺灣與烏魯木齊間之航班、國人赴新疆旅遊及當地臺商人數，本次未取得。 <span class="chip chip-uncited" title="此項評估內容未引用任何來源">未引證</span><span class="chip">推論</span></li></ul></div>
+    <div class="tw-block"><h4>醫療與感染管制</h4>
+      <ul class="bullets"><li>疑似個案以傳染病隔離醫院收治；疫情調查應於接獲通報後 24 小時內完成。 <span class="cites"><a class="cite" href="#ref-S9" title="衛生福利部疾病管制署：傳染病防治工作手冊：中東呼吸症候群冠狀病毒感染症">[9]</a></span></li><li>2015 年韓國經驗：單一移入個案因未及時辨識，於醫療機構內造成 186 人感染、39 人死亡。 <span class="cites"><a class="cite" href="#ref-S5" title="衛生福利部疾病管制署：疾病介紹－中東呼吸症候群冠狀病毒感染症">[5]</a></span></li></ul></div>
+  </div>
+</section>
+
+<!-- 5. Risk table + matrix ============================================= -->
+<section id="sec-risk" class="card" aria-labelledby="h-risk">
+  <h2 id="h-risk"><span class="secno">5</span>風險評估表</h2>
+  <p class="muted">格式依疾管署《疫情報導》風險評估表（評估項目／評估內容／風險等級定義／評估結果）。與原文章相同，機率類項目（如境外移入、社區流行）之「評估結果」為<strong>發生機率</strong>（1–5 對應低／中／高），「衝擊」另列一列；另附「矩陣風險（機率×衝擊）」供參考並標示於下方矩陣。「綜合研判」才合併機率與衝擊：取各機率類項目之最高矩陣風險，對應為三級。評估者原始建議並列。</p>
+  <div class="table-wrap">
+  <table class="tbl risk-table">
+    <caption class="sr-only">我國風險評估表</caption>
+    <thead><tr><th scope="col">評估項目</th><th scope="col">評估內容</th><th scope="col">風險等級定義</th><th scope="col">評估結果</th></tr></thead>
+    <tbody>
+      <tr id="item-R1">
+        <th scope="row" data-th="評估項目"><span class="item-n">1</span>境外移入風險<div class="muted small">未來 3 個月內，我國出現自新疆（或中國其他地區）移入之 MERS 確定病例之可能性為何？</div></th>
+        <td data-th="評估內容"><ul class="dash"><li>目前僅 3 例，通報稱無新增病例且密切接觸者無異常；首例發現至今已逾 1 個最長潛伏期。 <span class="cites"><a class="cite" href="#ref-S1" title="烏魯木齊市疾病預防控制中心（烏魯木齊市人民政府網站）：关于乌鲁木齐市3例中东呼吸综合征病例的情况通报">[1]</a><a class="cite" href="#ref-S5" title="衛生福利部疾病管制署：疾病介紹－中東呼吸症候群冠狀病毒感染症">[5]</a></span></li><li>感染來源未公布：若為中東移入之個別病例，風險已隨個案結束；若為當地動物來源或未完全掌握之傳播鏈，暴露可能持續。 <span class="cites"><a class="cite" href="#ref-S1" title="烏魯木齊市疾病預防控制中心（烏魯木齊市人民政府網站）：关于乌鲁木齐市3例中东呼吸综合征病例的情况通报">[1]</a><a class="cite" href="#ref-S3" title="Reuters（Yahoo News 轉載）：China confirms three MERS cases in Xinjiang, says no new cases detected">[3]</a></span><span class="chip">推論</span></li><li>MERS 於社區無持續人傳人；一般旅客於烏魯木齊之暴露機會極低。 <span class="cites"><a class="cite" href="#ref-S6" title="World Health Organization：Middle East respiratory syndrome coronavirus (MERS-CoV) fact sheet">[6]</a><a class="cite" href="#ref-S5" title="衛生福利部疾病管制署：疾病介紹－中東呼吸症候群冠狀病毒感染症">[5]</a></span></li><li>我國歷年無確定病例，包括 2015 年韓國大規模院內群聚期間。 <span class="cites"><a class="cite" href="#ref-S5" title="衛生福利部疾病管制署：疾病介紹－中東呼吸症候群冠狀病毒感染症">[5]</a></span></li></ul></td>
+        <td data-th="風險等級定義"><ul class="defs">
+          <li><strong>低：</strong>事件侷限於少數病例且無新增，或已確認為個別境外移入</li>
+          <li><strong>中：</strong>出現續發病例、醫療機構群聚，或確認當地有持續之動物感染來源</li>
+          <li><strong>高：</strong>當地出現持續傳播並擴及其他城市，或我國／鄰近地區出現自該地移入病例</li></ul></td>
+        <td data-th="評估結果" class="result">
+          <div class="small muted">發生機率</div>
+          <div><span class="lv lv-low lv-lg"><svg class="ic" aria-hidden="true"><use href="#lvicon-low"/></svg><span>低</span></span></div>
+          <div class="small">
+機率 1（極低）→ 低
+<div class="algpath">ECDC 圖 2.2：Q2 否 ⇒ 極低</div>            <div class="mrisk">矩陣風險（機率×衝擊）：1×2（衝擊沿用衝擊項目） → <span class="lv lv-low "><svg class="ic" aria-hidden="true"><use href="#lvicon-low"/></svg><span>低</span></span></div>
+          </div>
+<ul class="strata"><li>曾於烏魯木齊就醫、探病、於當地醫療機構工作，或接觸駱駝者：<span class="lv lv-mod "><svg class="ic" aria-hidden="true"><use href="#lvicon-mod"/></svg><span>中</span></span><span class="small">｜矩陣風險 3×2 <span class="lv lv-mod "><svg class="ic" aria-hidden="true"><use href="#lvicon-mod"/></svg><span>中</span></span></span><div class="algpath">ECDC 圖 2.2：Q2 不確定（預防原則取「是」） → Q3 是 → Q4 否 ⇒ 中</div></li></ul>          <div class="small">信心：<strong>低（不足）</strong></div>
+          <details class="why small"><summary>判斷依據</summary>
+<p><strong>機率：</strong>病例數少、通報稱無新增，一般旅客暴露之可能性極低；惟感染來源不明，此判斷之信心有限。</p>            <p><strong>信心程度理由：</strong>事件事實僅有單一市級通報，關鍵流行病學資訊（感染來源、關聯、接觸者人數）付之闕如，且缺兩地旅運資料；主要依專家判斷。</p>
+          </details>
+        </td>
+      </tr>
+      <tr id="item-R2">
+        <th scope="row" data-th="評估項目"><span class="item-n">2</span>國內社區流行風險<div class="muted small">未來 3 個月內，我國發生 MERS 社區傳播（含家戶群聚）之可能性為何？</div></th>
+        <td data-th="評估內容"><ul class="dash"><li>MERS 於流行地區社區亦無持續人傳人。 <span class="cites"><a class="cite" href="#ref-S6" title="World Health Organization：Middle East respiratory syndrome coronavirus (MERS-CoV) fact sheet">[6]</a><a class="cite" href="#ref-S5" title="衛生福利部疾病管制署：疾病介紹－中東呼吸症候群冠狀病毒感染症">[5]</a></span></li><li>我國無確定病例；社區傳播須先有移入病例且未被及時隔離。 <span class="cites"><a class="cite" href="#ref-S5" title="衛生福利部疾病管制署：疾病介紹－中東呼吸症候群冠狀病毒感染症">[5]</a></span></li><li>符合通報定義者 24 小時內通報並隔離收治。 <span class="cites"><a class="cite" href="#ref-S9" title="衛生福利部疾病管制署：傳染病防治工作手冊：中東呼吸症候群冠狀病毒感染症">[9]</a></span></li></ul></td>
+        <td data-th="風險等級定義"><ul class="defs">
+          <li><strong>低：</strong>無移入病例，或移入病例於隔離下確診且無續發</li>
+          <li><strong>中：</strong>出現移入病例且有家戶內續發</li>
+          <li><strong>高：</strong>出現多起續發或無法追溯感染源之本土病例</li></ul></td>
+        <td data-th="評估結果" class="result">
+          <div class="small muted">發生機率</div>
+          <div><span class="lv lv-low lv-lg"><svg class="ic" aria-hidden="true"><use href="#lvicon-low"/></svg><span>低</span></span></div>
+          <div class="small">
+機率 1（極低）→ 低
+<div class="algpath">ECDC 圖 2.1：Q1 是 → Q2 否 ⇒ 極低</div>            <div class="mrisk">矩陣風險（機率×衝擊）：1×2（衝擊沿用衝擊項目） → <span class="lv lv-low "><svg class="ic" aria-hidden="true"><use href="#lvicon-low"/></svg><span>低</span></span></div>
+          </div>
+          <div class="small">信心：<strong>中（尚可）</strong></div>
+          <details class="why small"><summary>判斷依據</summary>
+<p><strong>機率：</strong>須先發生移入且於社區傳播，兩者皆極不可能。</p>            <p><strong>信心程度理由：</strong>MERS 傳播特性有多個官方來源一致描述；但本事件病毒之特性（分支、是否有變異）未公布。</p>
+          </details>
+        </td>
+      </tr>
+      <tr id="item-R3">
+        <th scope="row" data-th="評估項目"><span class="item-n">3</span>院內感染風險<div class="muted small">若出現未及時辨識之移入個案，未來 3 個月內我國發生 MERS 院內傳播之可能性為何？</div></th>
+        <td data-th="評估內容"><ul class="dash"><li>醫療機構內傳播為 MERS 主要擴大途徑；韓國 2015 年單一移入個案造成 186 人感染。 <span class="cites"><a class="cite" href="#ref-S5" title="衛生福利部疾病管制署：疾病介紹－中東呼吸症候群冠狀病毒感染症">[5]</a><a class="cite" href="#ref-S6" title="World Health Organization：Middle East respiratory syndrome coronavirus (MERS-CoV) fact sheet">[6]</a></span></li><li>本事件自發現至確診歷時 17 天，顯示在非傳統流行區，MERS 不易於第一時間被懷疑。 <span class="cites"><a class="cite" href="#ref-S1" title="烏魯木齊市疾病預防控制中心（烏魯木齊市人民政府網站）：关于乌鲁木齐市3例中东呼吸综合征病例的情况通报">[1]</a></span></li><li>我國醫師對 MERS 之警覺以中東旅遊史為主；具新疆旅遊史之肺炎病人可能不會觸發 MERS 通報。 <span class="cites"><a class="cite" href="#ref-S9" title="衛生福利部疾病管制署：傳染病防治工作手冊：中東呼吸症候群冠狀病毒感染症">[9]</a></span><span class="chip">推論</span></li><li>烏魯木齊 3 例中 2 例為高齡女性，是否涉及院內暴露未公布。 <span class="cites"><a class="cite" href="#ref-S1" title="烏魯木齊市疾病預防控制中心（烏魯木齊市人民政府網站）：关于乌鲁木齐市3例中东呼吸综合征病例的情况通报">[1]</a></span><span class="chip">推論</span></li></ul></td>
+        <td data-th="風險等級定義"><ul class="defs">
+          <li><strong>低：</strong>無移入病例，或移入個案於就醫時即被辨識並隔離</li>
+          <li><strong>中：</strong>出現移入病例且曾於未防護下就醫，但無續發</li>
+          <li><strong>高：</strong>出現醫療機構內續發病例或群聚</li></ul></td>
+        <td data-th="評估結果" class="result">
+          <div class="small muted">發生機率</div>
+          <div><span class="lv lv-low lv-lg"><svg class="ic" aria-hidden="true"><use href="#lvicon-low"/></svg><span>低</span></span></div>
+          <div class="small">
+機率 1（極低）→ 低
+<div class="algpath">ECDC 圖 2.1：Q1 是 → Q2 否 ⇒ 極低</div>            <div class="mrisk">矩陣風險（機率×衝擊）：1×2（衝擊沿用衝擊項目） → <span class="lv lv-low "><svg class="ic" aria-hidden="true"><use href="#lvicon-low"/></svg><span>低</span></span></div>
+          </div>
+          <div class="small">信心：<strong>低（不足）</strong></div>
+          <details class="why small"><summary>判斷依據</summary>
+<p><strong>機率：</strong>前提（移入病例）本身極不可能；惟一旦發生，因旅遊史不在既有警覺範圍，延遲辨識之機會高於中東移入個案。</p>            <p><strong>信心程度理由：</strong>我國現行通報定義之流行地區範圍未取得；烏魯木齊是否有院內傳播亦未公布。</p>
+          </details>
+        </td>
+      </tr>
+      <tr id="item-R4">
+        <th scope="row" data-th="評估項目"><span class="item-n">4</span>衝擊<div class="muted small">若我國出現 MERS 病例，對國人健康、醫療體系及社會之衝擊為何？</div></th>
+        <td data-th="評估內容"><ul class="dash"><li>通報病例致死率約 37%；具共病者 50%，入住加護病房者 67%。本事件 3 例中 1 例死亡、2 例為重症肺部感染。 <span class="cites"><a class="cite" href="#ref-S5" title="衛生福利部疾病管制署：疾病介紹－中東呼吸症候群冠狀病毒感染症">[5]</a><a class="cite" href="#ref-S1" title="烏魯木齊市疾病預防控制中心（烏魯木齊市人民政府網站）：关于乌鲁木齐市3例中东呼吸综合征病例的情况通报">[1]</a></span></li><li>無核准疫苗（候選疫苗仍在發展中），亦無特效治療。 <span class="cites"><a class="cite" href="#ref-S5" title="衛生福利部疾病管制署：疾病介紹－中東呼吸症候群冠狀病毒感染症">[5]</a></span></li><li>人傳人主要限於醫療機構與密切接觸者，隔離、接觸者追蹤與感染管制為可行之防治策略。 <span class="cites"><a class="cite" href="#ref-S6" title="World Health Organization：Middle East respiratory syndrome coronavirus (MERS-CoV) fact sheet">[6]</a><a class="cite" href="#ref-S9" title="衛生福利部疾病管制署：傳染病防治工作手冊：中東呼吸症候群冠狀病毒感染症">[9]</a></span></li><li>疾管署近期曾就網傳「感染新病毒」發稿澄清；發生於中國之 MERS 事件易引發民眾對新興呼吸道疫情之聯想與關注。 <span class="cites"><a class="cite" href="#ref-S11" title="衛生福利部疾病管制署：疾管署新聞稿列表">[11]</a></span><span class="chip">推論</span></li></ul></td>
+        <td data-th="風險等級定義"><ul class="defs">
+          <li><strong>低：</strong>致死率或疾病嚴重性低，具可行之防治策略</li>
+          <li><strong>中：</strong>部分族群可能重症，無疫苗或特效藥，但防治策略可行且醫療量能足以因應</li>
+          <li><strong>高：</strong>致死率或重症比例高，無疫苗及特效治療，且可能造成院內傳播或明顯社會衝擊</li></ul></td>
+        <td data-th="評估結果" class="result">
+          <div class="small muted">衝擊</div>
+          <div><span class="lv lv-low lv-lg"><svg class="ic" aria-hidden="true"><use href="#lvicon-low"/></svg><span>低</span></span></div>
+          <div class="small">
+衝擊 2（低）→ 低
+<div class="algpath">ECDC 圖 3：Q5 是 → Q6 否 ⇒ 低</div>          </div>
+<div class="flag flag-warn small"><svg class="ic" aria-hidden="true"><use href="#i-warn"/></svg>評估者建議「高」</div><ul class="strata"><li>長者及慢性病患者：<span class="lv lv-low "><svg class="ic" aria-hidden="true"><use href="#lvicon-low"/></svg><span>低</span></span><span class="muted small">（建議 高）</span><div class="algpath">ECDC 圖 3：Q5 是 → Q6 否 ⇒ 低</div></li></ul>          <div class="small">信心：<strong>高（良好）</strong></div>
+          <details class="why small"><summary>判斷依據</summary>
+<p><strong>衝擊：</strong>重症可能性高，但預期受影響人數不多。</p>            <p><strong>信心程度理由：</strong>嚴重度資料有 WHO 與疾管署全文一致描述。</p>
+          </details>
+        </td>
+      </tr>
+      <tr class="overall-row">
+        <th scope="row" data-th="評估項目">綜合研判</th>
+        <td data-th="評估內容" colspan="2">烏魯木齊 3 例 MERS 為中國 2015 年以來首見，1 例死亡，通報稱無新增病例。依現有資訊，未來 3 個月我國出現移入、社區流行或院內感染之機率皆極低，綜合研判整體風險為低。但此判斷建立在單一市級通報之上，感染來源、3 例間之關聯與接觸者人數均未公布，信心程度為低；曾於當地就醫、探病或接觸駱駝者之風險為中。在取得感染來源資訊前，應以審慎上限（中）作為整備依據，並於 1 週內再評估。<div class="small muted">計算方式：綜合研判＝各機率類項目「矩陣風險（機率×衝擊）」之最高者，再對應三級（本次由「境外移入風險」決定）。</div></td>
+        <td data-th="評估結果" class="result"><span class="lv lv-low lv-lg"><svg class="ic" aria-hidden="true"><use href="#lvicon-low"/></svg><span>低</span></span><div class="small">信心：<strong>低（不足）</strong></div>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="small muted">註：本評估依據現有資訊判定風險等級，將視新增實證適時調整。</p>
+
+  <section class="hairs" aria-labelledby="hairs-h">
+  <h3 id="hairs-h">交叉核對：UKHSA HAIRS 演算法（不併入矩陣）</h3>
+  <p class="small muted">以我國人口為評估對象（原文之 UK 換為我國）；僅供交叉核對，不併入 ECDC 矩陣。HAIRS 分別報告機率與衝擊，不以矩陣合併；「不確定」依預防原則取較高風險分支。</p>
+  <div class="hairs-summary">
+    <div><span class="label">HAIRS 機率</span> <span class="lv lv-mod "><svg class="ic" aria-hidden="true"><use href="#lvicon-mod"/></svg><span>中</span></span><div class="algpath">HAIRS：我國人口感染機率：Q1 是 → Q3 否 → Q4 不確定（預防原則取「是」） → Q8 是 → Q9 是 → Q10 否 ⇒ 中</div></div>
+    <div><span class="label">HAIRS 衝擊</span> <span class="lv lv-mod "><svg class="ic" aria-hidden="true"><use href="#lvicon-mod"/></svg><span>中</span></span><div class="algpath">HAIRS：對我國人群健康之衝擊：Q1 是 → Q4 是 → Q5 是 → Q8 否 → Q9 不確定（預防原則取「否」） ⇒ 中</div></div>
+    <div><span class="label">對照：ECDC（綜合研判之決定項目）</span> 機率 極低、衝擊 低</div>
+  </div>
+  <div class="table-wrap">
+  <table class="tbl tbl-stack">
+    <caption>HAIRS：我國人口感染機率：機率問題</caption>
+    <thead><tr><th scope="col">問題</th><th scope="col">回答</th><th scope="col">說明</th></tr></thead>
+    <tbody><tr><td data-th="問題"><strong>Q1</strong> 是否為已知之人類疾病？<div class="small muted">Is this a recognised human disease?</div></td><td data-th="回答"><span class="ans ans-y">是</span></td><td data-th="說明">MERS 為已知之人類疾病 <span class="cites"><a class="cite" href="#ref-S5" title="衛生福利部疾病管制署：疾病介紹－中東呼吸症候群冠狀病毒感染症">[5]</a></span></td></tr><tr><td data-th="問題"><strong>Q3</strong> 此疾病是否於我國人類中呈地方性流行？<div class="small muted">Is this disease endemic in humans within the UK?</div></td><td data-th="回答"><span class="ans ans-n">否</span></td><td data-th="說明">臺灣迄今無確定病例 <span class="cites"><a class="cite" href="#ref-S5" title="衛生福利部疾病管制署：疾病介紹－中東呼吸症候群冠狀病毒感染症">[5]</a></span></td></tr><tr><td data-th="問題"><strong>Q4</strong> 此疾病是否於我國動物中呈地方性流行？<div class="small muted">Is this disease endemic in animals in the UK?</div></td><td data-th="回答"><span class="ans ans-u">不確定</span></td><td data-th="說明">我國駱駝飼養情形本次未查得 </td></tr><tr><td data-th="問題"><strong>Q5</strong> 是否有傳入我國動物之途徑？<div class="small muted">Are there routes of introduction into animals in the UK?</div></td><td data-th="回答"><span class="ans ans-u">不確定</span></td><td data-th="說明">我國駱駝活體或產品輸入情形本次未查得 </td></tr><tr><td data-th="問題"><strong>Q6</strong> 是否已有有效措施可減緩這些途徑？<div class="small muted">Are effective measures in place to mitigate against these?</div></td><td data-th="回答"><span class="ans ans-u">不確定</span></td><td data-th="說明">相關動物輸入管制措施本次未查得 </td></tr><tr><td data-th="問題"><strong>Q7</strong> 我國環境條件是否支持該疾病之自然病媒？<div class="small muted">Do environmental conditions in the UK support the natural vectors of disease?</div></td><td data-th="回答"><span class="ans ans-u">不確定</span></td><td data-th="說明">MERS 無病媒；宿主於我國之存在情形未查得 <span class="cites"><a class="cite" href="#ref-S5" title="衛生福利部疾病管制署：疾病介紹－中東呼吸症候群冠狀病毒感染症">[5]</a></span></td></tr><tr><td data-th="問題"><strong>Q8</strong> 是否會有人類暴露？<div class="small muted">Will there be human exposure?</div></td><td data-th="回答"><span class="ans ans-y">是</span></td><td data-th="說明">國人赴中東或新疆旅遊、工作、就醫時可能暴露 <span class="cites"><a class="cite" href="#ref-S1" title="烏魯木齊市疾病預防控制中心（烏魯木齊市人民政府網站）：关于乌鲁木齐市3例中东呼吸综合征病例的情况通报">[1]</a><a class="cite" href="#ref-S5" title="衛生福利部疾病管制署：疾病介紹－中東呼吸症候群冠狀病毒感染症">[5]</a></span></td></tr><tr><td data-th="問題"><strong>Q9</strong> 人類是否高度易感？<div class="small muted">Are humans highly susceptible?</div></td><td data-th="回答"><span class="ans ans-y">是</span></td><td data-th="說明">無疫苗，一般人無既有免疫力 <span class="cites"><a class="cite" href="#ref-S5" title="衛生福利部疾病管制署：疾病介紹－中東呼吸症候群冠狀病毒感染症">[5]</a></span></td></tr><tr><td data-th="問題"><strong>Q10</strong> 此疾病於人類間是否具高度傳染力？<div class="small muted">Is the disease highly infectious in humans?</div></td><td data-th="回答"><span class="ans ans-n">否</span></td><td data-th="說明">社區無持續人傳人 <span class="cites"><a class="cite" href="#ref-S6" title="World Health Organization：Middle East respiratory syndrome coronavirus (MERS-CoV) fact sheet">[6]</a></span></td></tr></tbody>
+  </table>
+  </div>
+  <div class="table-wrap">
+  <table class="tbl tbl-stack">
+    <caption>HAIRS：對我國人群健康之衝擊：衝擊問題</caption>
+    <thead><tr><th scope="col">問題</th><th scope="col">回答</th><th scope="col">說明</th></tr></thead>
+    <tbody><tr><td data-th="問題"><strong>Q1</strong> 是否有人傳人？<div class="small muted">Is there human-to-human spread?</div></td><td data-th="回答"><span class="ans ans-y">是</span></td><td data-th="說明">有人傳人，主要為醫療機構內傳播 <span class="cites"><a class="cite" href="#ref-S6" title="World Health Organization：Middle East respiratory syndrome coronavirus (MERS-CoV) fact sheet">[6]</a><a class="cite" href="#ref-S5" title="衛生福利部疾病管制署：疾病介紹－中東呼吸症候群冠狀病毒感染症">[5]</a></span></td></tr><tr><td data-th="問題"><strong>Q4</strong> 人群是否易感？<div class="small muted">Is the human population susceptible?</div></td><td data-th="回答"><span class="ans ans-y">是</span></td><td data-th="說明">無疫苗，一般人無既有免疫力 <span class="cites"><a class="cite" href="#ref-S5" title="衛生福利部疾病管制署：疾病介紹－中東呼吸症候群冠狀病毒感染症">[5]</a></span></td></tr><tr><td data-th="問題"><strong>Q5</strong> 是否造成人類重症？<div class="small muted">Does it cause severe disease in humans?</div></td><td data-th="回答"><span class="ans ans-y">是</span></td><td data-th="說明">致死率約 37%，長者及慢性病者為高風險族群 <span class="cites"><a class="cite" href="#ref-S5" title="衛生福利部疾病管制署：疾病介紹－中東呼吸症候群冠狀病毒感染症">[5]</a></span></td></tr><tr><td data-th="問題"><strong>Q8</strong> 是否會有相當多人受影響？<div class="small muted">Would a substantial number of people be affected?</div></td><td data-th="回答"><span class="ans ans-n">否</span></td><td data-th="說明">散發病例為主，預期受影響人數不多 <span class="cites"><a class="cite" href="#ref-S6" title="World Health Organization：Middle East respiratory syndrome coronavirus (MERS-CoV) fact sheet">[6]</a></span></td></tr><tr><td data-th="問題"><strong>Q9</strong> 是否有有效介入措施？<div class="small muted">Are effective interventions available?</div></td><td data-th="回答"><span class="ans ans-u">不確定</span></td><td data-th="說明">無疫苗與特效治療，但隔離、接觸者追蹤與感染管制可行 <span class="cites"><a class="cite" href="#ref-S5" title="衛生福利部疾病管制署：疾病介紹－中東呼吸症候群冠狀病毒感染症">[5]</a><a class="cite" href="#ref-S9" title="衛生福利部疾病管制署：傳染病防治工作手冊：中東呼吸症候群冠狀病毒感染症">[9]</a></span></td></tr></tbody>
+  </table>
+  </div>
+  </section>
+
+  <h3 id="matrix-h">機率 × 衝擊風險矩陣</h3>
+  <p class="small muted">點選（或以 Tab 移至後按 Enter）矩陣中的編號可查看該項目之評估內容。項目編號所在位置即該項目之「矩陣風險（機率×衝擊）」，格內文字為矩陣等級；顏色與斜線僅為輔助。「衝擊」項目僅有衝擊分數，不標示於矩陣，其分數決定各機率類項目所在之欄。</p>
+  <div class="matrix-layout">
+    <div class="matrix-wrap">
+      <table class="matrix" aria-labelledby="matrix-h" id="matrix">
+        <thead><tr><td class="corner"><span>機率→</span><span>衝擊↓</span></td><th scope="col">0<span class="ax">無</span></th><th scope="col">1<span class="ax">極低</span></th><th scope="col">2<span class="ax">低</span></th><th scope="col">3<span class="ax">中</span></th><th scope="col">4<span class="ax">高</span></th></tr></thead>
+        <tbody>
+          <tr><th scope="row">1<span class="ax">極低</span></th>
+            <td class="cell cell-none" data-p="0" data-i="1">
+              <span class="cell-lv">無</span>
+              <span class="markers">
+              </span>
+            </td>
+            <td class="cell cell-vlow" data-p="1" data-i="1">
+              <span class="cell-lv">極低</span>
+              <span class="markers">
+              </span>
+            </td>
+            <td class="cell cell-low" data-p="2" data-i="1">
+              <span class="cell-lv">低</span>
+              <span class="markers">
+              </span>
+            </td>
+            <td class="cell cell-low" data-p="3" data-i="1">
+              <span class="cell-lv">低</span>
+              <span class="markers">
+              </span>
+            </td>
+            <td class="cell cell-mod" data-p="4" data-i="1">
+              <span class="cell-lv">中</span>
+              <span class="markers">
+              </span>
+            </td>
+          </tr>
+          <tr><th scope="row">2<span class="ax">低</span></th>
+            <td class="cell cell-none" data-p="0" data-i="2">
+              <span class="cell-lv">無</span>
+              <span class="markers">
+              </span>
+            </td>
+            <td class="cell cell-low" data-p="1" data-i="2">
+              <span class="cell-lv">低</span>
+              <span class="markers">
+<button type="button" class="marker" data-item="R1" aria-label="1. 境外移入風險：機率 極低、衝擊 低、矩陣等級 低">1</button><button type="button" class="marker" data-item="R2" aria-label="2. 國內社區流行風險：機率 極低、衝擊 低、矩陣等級 低">2</button><button type="button" class="marker" data-item="R3" aria-label="3. 院內感染風險：機率 極低、衝擊 低、矩陣等級 低">3</button>              </span>
+            </td>
+            <td class="cell cell-low" data-p="2" data-i="2">
+              <span class="cell-lv">低</span>
+              <span class="markers">
+              </span>
+            </td>
+            <td class="cell cell-mod" data-p="3" data-i="2">
+              <span class="cell-lv">中</span>
+              <span class="markers">
+              </span>
+            </td>
+            <td class="cell cell-mod" data-p="4" data-i="2">
+              <span class="cell-lv">中</span>
+              <span class="markers">
+              </span>
+            </td>
+          </tr>
+          <tr><th scope="row">3<span class="ax">中</span></th>
+            <td class="cell cell-none" data-p="0" data-i="3">
+              <span class="cell-lv">無</span>
+              <span class="markers">
+              </span>
+            </td>
+            <td class="cell cell-low" data-p="1" data-i="3">
+              <span class="cell-lv">低</span>
+              <span class="markers">
+              </span>
+            </td>
+            <td class="cell cell-mod" data-p="2" data-i="3">
+              <span class="cell-lv">中</span>
+              <span class="markers">
+              </span>
+            </td>
+            <td class="cell cell-mod" data-p="3" data-i="3">
+              <span class="cell-lv">中</span>
+              <span class="markers">
+              </span>
+            </td>
+            <td class="cell cell-high" data-p="4" data-i="3">
+              <span class="cell-lv">高</span>
+              <span class="markers">
+              </span>
+            </td>
+          </tr>
+          <tr><th scope="row">4<span class="ax">高</span></th>
+            <td class="cell cell-none" data-p="0" data-i="4">
+              <span class="cell-lv">無</span>
+              <span class="markers">
+              </span>
+            </td>
+            <td class="cell cell-mod" data-p="1" data-i="4">
+              <span class="cell-lv">中</span>
+              <span class="markers">
+              </span>
+            </td>
+            <td class="cell cell-mod" data-p="2" data-i="4">
+              <span class="cell-lv">中</span>
+              <span class="markers">
+              </span>
+            </td>
+            <td class="cell cell-high" data-p="3" data-i="4">
+              <span class="cell-lv">高</span>
+              <span class="markers">
+              </span>
+            </td>
+            <td class="cell cell-vhigh" data-p="4" data-i="4">
+              <span class="cell-lv">極高</span>
+              <span class="markers">
+              </span>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="matrix-detail" id="matrixDetail" aria-live="polite">
+      <p class="muted">請點選矩陣中的項目編號。</p>
+    </div>
+  </div>
+  <div class="matrix-legend">
+<span class="lv lv-none "><svg class="ic" aria-hidden="true"><use href="#lvicon-none"/></svg><span>無</span></span><span class="lv lv-vlow "><svg class="ic" aria-hidden="true"><use href="#lvicon-vlow"/></svg><span>極低</span></span><span class="lv lv-low "><svg class="ic" aria-hidden="true"><use href="#lvicon-low"/></svg><span>低</span></span><span class="lv lv-mod "><svg class="ic" aria-hidden="true"><use href="#lvicon-mod"/></svg><span>中</span></span><span class="lv lv-high "><svg class="ic" aria-hidden="true"><use href="#lvicon-high"/></svg><span>高</span></span><span class="lv lv-vhigh "><svg class="ic" aria-hidden="true"><use href="#lvicon-vhigh"/></svg><span>極高</span></span>    <span class="muted small">依 ECDC 2019 圖 4 排列（列＝衝擊、欄＝機率）。本工具對應三級：無／極低／低→低、中→中、高／極高→高</span>
+  </div>
+  <template id="itemDetails">
+    <div data-item="R1">
+      <h4>1. 境外移入風險</h4>
+      <p>發生機率：<span class="lv lv-low "><svg class="ic" aria-hidden="true"><use href="#lvicon-low"/></svg><span>低</span></span>　矩陣風險（1×2）：<span class="lv lv-low "><svg class="ic" aria-hidden="true"><use href="#lvicon-low"/></svg><span>低</span></span><span class="muted small">（信心 低，不足）</span></p>
+<p class="algpath">ECDC 圖 2.2：Q2 否 ⇒ 極低</p>      <ul class="dash"><li>目前僅 3 例，通報稱無新增病例且密切接觸者無異常；首例發現至今已逾 1 個最長潛伏期。 <span class="cites"><a class="cite" href="#ref-S1" title="烏魯木齊市疾病預防控制中心（烏魯木齊市人民政府網站）：关于乌鲁木齐市3例中东呼吸综合征病例的情况通报">[1]</a><a class="cite" href="#ref-S5" title="衛生福利部疾病管制署：疾病介紹－中東呼吸症候群冠狀病毒感染症">[5]</a></span></li><li>感染來源未公布：若為中東移入之個別病例，風險已隨個案結束；若為當地動物來源或未完全掌握之傳播鏈，暴露可能持續。 <span class="cites"><a class="cite" href="#ref-S1" title="烏魯木齊市疾病預防控制中心（烏魯木齊市人民政府網站）：关于乌鲁木齐市3例中东呼吸综合征病例的情况通报">[1]</a><a class="cite" href="#ref-S3" title="Reuters（Yahoo News 轉載）：China confirms three MERS cases in Xinjiang, says no new cases detected">[3]</a></span></li><li>MERS 於社區無持續人傳人；一般旅客於烏魯木齊之暴露機會極低。 <span class="cites"><a class="cite" href="#ref-S6" title="World Health Organization：Middle East respiratory syndrome coronavirus (MERS-CoV) fact sheet">[6]</a><a class="cite" href="#ref-S5" title="衛生福利部疾病管制署：疾病介紹－中東呼吸症候群冠狀病毒感染症">[5]</a></span></li><li>我國歷年無確定病例，包括 2015 年韓國大規模院內群聚期間。 <span class="cites"><a class="cite" href="#ref-S5" title="衛生福利部疾病管制署：疾病介紹－中東呼吸症候群冠狀病毒感染症">[5]</a></span></li></ul>
+      <p><a href="#item-R1">至風險評估表該列</a></p>
+    </div>
+    <div data-item="R2">
+      <h4>2. 國內社區流行風險</h4>
+      <p>發生機率：<span class="lv lv-low "><svg class="ic" aria-hidden="true"><use href="#lvicon-low"/></svg><span>低</span></span>　矩陣風險（1×2）：<span class="lv lv-low "><svg class="ic" aria-hidden="true"><use href="#lvicon-low"/></svg><span>低</span></span><span class="muted small">（信心 中，尚可）</span></p>
+<p class="algpath">ECDC 圖 2.1：Q1 是 → Q2 否 ⇒ 極低</p>      <ul class="dash"><li>MERS 於流行地區社區亦無持續人傳人。 <span class="cites"><a class="cite" href="#ref-S6" title="World Health Organization：Middle East respiratory syndrome coronavirus (MERS-CoV) fact sheet">[6]</a><a class="cite" href="#ref-S5" title="衛生福利部疾病管制署：疾病介紹－中東呼吸症候群冠狀病毒感染症">[5]</a></span></li><li>我國無確定病例；社區傳播須先有移入病例且未被及時隔離。 <span class="cites"><a class="cite" href="#ref-S5" title="衛生福利部疾病管制署：疾病介紹－中東呼吸症候群冠狀病毒感染症">[5]</a></span></li><li>符合通報定義者 24 小時內通報並隔離收治。 <span class="cites"><a class="cite" href="#ref-S9" title="衛生福利部疾病管制署：傳染病防治工作手冊：中東呼吸症候群冠狀病毒感染症">[9]</a></span></li></ul>
+      <p><a href="#item-R2">至風險評估表該列</a></p>
+    </div>
+    <div data-item="R3">
+      <h4>3. 院內感染風險</h4>
+      <p>發生機率：<span class="lv lv-low "><svg class="ic" aria-hidden="true"><use href="#lvicon-low"/></svg><span>低</span></span>　矩陣風險（1×2）：<span class="lv lv-low "><svg class="ic" aria-hidden="true"><use href="#lvicon-low"/></svg><span>低</span></span><span class="muted small">（信心 低，不足）</span></p>
+<p class="algpath">ECDC 圖 2.1：Q1 是 → Q2 否 ⇒ 極低</p>      <ul class="dash"><li>醫療機構內傳播為 MERS 主要擴大途徑；韓國 2015 年單一移入個案造成 186 人感染。 <span class="cites"><a class="cite" href="#ref-S5" title="衛生福利部疾病管制署：疾病介紹－中東呼吸症候群冠狀病毒感染症">[5]</a><a class="cite" href="#ref-S6" title="World Health Organization：Middle East respiratory syndrome coronavirus (MERS-CoV) fact sheet">[6]</a></span></li><li>本事件自發現至確診歷時 17 天，顯示在非傳統流行區，MERS 不易於第一時間被懷疑。 <span class="cites"><a class="cite" href="#ref-S1" title="烏魯木齊市疾病預防控制中心（烏魯木齊市人民政府網站）：关于乌鲁木齐市3例中东呼吸综合征病例的情况通报">[1]</a></span></li><li>我國醫師對 MERS 之警覺以中東旅遊史為主；具新疆旅遊史之肺炎病人可能不會觸發 MERS 通報。 <span class="cites"><a class="cite" href="#ref-S9" title="衛生福利部疾病管制署：傳染病防治工作手冊：中東呼吸症候群冠狀病毒感染症">[9]</a></span></li><li>烏魯木齊 3 例中 2 例為高齡女性，是否涉及院內暴露未公布。 <span class="cites"><a class="cite" href="#ref-S1" title="烏魯木齊市疾病預防控制中心（烏魯木齊市人民政府網站）：关于乌鲁木齐市3例中东呼吸综合征病例的情况通报">[1]</a></span></li></ul>
+      <p><a href="#item-R3">至風險評估表該列</a></p>
+    </div>
+    <div data-item="R4">
+      <h4>4. 衝擊</h4>
+      <p>衝擊：<span class="lv lv-low "><svg class="ic" aria-hidden="true"><use href="#lvicon-low"/></svg><span>低</span></span><span class="muted small">（信心 高，良好）</span></p>
+<p class="algpath">ECDC 圖 3：Q5 是 → Q6 否 ⇒ 低</p>      <ul class="dash"><li>通報病例致死率約 37%；具共病者 50%，入住加護病房者 67%。本事件 3 例中 1 例死亡、2 例為重症肺部感染。 <span class="cites"><a class="cite" href="#ref-S5" title="衛生福利部疾病管制署：疾病介紹－中東呼吸症候群冠狀病毒感染症">[5]</a><a class="cite" href="#ref-S1" title="烏魯木齊市疾病預防控制中心（烏魯木齊市人民政府網站）：关于乌鲁木齐市3例中东呼吸综合征病例的情况通报">[1]</a></span></li><li>無核准疫苗（候選疫苗仍在發展中），亦無特效治療。 <span class="cites"><a class="cite" href="#ref-S5" title="衛生福利部疾病管制署：疾病介紹－中東呼吸症候群冠狀病毒感染症">[5]</a></span></li><li>人傳人主要限於醫療機構與密切接觸者，隔離、接觸者追蹤與感染管制為可行之防治策略。 <span class="cites"><a class="cite" href="#ref-S6" title="World Health Organization：Middle East respiratory syndrome coronavirus (MERS-CoV) fact sheet">[6]</a><a class="cite" href="#ref-S9" title="衛生福利部疾病管制署：傳染病防治工作手冊：中東呼吸症候群冠狀病毒感染症">[9]</a></span></li><li>疾管署近期曾就網傳「感染新病毒」發稿澄清；發生於中國之 MERS 事件易引發民眾對新興呼吸道疫情之聯想與關注。 <span class="cites"><a class="cite" href="#ref-S11" title="衛生福利部疾病管制署：疾管署新聞稿列表">[11]</a></span></li></ul>
+      <p><a href="#item-R4">至風險評估表該列</a></p>
+    </div>
+  </template>
+
+  <div class="whatif" id="whatif" role="region" aria-labelledby="wi-h">
+    <h3 id="wi-h"><span class="trial-tag">試算</span>情境試算（非正式結果）</h3>
+    <p class="small">調整任一項目之機率（0–4）或衝擊（1–4），查看依同一 ECDC 圖 4 矩陣計算之結果變化（試算直接改分數，不經演算法問題）。<strong>試算不會改變本報告之正式評估結果。</strong></p>
+    <div class="wi-controls">
+      <label>項目<select id="wiItem"></select></label>
+      <label>機率<select id="wiP"></select></label>
+      <label>衝擊<select id="wiI"></select></label>
+      <button type="button" class="btn" id="wiReset">重設</button>
+    </div>
+    <div class="wi-out" aria-live="polite" id="wiOut"></div>
+  </div>
+
+  <section class="who" aria-labelledby="who-h">
+    <h3 id="who-h">並行評估：WHO 2012 風險矩陣</h3>
+    <p class="small muted">依 WHO《Rapid Risk Assessment of Acute Public Health Events》（2012）圖 3a。WHO 未提供題目樹：可能性與後果為<strong>評估者依其表 7、表 8 定義之判斷</strong>（WHO 註明定義可依國情調整）。</p>
+    <p><strong>風險問題：</strong>未來 3 個月內，我國出現自新疆（或中國其他地區）移入之 MERS 病例並造成醫療機構內續發之可能性與後果為何？</p>
+    <div class="table-wrap">
+    <table class="tbl tbl-stack">
+      <thead><tr><th scope="col">對象</th><th scope="col">可能性（表 7）</th><th scope="col">後果（表 8）</th><th scope="col">WHO 風險等級</th><th scope="col">表 6 對應行動</th></tr></thead>
+      <tbody>
+      <tr><td data-th="對象">一般民眾</td>
+        <td data-th="可能性（表 7）">1 極不可能<div class="small muted">極不可能（&lt;5%）：僅 3 例、通報稱無新增，我國歷年零病例；惟感染來源不明，判斷信心低。</div></td>
+        <td data-th="後果（表 8）">3 中度<div class="small muted">中度：若發生，需隔離收治、大規模接觸者追蹤與院內感染管制，對特定醫療機構造成中度干擾；延遲辨識時後果可更嚴重（韓國 2015 年）。 <span class="cites"><a class="cite" href="#ref-S1" title="烏魯木齊市疾病預防控制中心（烏魯木齊市人民政府網站）：关于乌鲁木齐市3例中东呼吸综合征病例的情况通报">[1]</a><a class="cite" href="#ref-S5" title="衛生福利部疾病管制署：疾病介紹－中東呼吸症候群冠狀病毒感染症">[5]</a><a class="cite" href="#ref-S9" title="衛生福利部疾病管制署：傳染病防治工作手冊：中東呼吸症候群冠狀病毒感染症">[9]</a></span></div></td>
+        <td data-th="WHO 風險等級"><span class="lv lv-mod "><svg class="ic" aria-hidden="true"><use href="#lvicon-mod"/></svg><span>中</span></span><div class="small">三級：中</div></td>
+        <td data-th="表 6 對應行動" class="small">須明定應變之角色與責任；需特定監測或防治措施（例：加強監測、額外疫苗接種活動）</td></tr>
+      <tr><td data-th="對象">曾於烏魯木齊就醫、探病、於當地醫療機構工作，或接觸駱駝者</td>
+        <td data-th="可能性（表 7）">2 不太可能</td>
+        <td data-th="後果（表 8）">3 中度<div class="small muted">不太可能（5–29%，取其下緣）：感染來源未排除醫療機構或動物；後果同上。 <span class="cites"><a class="cite" href="#ref-S1" title="烏魯木齊市疾病預防控制中心（烏魯木齊市人民政府網站）：关于乌鲁木齐市3例中东呼吸综合征病例的情况通报">[1]</a><a class="cite" href="#ref-S5" title="衛生福利部疾病管制署：疾病介紹－中東呼吸症候群冠狀病毒感染症">[5]</a></span></div></td>
+        <td data-th="WHO 風險等級"><span class="lv lv-mod "><svg class="ic" aria-hidden="true"><use href="#lvicon-mod"/></svg><span>中</span></span><div class="small">三級：中</div></td>
+        <td data-th="表 6 對應行動" class="small">須明定應變之角色與責任；需特定監測或防治措施（例：加強監測、額外疫苗接種活動）</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="table-wrap">
+    <table class="matrix who-matrix" aria-label="WHO 2012 圖 3a 風險矩陣（本評估位置以 W／G 標示）">
+      <thead><tr><td class="corner"><span>後果→</span><span>可能性↓</span></td><th scope="col">1<span class="ax">極輕微</span></th><th scope="col">2<span class="ax">輕微</span></th><th scope="col">3<span class="ax">中度</span></th><th scope="col">4<span class="ax">重大</span></th><th scope="col">5<span class="ax">嚴重</span></th></tr></thead>
+      <tbody>
+        <tr><th scope="row">5<span class="ax">幾乎確定</span></th>
+          <td class="cell cell-low"><span class="cell-lv">低</span><span class="markers">
+          </span></td>
+          <td class="cell cell-mod"><span class="cell-lv">中</span><span class="markers">
+          </span></td>
+          <td class="cell cell-high"><span class="cell-lv">高</span><span class="markers">
+          </span></td>
+          <td class="cell cell-vhigh"><span class="cell-lv">極高</span><span class="markers">
+          </span></td>
+          <td class="cell cell-vhigh"><span class="cell-lv">極高</span><span class="markers">
+          </span></td>
+</tr>
+        <tr><th scope="row">4<span class="ax">很可能</span></th>
+          <td class="cell cell-low"><span class="cell-lv">低</span><span class="markers">
+          </span></td>
+          <td class="cell cell-mod"><span class="cell-lv">中</span><span class="markers">
+          </span></td>
+          <td class="cell cell-high"><span class="cell-lv">高</span><span class="markers">
+          </span></td>
+          <td class="cell cell-vhigh"><span class="cell-lv">極高</span><span class="markers">
+          </span></td>
+          <td class="cell cell-vhigh"><span class="cell-lv">極高</span><span class="markers">
+          </span></td>
+</tr>
+        <tr><th scope="row">3<span class="ax">可能</span></th>
+          <td class="cell cell-low"><span class="cell-lv">低</span><span class="markers">
+          </span></td>
+          <td class="cell cell-mod"><span class="cell-lv">中</span><span class="markers">
+          </span></td>
+          <td class="cell cell-high"><span class="cell-lv">高</span><span class="markers">
+          </span></td>
+          <td class="cell cell-high"><span class="cell-lv">高</span><span class="markers">
+          </span></td>
+          <td class="cell cell-vhigh"><span class="cell-lv">極高</span><span class="markers">
+          </span></td>
+</tr>
+        <tr><th scope="row">2<span class="ax">不太可能</span></th>
+          <td class="cell cell-low"><span class="cell-lv">低</span><span class="markers">
+          </span></td>
+          <td class="cell cell-low"><span class="cell-lv">低</span><span class="markers">
+          </span></td>
+          <td class="cell cell-mod"><span class="cell-lv">中</span><span class="markers">
+<span class="marker static" title="曾於烏魯木齊就醫、探病、於當地醫療機構工作，或接觸駱駝者">G1</span>          </span></td>
+          <td class="cell cell-high"><span class="cell-lv">高</span><span class="markers">
+          </span></td>
+          <td class="cell cell-high"><span class="cell-lv">高</span><span class="markers">
+          </span></td>
+</tr>
+        <tr><th scope="row">1<span class="ax">極不可能</span></th>
+          <td class="cell cell-low"><span class="cell-lv">低</span><span class="markers">
+          </span></td>
+          <td class="cell cell-low"><span class="cell-lv">低</span><span class="markers">
+          </span></td>
+          <td class="cell cell-mod"><span class="cell-lv">中</span><span class="markers">
+<span class="marker static" title="一般民眾">W</span>          </span></td>
+          <td class="cell cell-high"><span class="cell-lv">高</span><span class="markers">
+          </span></td>
+          <td class="cell cell-high"><span class="cell-lv">高</span><span class="markers">
+          </span></td>
+</tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="small muted">W＝一般民眾；G1＝曾於烏魯木齊就醫、探病、於當地醫療機構工作，或接觸駱駝者。版面依 WHO 圖 3a（列＝可能性、欄＝後果）；顏色依表 6（綠＝低、黃＝中、橙＝高、紅＝極高），格內文字為等級。</p>
+  </section>
+
+  <section class="synthesis" aria-labelledby="synthesis-h">
+    <h3 id="synthesis-h">綜合評估：各架構結果比較</h3>
+    <div class="table-wrap">
+    <table class="tbl tbl-stack">
+      <thead><tr><th scope="col">架構</th><th scope="col">對象</th><th scope="col">原生結果</th><th scope="col">三級對應</th><th scope="col">取得方式</th><th scope="col">主要決定因素</th></tr></thead>
+      <tbody>
+      <tr>
+        <td data-th="架構">ECDC 2019（主要）</td><td data-th="對象">一般民眾</td><td data-th="原生結果">低風險</td>
+        <td data-th="三級對應"><span class="lv lv-low "><svg class="ic" aria-hidden="true"><use href="#lvicon-low"/></svg><span>低</span></span></td>
+        <td data-th="取得方式" class="small">演算法推導（圖 2.1／2.2／3）＋圖 4 矩陣</td><td data-th="主要決定因素" class="small">境外移入風險：機率 極低 × 衝擊 低</td>
+      </tr>
+      <tr class="row-group">
+        <td data-th="架構">ECDC 2019（主要）</td><td data-th="對象">曾於烏魯木齊就醫、探病、於當地醫療機構工作，或接觸駱駝者</td><td data-th="原生結果">中風險</td>
+        <td data-th="三級對應"><span class="lv lv-mod "><svg class="ic" aria-hidden="true"><use href="#lvicon-mod"/></svg><span>中</span></span></td>
+        <td data-th="取得方式" class="small">圖 4 矩陣（分層）</td><td data-th="主要決定因素" class="small">境外移入風險：機率 中 × 衝擊 低</td>
+      </tr>
+      <tr>
+        <td data-th="架構">WHO 2012</td><td data-th="對象">一般民眾</td><td data-th="原生結果">中風險</td>
+        <td data-th="三級對應"><span class="lv lv-mod "><svg class="ic" aria-hidden="true"><use href="#lvicon-mod"/></svg><span>中</span></span></td>
+        <td data-th="取得方式" class="small">評估者依表 7／表 8 判斷＋圖 3a 矩陣</td><td data-th="主要決定因素" class="small">可能性 極不可能 × 後果 中度</td>
+      </tr>
+      <tr class="row-group">
+        <td data-th="架構">WHO 2012</td><td data-th="對象">曾於烏魯木齊就醫、探病、於當地醫療機構工作，或接觸駱駝者</td><td data-th="原生結果">中風險</td>
+        <td data-th="三級對應"><span class="lv lv-mod "><svg class="ic" aria-hidden="true"><use href="#lvicon-mod"/></svg><span>中</span></span></td>
+        <td data-th="取得方式" class="small">評估者依表 7／表 8 判斷＋圖 3a 矩陣</td><td data-th="主要決定因素" class="small">可能性 不太可能 × 後果 中度</td>
+      </tr>
+      <tr>
+        <td data-th="架構">UKHSA HAIRS（交叉核對）</td><td data-th="對象">一般民眾</td><td data-th="原生結果">機率 中・衝擊 中（無合併等級）</td>
+        <td data-th="三級對應"><span class="muted">無合併等級</span></td>
+        <td data-th="取得方式" class="small">演算法推導（機率 Q1–Q10、衝擊 Q1–Q12）</td><td data-th="主要決定因素" class="small">不確定題：機率 Q4；衝擊 Q9</td>
+      </tr>
+      <tr>
+        <td data-th="架構">疫情報導式判斷</td><td data-th="對象">一般民眾</td><td data-th="原生結果">低</td>
+        <td data-th="三級對應"><span class="lv lv-low "><svg class="ic" aria-hidden="true"><use href="#lvicon-low"/></svg><span>低</span></span></td>
+        <td data-th="取得方式" class="small">評估者依各項目風險等級定義之文章式綜合判斷</td><td data-th="主要決定因素" class="small">overall.proposed_level</td>
+      </tr>
+      </tbody>
+    </table>
+    </div>
+    <dl class="synth-kv">
+      <div><dt>綜合等級（ECDC 2019，主要方法）</dt><dd><span class="lv lv-low lv-lg"><svg class="ic" aria-hidden="true"><use href="#lvicon-low"/></svg><span>低</span></span></dd></div>
+      <div><dt>一致性（一般民眾層級）</dt><dd><strong>部分一致</strong><ul><li>WHO 2012：中（高於綜合等級 低）</li></ul></dd></div>
+      <div><dt>審慎上限（ECDC、WHO、文章式判斷之最高者，含高風險族群）</dt><dd><span class="lv lv-mod lv-lg"><svg class="ic" aria-hidden="true"><use href="#lvicon-mod"/></svg><span>中</span></span></dd></div>
+<div><dt>注意事項（族群結果或 HAIRS 分項高於綜合等級）</dt><dd><ul><li>ECDC 2019（主要）／曾於烏魯木齊就醫、探病、於當地醫療機構工作，或接觸駱駝者：中（中風險）</li><li>WHO 2012／曾於烏魯木齊就醫、探病、於當地醫療機構工作，或接觸駱駝者：中（中風險）</li><li>HAIRS 機率：中（對應 中，高於綜合等級）</li><li>HAIRS 衝擊：中（對應 中，高於綜合等級）</li></ul></dd></div>    </dl>
+<div class="synth-note"><strong>評估者說明：</strong>ECDC 推導為低（一般旅客暴露不太可能；衝擊因「不會影響相當人數」為低）。WHO 矩陣較重視後果，給中；HAIRS 之中部分來自多題「不確定」依審慎原則推高。文章式判斷對衝擊為高（致死率高、無疫苗），與 ECDC 之低並列，請審閱者裁定。本事件與 11 月卡達事件之差別在於感染來源不明：卡達 2 例已確認為駱駝職業暴露且事件結束，本事件則無從排除當地動物來源或醫療機構內傳播。因此雖綜合等級同為低，建議在中方或 WHO 公布感染來源前，以審慎上限（中）辦理醫界警覺與邊境衛教。</div>
+    <p class="small muted">綜合等級依使用單位決定採 ECDC 2019 結果；WHO 2012 為評估者判斷之並行矩陣；HAIRS 分別報告機率與衝擊，無合併等級，僅作交叉核對；三級對應與審慎上限為本工具之規則。</p>
+  </section>
+</section>
+
+<!-- 6. Scenarios + IHR ================================================= -->
+<section id="sec-scenario" class="card" aria-labelledby="h-scn">
+  <h2 id="h-scn"><span class="secno">6</span>情境分析與 IHR 附件二篩檢</h2>
+  <div class="scenarios">
+    <article class="scn scn-best">
+      <h3>最佳情境 <span class="lv lv-low "><svg class="ic" aria-hidden="true"><use href="#lvicon-low"/></svg><span>低</span></span></h3>
+      <p>調查確認 3 例為具中東旅遊史或有共同境外暴露之個別病例，兩個潛伏期內無新增。</p>
+<h4>假設</h4><ul><li>中方或 WHO 公布感染來源為境外移入</li><li>密切接觸者監測期滿均無發病</li></ul>      <h4>對我國的意涵</h4><p>事件結束；我國維持例行監測，已採行之提醒可於確認後解除。</p>
+    </article>
+    <article class="scn scn-likely">
+      <h3>最可能情境 <span class="lv lv-low "><svg class="ic" aria-hidden="true"><use href="#lvicon-low"/></svg><span>低</span></span></h3>
+      <p>事件維持於 3 例之侷限規模，感染來源於數週內經 WHO 疾病爆發新聞或官方通報說明；期間我國可能出現少數具新疆旅遊史之疑似通報，經檢驗排除。</p>
+<h4>假設</h4><ul><li>無新增病例</li><li>中方依 IHR 向 WHO 通報並提供流行病學資料</li></ul>      <h4>對我國的意涵</h4><p>重點在取得感染來源資訊、醫界 TOCC 警覺擴及新疆、以及對外說明以免恐慌。</p>
+    </article>
+    <article class="scn scn-worst">
+      <h3>最壞情境 <span class="lv lv-mod "><svg class="ic" aria-hidden="true"><use href="#lvicon-mod"/></svg><span>中</span></span></h3>
+      <p>3 例間存在未被完全掌握之醫療機構內傳播鏈，或當地存在持續之動物感染來源，其後烏魯木齊或其他城市陸續出現病例。</p>
+<h4>假設</h4><ul><li>接觸者匡列不完整</li><li>感染來源持續存在</li><li>資訊公布延遲</li></ul>      <h4>對我國的意涵</h4><p>需將新疆（或更大範圍）列入通報定義之流行地區，提升旅遊疫情建議等級，並強化自該地區入境旅客之健康評估。</p>
+    </article>
+  </div>
+
+  <h3>IHR（2005）附件二決策工具篩檢</h3>
+  <p class="small muted">以事件發生國（中國）之角度套用 IHR 附件二四問題，作為我國研判是否需升級因應之篩檢；非我國之通報義務判定。</p>
+  <div class="table-wrap">
+  <table class="tbl tbl-stack">
+    <thead><tr><th scope="col">問題</th><th scope="col">回答</th><th scope="col">理由</th></tr></thead>
+    <tbody>
+      <tr><td data-th="問題">一、事件對公共衛生的影響是否嚴重？</td><td data-th="回答"><span class="ans ans-y">是</span></td><td data-th="理由">MERS 致死率約 37%；本事件 3 例皆為肺部感染住院、1 例死亡。 <span class="cites"><a class="cite" href="#ref-S1" title="烏魯木齊市疾病預防控制中心（烏魯木齊市人民政府網站）：关于乌鲁木齐市3例中东呼吸综合征病例的情况通报">[1]</a><a class="cite" href="#ref-S5" title="衛生福利部疾病管制署：疾病介紹－中東呼吸症候群冠狀病毒感染症">[5]</a></span></td></tr>
+      <tr><td data-th="問題">二、事件是否不尋常或非預期？</td><td data-th="回答"><span class="ans ans-y">是</span></td><td data-th="理由">發生於中東以外之非傳統流行區、為中國 2015 年以來首見，且感染來源未明。 <span class="cites"><a class="cite" href="#ref-S1" title="烏魯木齊市疾病預防控制中心（烏魯木齊市人民政府網站）：关于乌鲁木齐市3例中东呼吸综合征病例的情况通报">[1]</a><a class="cite" href="#ref-S4" title="Free Malaysia Today：China confirms first MERS cases since 2015, with 1 death">[4]</a></span></td></tr>
+      <tr><td data-th="問題">三、是否有國際傳播的顯著風險？</td><td data-th="回答"><span class="ans ans-u">不確定</span></td><td data-th="理由">通報稱無新增病例，但感染來源與傳播鏈未公布，無從判斷。 <span class="cites"><a class="cite" href="#ref-S1" title="烏魯木齊市疾病預防控制中心（烏魯木齊市人民政府網站）：关于乌鲁木齐市3例中东呼吸综合征病例的情况通报">[1]</a><a class="cite" href="#ref-S3" title="Reuters（Yahoo News 轉載）：China confirms three MERS cases in Xinjiang, says no new cases detected">[3]</a></span></td></tr>
+      <tr><td data-th="問題">四、是否有限制國際旅行或貿易的顯著風險？</td><td data-th="回答"><span class="ans ans-n">否</span></td><td data-th="理由">本次未查得任何國家或 WHO 採取旅行或貿易限制。 <span class="cites"><a class="cite" href="#ref-S7" title="European Centre for Disease Prevention and Control：Updates for Middle East respiratory syndrome coronavirus (MERS-CoV)">[7]</a></span></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="ihr-result"><strong>篩檢結果：</strong>四問題中 2 項為「是」（≥2），符合附件二通報門檻。</p>
+</section>
+
+<!-- 7. Recommendations ================================================= -->
+<section id="sec-recs" class="card" aria-labelledby="h-recs">
+  <h2 id="h-recs"><span class="secno">7</span>建議事項</h2>
+  <div class="filters" role="group" aria-label="篩選建議事項">
+    <label>類別<select id="fCat"><option value="">全部</option><option>跨部會與國際合作</option><option>監測通報</option><option>醫療整備</option><option>邊境檢疫</option><option>實驗室檢驗</option><option>風險溝通</option></select></label>
+    <label>優先順序<select id="fPri"><option value="">全部</option><option>高</option><option>中</option><option>低</option></select></label>
+    <label>時程<select id="fTime"><option value="">全部</option><option>24小時</option><option>1週</option><option>1個月</option></select></label>
+    <span class="muted small" id="fCount" aria-live="polite">共 8 項</span>
+  </div>
+  <ul class="recs" id="recList">
+    <li class="rec" data-cat="跨部會與國際合作" data-pri="高" data-time="24小時">
+      <div class="rec-head"><span class="chip">跨部會與國際合作</span><span class="pri pri-h">優先：高</span><span class="chip">24小時</span><span class="muted small">A1</span></div>
+      <p>經 IHR 國家對口單位及 WHO 管道，向中方查證：感染來源、個案旅遊史與動物接觸史、3 例間之關聯、是否涉及醫療機構內傳播、密切接觸者人數與監測期程、病毒基因定序結果。 <span class="cites"><a class="cite" href="#ref-S1" title="烏魯木齊市疾病預防控制中心（烏魯木齊市人民政府網站）：关于乌鲁木齐市3例中东呼吸综合征病例的情况通报">[1]</a><a class="cite" href="#ref-S3" title="Reuters（Yahoo News 轉載）：China confirms three MERS cases in Xinjiang, says no new cases detected">[3]</a></span></p>
+      <div class="small muted">主責：疾管署（建議：疫情中心／IHR 對口窗口）｜理由：現有風險判斷之信心取決於這些尚未公布之資訊</div>
+    </li>
+    <li class="rec" data-cat="監測通報" data-pri="高" data-time="24小時">
+      <div class="rec-head"><span class="chip">監測通報</span><span class="pri pri-h">優先：高</span><span class="chip">24小時</span><span class="muted small">A2</span></div>
+      <p>將本事件登錄國際重要疫情並每日追蹤中國國家疾控局、新疆與烏魯木齊官方通報、WHO 疾病爆發新聞及鄰近國家（哈薩克、吉爾吉斯等）消息。 <span class="cites"><a class="cite" href="#ref-S1" title="烏魯木齊市疾病預防控制中心（烏魯木齊市人民政府網站）：关于乌鲁木齐市3例中东呼吸综合征病例的情况通报">[1]</a><a class="cite" href="#ref-S7" title="European Centre for Disease Prevention and Control：Updates for Middle East respiratory syndrome coronavirus (MERS-CoV)">[7]</a></span></p>
+      <div class="small muted">主責：疾管署（建議：疫情中心）｜理由：事件公布當日、資訊仍在發展</div>
+    </li>
+    <li class="rec" data-cat="醫療整備" data-pri="高" data-time="24小時">
+      <div class="rec-head"><span class="chip">醫療整備</span><span class="pri pri-h">優先：高</span><span class="chip">24小時</span><span class="muted small">A3</span></div>
+      <p>發布致醫界通函：發病前 14 日內具新疆（烏魯木齊）旅遊、就醫或探病史之肺炎或急性呼吸道感染病人，應將 MERS 納入鑑別診斷、採集下呼吸道檢體並通報；就醫時落實 TOCC 與感染管制。 <span class="cites"><a class="cite" href="#ref-S1" title="烏魯木齊市疾病預防控制中心（烏魯木齊市人民政府網站）：关于乌鲁木齐市3例中东呼吸综合征病例的情况通报">[1]</a><a class="cite" href="#ref-S9" title="衛生福利部疾病管制署：傳染病防治工作手冊：中東呼吸症候群冠狀病毒感染症">[9]</a><a class="cite" href="#ref-S5" title="衛生福利部疾病管制署：疾病介紹－中東呼吸症候群冠狀病毒感染症">[5]</a></span></p>
+      <div class="small muted">主責：疾管署（建議：急性傳染病組）｜理由：烏魯木齊歷時 17 天才確診；我國警覺以中東旅遊史為主，新疆不在既有聯想範圍</div>
+    </li>
+    <li class="rec" data-cat="監測通報" data-pri="高" data-time="1週">
+      <div class="rec-head"><span class="chip">監測通報</span><span class="pri pri-h">優先：高</span><span class="chip">1週</span><span class="muted small">A4</span></div>
+      <p>檢視 MERS 通報定義之流行地區範圍，評估是否暫時納入中國新疆烏魯木齊，並訂定納入與移除之條件。 <span class="cites"><a class="cite" href="#ref-S9" title="衛生福利部疾病管制署：傳染病防治工作手冊：中東呼吸症候群冠狀病毒感染症">[9]</a></span></p>
+      <div class="small muted">主責：疾管署（建議：急性傳染病組會同疫情中心）｜理由：通報定義之流行病學條件決定疑似個案能否被通報</div>
+    </li>
+    <li class="rec" data-cat="邊境檢疫" data-pri="高" data-time="1週">
+      <div class="rec-head"><span class="chip">邊境檢疫</span><span class="pri pri-h">優先：高</span><span class="chip">1週</span><span class="muted small">A5</span></div>
+      <p>將中國新疆（烏魯木齊）列為 MERS 旅遊疫情建議第一級注意，並對自當地入境、有發燒或呼吸道症狀之旅客加強健康評估與衛教。 <span class="cites"><a class="cite" href="#ref-S8" title="衛生福利部疾病管制署：國際間旅遊疫情建議等級開放資料（JSON）">[8]</a><a class="cite" href="#ref-S1" title="烏魯木齊市疾病預防控制中心（烏魯木齊市人民政府網站）：关于乌鲁木齐市3例中东呼吸综合征病例的情况通报">[1]</a></span></p>
+      <div class="small muted">主責：疾管署（建議：疫情中心會同檢疫單位）｜理由：比照卡達 2 例散發病例於 12/04 列第一級之作法；本事件病例數與嚴重度不低於卡達，且感染來源不明</div>
+    </li>
+    <li class="rec" data-cat="實驗室檢驗" data-pri="中" data-time="1週">
+      <div class="rec-head"><span class="chip">實驗室檢驗</span><span class="pri pri-m">優先：中</span><span class="chip">1週</span><span class="muted small">A6</span></div>
+      <p>確認現行 MERS-CoV 檢驗試劑與流程之備量，並於取得本事件病毒序列後，確認檢驗方法可偵測該病毒株。 <span class="cites"><a class="cite" href="#ref-S5" title="衛生福利部疾病管制署：疾病介紹－中東呼吸症候群冠狀病毒感染症">[5]</a></span></p>
+      <div class="small muted">主責：疾管署（建議：檢驗及疫苗研製中心）｜理由：本事件病毒之分支與變異情形未公布</div>
+    </li>
+    <li class="rec" data-cat="風險溝通" data-pri="中" data-time="24小時">
+      <div class="rec-head"><span class="chip">風險溝通</span><span class="pri pri-m">優先：中</span><span class="chip">24小時</span><span class="muted small">A7</span></div>
+      <p>主動對外說明：MERS 非新病毒、社區無持續人傳人、我國無病例及已採取之措施；提醒赴新疆民眾避免接觸駱駝、非必要避免前往當地醫療院所，返國 14 天內有症狀應戴口罩就醫並告知旅遊史。 <span class="cites"><a class="cite" href="#ref-S11" title="衛生福利部疾病管制署：疾管署新聞稿列表">[11]</a><a class="cite" href="#ref-S6" title="World Health Organization：Middle East respiratory syndrome coronavirus (MERS-CoV) fact sheet">[6]</a></span></p>
+      <div class="small muted">主責：疾管署（建議：公關室）｜理由：近期已有網傳「新病毒」之疑慮，及早說明可避免恐慌</div>
+    </li>
+    <li class="rec" data-cat="跨部會與國際合作" data-pri="中" data-time="1週">
+      <div class="rec-head"><span class="chip">跨部會與國際合作</span><span class="pri pri-m">優先：中</span><span class="chip">1週</span><span class="muted small">A8</span></div>
+      <p>透過陸委會、海基會及臺商組織管道，向在新疆之國人與臺商傳遞防護與返臺就醫資訊。 <span class="cites"><a class="cite" href="#ref-S1" title="烏魯木齊市疾病預防控制中心（烏魯木齊市人民政府網站）：关于乌鲁木齐市3例中东呼吸综合征病例的情况通报">[1]</a></span></p>
+      <div class="small muted">主責：疾管署會同陸委會（建議）｜理由：當地國人為最可能之暴露族群</div>
+    </li>
+  </ul>
+  <p class="muted" id="recEmpty" hidden>沒有符合篩選條件的建議事項。</p>
+</section>
+
+<!-- 8. Limitations / method / refs ===================================== -->
+<section id="sec-limits" class="card" aria-labelledby="h-lim">
+  <h2 id="h-lim"><span class="secno">8</span>限制與不確定性、方法說明、參考資料</h2>
+  <h3>限制與不確定性</h3>
+  <ul class="bullets"><li>事件事實僅有單一市級官方通報；媒體報導均轉述該通報，WHO 與中國國家級機關截至資料截止時間無獨立說明。新華社、路透社等報導僅取得搜尋摘要。</li><li>通報未提供感染來源、旅遊史、動物接觸史、3 例間之關聯、各例發病日、密切接觸者人數及病毒基因資訊；本報告對這些事項之敘述均為推論並已標示。</li><li>本評估於事件公布當日完成，資訊仍在發展，結論可能隨調查結果大幅改變；建議 1 週內或任一觸發指標出現時再評估。</li><li>我國現行 MERS 通報定義之流行地區清單、臺灣與新疆間之旅運量、在當地之國人人數、我國駱駝飼養與輸入情形均未取得。</li><li>新疆駱駝之血清學資料僅取得文獻之搜尋摘要，且為 2020 年發表，不代表現況。</li><li>ECDC 演算法之是／否提問較粗略；WHO 2012 矩陣之可能性與後果為評估者依其表 7、表 8 定義所作判斷。</li><li>本評估依現有資訊判定，將視新增實證適時調整。</li></ul>
+  <p>本風險評估係依據現有資訊判定風險等級，將視新增實證適時調整判定。</p>
+
+  <details class="issues" >
+    <summary>自動檢核結果：錯誤 0、警告 6、提示 2</summary>
+    <ul><li class="iss iss-warning"><span class="iss-sev">警告</span>未引證：「WHO 尚未就本事件發布疾病爆發新聞或風險評估（截至本報告資料截止時間）。…」<code>international.summary</code></li><li class="iss iss-warning"><span class="iss-sev">警告</span>未引證：「臺灣與烏魯木齊間之航班、國人赴新疆旅遊及當地臺商人數，本次未取得。…」<code>taiwan.border_travel</code></li><li class="iss iss-warning"><span class="iss-sev">警告</span>陳述 C1：支持來源僅取得搜尋摘要，未讀取全文<code>claims[C1]</code></li><li class="iss iss-warning"><span class="iss-sev">警告</span>陳述 C2：支持來源僅取得搜尋摘要，未讀取全文<code>claims[C2]</code></li><li class="iss iss-warning"><span class="iss-sev">警告</span>衝擊：評估者文章式判斷「高」，ECDC 推導分數對應「低」（衝擊 2）；兩者並列<code>risk_items[R4]</code></li><li class="iss iss-warning"><span class="iss-sev">警告</span>衝擊／長者及慢性病患者：文章式判斷「高」，分數對應「低」；兩者並列<code>risk_items[R4]</code></li><li class="iss iss-info"><span class="iss-sev">提示</span>境外移入風險／曾於烏魯木齊就醫、探病、於當地醫療機構工作，或接觸駱駝者（機率）：Q2 答「不確定」，依 ECDC 預防原則取較高風險分支（ECDC 圖 2.2：Q2 不確定（預防原則取「是」） → Q3 是 → Q4 否 ⇒ 中）<code>risk_items[R1].strata[0]</code></li><li class="iss iss-info"><span class="iss-sev">提示</span>境外移入風險：分層「曾於烏魯木齊就醫、探病、於當地醫療機構工作，或接觸駱駝者」之矩陣風險「中」（三級：中）高於整體（低），決策摘要應明列<code>risk_items[R1]</code></li></ul>
+  </details>
+
+  <h3>方法說明</h3>
+  <ol class="method">
+    <li><strong>事件型監測（EBS）分流與查證：</strong>擷取新聞中可查證陳述，以多來源交叉比對判定「已證實／部分證實／無法證實／與官方資訊不符／過時」，來源依「官方衛生機關/國際組織 &gt; 同儕審查文獻 &gt; 主流媒體 &gt; 社群/未知」分級。規則：「已證實」須至少 1 個具網址且與新聞不同發布者之支持來源。</li>
+    <li><strong>證據蒐集順序（依疾管署《疫情報導》風險評估文章）：</strong>病原/傳播特性 → 國際疫情概況 → 我國現況（監測、檢驗量能、病媒/宿主、法定傳染病分類）→ 風險評估 → 建議。</li>
+    <li><strong>風險估計（ECDC 2019《Operational tool on rapid risk assessment methodology》）：</strong>機率依圖 2.1（國內感染／傳播）或圖 2.2（國人境外感染，本工具用於「境外移入」）之問題推導為無／極低／低／中／高；衝擊依圖 3 推導為極低／低／中／高；「不確定」依 ECDC 預防原則取較高風險分支。機率×衝擊依圖 4 得「矩陣風險」（無～極高）。如疾管署原文章，機率類項目之評估結果為發生機率，衝擊另列；綜合研判取各機率類項目之最高矩陣風險。三級對應（機率 0–2 低、3 中、4 高；衝擊 1–2 低、3 中、4 高；矩陣 無／極低／低→低、中→中、高／極高→高）為本工具之調整。</li>
+    <li><strong>信心程度（ECDC Box 2／HAIRS 附錄 B）：</strong>低＝不足、中＝尚可、高＝良好；依來源數量、等級與取得方式自動設上限之規則為本工具自訂。</li>
+    <li><strong>並行評估與綜合評估：</strong>WHO 2012《Rapid Risk Assessment of Acute Public Health Events》圖 3a 矩陣（可能性 5 級 × 後果 5 級，依表 7、表 8 由評估者判斷；表 6 對應行動）與 ECDC 結果並列；綜合等級採 ECDC 2019，另列一致性、審慎上限與評估者說明。</li>
+    <li><strong>升級篩檢與交叉核對：</strong>IHR（2005）附件二四問題（≥2 項「是」即達通報門檻）；人畜共通／新興病原另以 UKHSA HAIRS 機率與衝擊演算法交叉核對（分別報告，不併入矩陣）。</li>
+    <li><strong>決策支援：</strong>觸發指標、三種情境、決策選項比較（優缺點、主責單位、時程）與再評估日期。</li>
+  </ol>
+  <div class="table-wrap">
+  <table class="tbl mini-matrix">
+    <caption>ECDC 2019 圖 4 風險排序矩陣（ecdc-2019-fig4）：列＝衝擊，欄＝機率</caption>
+    <thead><tr><th scope="col">衝擊＼機率</th><th scope="col">無<span class="small muted"> None</span></th><th scope="col">極低<span class="small muted"> Very low</span></th><th scope="col">低<span class="small muted"> Low</span></th><th scope="col">中<span class="small muted"> Moderate</span></th><th scope="col">高<span class="small muted"> High</span></th></tr></thead>
+    <tbody><tr><th scope="row">極低<span class="small muted"> Very low</span></th><td>無</td><td>極低</td><td>低</td><td>低</td><td>中</td></tr><tr><th scope="row">低<span class="small muted"> Low</span></th><td>無</td><td>低</td><td>低</td><td>中</td><td>中</td></tr><tr><th scope="row">中<span class="small muted"> Moderate</span></th><td>無</td><td>低</td><td>中</td><td>中</td><td>高</td></tr><tr><th scope="row">高<span class="small muted"> High</span></th><td>無</td><td>中</td><td>中</td><td>高</td><td>極高</td></tr></tbody>
+  </table>
+  </div>
+  <p class="small muted">工具版本 0.1.0｜方法版本 2026.11-v2-ecdc｜產出模式：claude-code-skill（claude-fable-5-2）｜以 Claude Code 技能路徑產出。全文讀取：www.wlmq.gov.cn（通報原文）、cdc.gov.tw、who.int、ecdc.europa.eu；新華社、路透社等媒體及中國國家疾控局網站未連線，僅取得搜尋摘要。事件公布當日評估，資訊仍在發展。</p>
+
+  <h3>參考資料</h3>
+  <ol class="refs">
+    <li id="ref-S1">
+      <span class="ref-id">S1</span>
+<a href="https://www.wlmq.gov.cn/wlmqs/c119054/202612/1f17bf8f205e42b7b5b2755fafce4a09.shtml" rel="noopener noreferrer">关于乌鲁木齐市3例中东呼吸综合征病例的情况通报</a>.
+      烏魯木齊市疾病預防控制中心（烏魯木齊市人民政府網站）. 2026-12-18.      <span class="muted small">官方衛生機關/國際組織｜取得方式：全文｜取用 2026-12-18｜被查證之新聞｜被查證之通報；事件所在地之官方第一手來源</span>
+<div class="url small">https://www.wlmq.gov.cn/wlmqs/c119054/202612/1f17bf8f205e42b7b5b2755fafce4a09.shtml</div>    </li>
+    <li id="ref-S2">
+      <span class="ref-id">S2</span>
+<a href="https://www.news.cn/local/20261218/c267bac2a95741d99bda1964f1a50ee4/c.html" rel="noopener noreferrer">关于乌鲁木齐市3例中东呼吸综合征病例的情况通报</a>.
+      新華網. 2026-12-18.      <span class="muted small">主流媒體｜取得方式：搜尋摘要｜取用 2026-12-18｜轉載同一份通報，非獨立查證；僅取得搜尋摘要</span>
+<div class="url small">https://www.news.cn/local/20261218/c267bac2a95741d99bda1964f1a50ee4/c.html</div>    </li>
+    <li id="ref-S3">
+      <span class="ref-id">S3</span>
+<a href="https://www.yahoo.com/news/world/articles/china-confirms-three-mers-cases-104400152.html" rel="noopener noreferrer">China confirms three MERS cases in Xinjiang, says no new cases detected</a>.
+      Reuters（Yahoo News 轉載）. 2026-12-18.      <span class="muted small">主流媒體｜取得方式：搜尋摘要｜取用 2026-12-18｜僅取得搜尋摘要</span>
+<div class="url small">https://www.yahoo.com/news/world/articles/china-confirms-three-mers-cases-104400152.html</div>    </li>
+    <li id="ref-S4">
+      <span class="ref-id">S4</span>
+<a href="https://www.freemalaysiatoday.com/category/highlight/2026/12/18/china-confirms-first-mers-cases-since-2015-with-one-death" rel="noopener noreferrer">China confirms first MERS cases since 2015, with 1 death</a>.
+      Free Malaysia Today. 2026-12-18.      <span class="muted small">主流媒體｜取得方式：搜尋摘要｜取用 2026-12-18｜僅取得標題與搜尋摘要</span>
+<div class="url small">https://www.freemalaysiatoday.com/category/highlight/2026/12/18/china-confirms-first-mers-cases-since-2015-with-one-death</div>    </li>
+    <li id="ref-S5">
+      <span class="ref-id">S5</span>
+<a href="https://www.cdc.gov.tw/Category/Page/gVEmUF0UzFMFcsMeTn_bHg" rel="noopener noreferrer">疾病介紹－中東呼吸症候群冠狀病毒感染症</a>.
+      衛生福利部疾病管制署. 2026-08-20.      <span class="muted small">官方衛生機關/國際組織｜取得方式：全文｜取用 2026-12-18｜頁面標示最後更新日期 2026/8/20</span>
+<div class="url small">https://www.cdc.gov.tw/Category/Page/gVEmUF0UzFMFcsMeTn_bHg</div>    </li>
+    <li id="ref-S6">
+      <span class="ref-id">S6</span>
+<a href="https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus-(mers-cov)" rel="noopener noreferrer">Middle East respiratory syndrome coronavirus (MERS-CoV) fact sheet</a>.
+      World Health Organization.      <span class="muted small">官方衛生機關/國際組織｜取得方式：全文｜取用 2026-12-18</span>
+<div class="url small">https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus-(mers-cov)</div>    </li>
+    <li id="ref-S7">
+      <span class="ref-id">S7</span>
+<a href="https://www.ecdc.europa.eu/en/public-health-events/2012-EIP-00049" rel="noopener noreferrer">Updates for Middle East respiratory syndrome coronavirus (MERS-CoV)</a>.
+      European Centre for Disease Prevention and Control. 2026-11-30.      <span class="muted small">官方衛生機關/國際組織｜取得方式：全文｜取用 2026-12-18｜最新一則資料截至 2026-11-30，尚未納入本事件</span>
+<div class="url small">https://www.ecdc.europa.eu/en/public-health-events/2012-EIP-00049</div>    </li>
+    <li id="ref-S8">
+      <span class="ref-id">S8</span>
+<a href="https://www.cdc.gov.tw/CountryEpidLevel/ExportJSON" rel="noopener noreferrer">國際間旅遊疫情建議等級開放資料（JSON）</a>.
+      衛生福利部疾病管制署. 2026-12-04.      <span class="muted small">官方衛生機關/國際組織｜取得方式：全文｜取用 2026-12-18｜2026-12-18 下載；最新一筆紀錄日期為 2026-12-04</span>
+<div class="url small">https://www.cdc.gov.tw/CountryEpidLevel/ExportJSON</div>    </li>
+    <li id="ref-S9">
+      <span class="ref-id">S9</span>
+<a href="https://www.cdc.gov.tw/uploads/files/066e20f4-94e1-4ae5-a989-8475158ddee5.pdf" rel="noopener noreferrer">傳染病防治工作手冊：中東呼吸症候群冠狀病毒感染症</a>.
+      衛生福利部疾病管制署. 2015-06-01.      <span class="muted small">官方衛生機關/國際組織｜取得方式：全文｜取用 2026-12-18｜通報定義之流行地區清單載於另一份「病例定義暨檢體採檢送驗事項」，本次未取得</span>
+<div class="url small">https://www.cdc.gov.tw/uploads/files/066e20f4-94e1-4ae5-a989-8475158ddee5.pdf</div>    </li>
+    <li id="ref-S10">
+      <span class="ref-id">S10</span>
+<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6977179" rel="noopener noreferrer">Middle East Respiratory Syndrome Coronavirus Antibodies in Bactrian and Hybrid Camels from Dubai (mSphere 2020)</a>.
+      mSphere（PubMed Central）.      <span class="muted small">同儕審查文獻｜取得方式：搜尋摘要｜取用 2026-12-18｜pmc 未連線；內容取自搜尋摘要</span>
+<div class="url small">https://pmc.ncbi.nlm.nih.gov/articles/PMC6977179</div>    </li>
+    <li id="ref-S11">
+      <span class="ref-id">S11</span>
+<a href="https://www.cdc.gov.tw/Bulletin/List/MmgtpeidAR5Ooai4-fgHzQ" rel="noopener noreferrer">疾管署新聞稿列表</a>.
+      衛生福利部疾病管制署.      <span class="muted small">官方衛生機關/國際組織｜取得方式：全文｜取用 2026-12-18｜2026-12-18 讀取第 1 頁及以「MERS」關鍵字搜尋之結果</span>
+<div class="url small">https://www.cdc.gov.tw/Bulletin/List/MmgtpeidAR5Ooai4-fgHzQ</div>    </li>
+  </ol>
+
+  <div class="disclaimer final" role="note">
+    <svg class="ic" aria-hidden="true"><use href="#i-warn"/></svg>
+    <div><strong>免責聲明：</strong>本報告由 AI 協助蒐集證據並產生草稿，風險等級由確定性規則計算；所有內容須經流行病學專業人員審閱、確認來源後方可使用。資料截止時間：2026-12-18 17:10（UTC+08:00）。</div>
+  </div>
+</section>
+</main>
+
+<div class="tooltip" id="tip" role="tooltip" hidden></div>
+<script type="application/json" id="report-data">{"matrix":{"0":{"1":"無","2":"無","3":"無","4":"無"},"1":{"1":"極低","2":"低","3":"低","4":"中"},"2":{"1":"低","2":"低","3":"中","4":"中"},"3":{"1":"低","2":"中","3":"中","4":"高"},"4":{"1":"中","2":"中","3":"高","4":"極高"}},"matrixTo3":{"無":"低","極低":"低","低":"低","中":"中","高":"高","極高":"高"},"impactTo3":{"1":"低","2":"低","3":"中","4":"高"},"probTo3":{"0":"低","1":"低","2":"低","3":"中","4":"高"},"pLabels":{"0":"無","1":"極低","2":"低","3":"中","4":"高"},"iLabels":{"1":"極低","2":"低","3":"中","4":"高"},"levelClass":{"無":"none","極低":"vlow","低":"low","中":"mod","高":"high","極高":"vhigh"},"items":[{"id":"R1","n":1,"name":"境外移入風險","kind":"機率","p":1,"i":null,"inherit":true,"computed":"低","matrix":"低","matrix3":"低","proposed":"低","confidence":"低"},{"id":"R2","n":2,"name":"國內社區流行風險","kind":"機率","p":1,"i":null,"inherit":true,"computed":"低","matrix":"低","matrix3":"低","proposed":"低","confidence":"中"},{"id":"R3","n":3,"name":"院內感染風險","kind":"機率","p":1,"i":null,"inherit":true,"computed":"低","matrix":"低","matrix3":"低","proposed":"低","confidence":"低"},{"id":"R4","n":4,"name":"衝擊","kind":"衝擊","p":null,"i":2,"inherit":false,"computed":"低","matrix":null,"matrix3":null,"proposed":"高","confidence":"高"}],"overall":{"computed":"低","matrix":"低","p":1,"i":2,"from":"R1"},"timeseries":[]}</script>
+<script>(function () {
+  "use strict";
+  var data;
+  try { data = JSON.parse(document.getElementById("report-data").textContent); } catch (e) { data = null; }
+
+  function $(id) { return document.getElementById(id); }
+  function el(tag, cls, text) { var n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; }
+
+  /* ---------- theme ---------------------------------------------------- */
+  var THEMES = ["auto", "light", "dark"];
+  var THEME_LABEL = { auto: "主題：自動", light: "主題：淺色", dark: "主題：深色" };
+  function applyTheme(t) {
+    if (t === "auto") document.documentElement.removeAttribute("data-theme");
+    else document.documentElement.setAttribute("data-theme", t);
+    var b = $("themeBtn"); if (b) b.textContent = THEME_LABEL[t];
+  }
+  var theme = "auto";
+  try { theme = localStorage.getItem("epi-risk-theme") || "auto"; } catch (e) { /* storage unavailable */ }
+  if (THEMES.indexOf(theme) < 0) theme = "auto";
+  applyTheme(theme);
+  if ($("themeBtn")) $("themeBtn").addEventListener("click", function () {
+    theme = THEMES[(THEMES.indexOf(theme) + 1) % THEMES.length];
+    applyTheme(theme);
+    try { localStorage.setItem("epi-risk-theme", theme); } catch (e) { /* ignore */ }
+  });
+
+  /* ---------- print: expand all <details> ------------------------------- */
+  var reopened = [];
+  window.addEventListener("beforeprint", function () {
+    reopened = [];
+    document.querySelectorAll("details:not([open])").forEach(function (d) { d.open = true; reopened.push(d); });
+  });
+  window.addEventListener("afterprint", function () { reopened.forEach(function (d) { d.open = false; }); reopened = []; });
+  if ($("printBtn")) $("printBtn").addEventListener("click", function () { window.print(); });
+
+  /* ---------- tooltip --------------------------------------------------- */
+  var tip = $("tip");
+  function showTip(text, x, y) {
+    if (!tip) return;
+    tip.textContent = text; tip.hidden = false;
+    var w = tip.offsetWidth, h = tip.offsetHeight;
+    var left = Math.min(Math.max(8, x + 12), window.innerWidth - w - 8);
+    var top = y - h - 10; if (top < 8) top = y + 16;
+    tip.style.left = left + "px"; tip.style.top = top + "px";
+  }
+  function hideTip() { if (tip) tip.hidden = true; }
+  document.querySelectorAll(".bar-row[data-tip]").forEach(function (row) {
+    row.addEventListener("pointermove", function (ev) { showTip(row.getAttribute("data-tip"), ev.clientX, ev.clientY); });
+    row.addEventListener("pointerleave", hideTip);
+    row.addEventListener("focus", function () { var r = row.getBoundingClientRect(); showTip(row.getAttribute("data-tip"), r.left + r.width / 2, r.top); });
+    row.addEventListener("blur", hideTip);
+  });
+
+  if (!data) return;
+
+  /* ---------- matrix detail -------------------------------------------- */
+  var detail = $("matrixDetail");
+  var tpl = $("itemDetails");
+  function showItem(id, btn) {
+    if (!detail || !tpl) return;
+    var src = tpl.content.querySelector('[data-item="' + CSS.escape(id) + '"]');
+    detail.innerHTML = "";
+    if (src) detail.appendChild(src.cloneNode(true));
+    document.querySelectorAll(".marker[data-item]").forEach(function (m) { m.setAttribute("aria-pressed", m === btn ? "true" : "false"); });
+  }
+  document.querySelectorAll(".marker[data-item]").forEach(function (m) {
+    m.setAttribute("aria-pressed", "false");
+    m.addEventListener("click", function () { showItem(m.getAttribute("data-item"), m); });
+  });
+
+  /* ---------- what-if (試算) -------------------------------------------- */
+  var M = data.matrix, M3 = data.matrixTo3, I3 = data.impactTo3, P3 = data.probTo3;
+  var ORDER = { "無": 0, "極低": 1, "低": 2, "中": 3, "高": 4, "極高": 5 };
+  var items = data.items;
+  var trial = {};
+  function resetTrial() { trial = {}; items.forEach(function (it) { trial[it.id] = { p: it.p, i: it.inherit ? null : it.i }; }); }
+  resetTrial();
+
+  function compute(state) {
+    var shared = null;
+    items.forEach(function (it) { if (it.kind === "衝擊") { var v = state[it.id].i; if (shared === null || v > shared) shared = v; } });
+    var res = {}, best = null;
+    items.forEach(function (it) {
+      var s = state[it.id];
+      if (it.kind === "衝擊") { res[it.id] = { level: I3[String(s.i)], matrix: null, p: null, i: s.i }; return; }
+      var ii = s.i == null ? shared : s.i;
+      var m = M[String(s.p)][String(ii)];
+      // item result = probability of occurrence alone (article convention); P x I kept as matrix risk
+      res[it.id] = { level: P3[String(s.p)], matrix: m, p: s.p, i: ii };
+      if (!best || ORDER[m] > ORDER[best.matrix] || (ORDER[m] === ORDER[best.matrix] && s.p > best.p)) best = { matrix: m, p: s.p, i: ii, id: it.id };
+    });
+    return { items: res, overall: best ? { level: M3[best.matrix], matrix: best.matrix, from: best.id } : null };
+  }
+  var official = compute(trial);
+
+  var selItem = $("wiItem"), selP = $("wiP"), selI = $("wiI"), out = $("wiOut");
+  function opt(sel, value, label) { var o = el("option", null, label); o.value = value; sel.appendChild(o); }
+  function fillScores(sel, labels, allowInherit) {
+    sel.innerHTML = "";
+    if (allowInherit) opt(sel, "", "沿用衝擊項目");
+    Object.keys(labels).map(Number).sort(function (a, b) { return a - b; })
+      .forEach(function (k) { opt(sel, String(k), k + "（" + labels[String(k)] + "）"); });
+  }
+  function itemById(id) { for (var k = 0; k < items.length; k++) if (items[k].id === id) return items[k]; return null; }
+
+  function syncControls() {
+    var it = itemById(selItem.value); if (!it) return;
+    var s = trial[it.id];
+    fillScores(selP, data.pLabels, false);
+    fillScores(selI, data.iLabels, it.kind === "機率" && it.inherit);
+    selP.disabled = it.kind === "衝擊";
+    selP.value = s.p == null ? "" : String(s.p);
+    selI.value = s.i == null ? "" : String(s.i);
+  }
+
+  function badge(level) {
+    var span = el("span", "lv lv-" + data.levelClass[level]);
+    var svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+    svg.setAttribute("class", "ic"); svg.setAttribute("aria-hidden", "true");
+    var use = document.createElementNS("http://www.w3.org/2000/svg", "use");
+    use.setAttribute("href", "#lvicon-" + data.levelClass[level]);
+    svg.appendChild(use); span.appendChild(svg); span.appendChild(el("span", null, level));
+    return span;
+  }
+
+  function placeGhost(res) {
+    document.querySelectorAll(".marker.ghost").forEach(function (g) { g.remove(); });
+    items.forEach(function (it) {
+      var r = res.items[it.id], o = official.items[it.id];
+      if (it.kind !== "機率" || (r.p === o.p && r.i === o.i)) return;
+      var cell = document.querySelector('.cell[data-p="' + r.p + '"][data-i="' + r.i + '"] .markers');
+      if (!cell) return;
+      var g = el("span", "marker ghost", String(it.n));
+      g.setAttribute("title", "試算位置：" + it.name); g.setAttribute("aria-hidden", "true");
+      g.style.display = "inline-grid"; g.style.placeItems = "center";
+      cell.appendChild(g);
+    });
+  }
+
+  function renderTrial() {
+    var res = compute(trial);
+    out.innerHTML = "";
+    var tbl = el("table", "tbl");
+    var thead = el("thead"); var hr = el("tr");
+    ["項目", "正式結果", "試算結果", "變化"].forEach(function (h) { var th = el("th", null, h); th.scope = "col"; hr.appendChild(th); });
+    thead.appendChild(hr); tbl.appendChild(thead);
+    var tb = el("tbody");
+    function cell(r, label) {
+      var td = el("td");
+      if (label) td.appendChild(el("span", "small muted", label + " "));
+      td.appendChild(badge(r.level));
+      if (r.matrix) { td.appendChild(el("span", "small", " 矩陣風險 ")); td.appendChild(badge(r.matrix)); }
+      return td;
+    }
+    function change(a, b, what) {
+      var d = ORDER[b] - ORDER[a];
+      return d > 0 ? what + "▲" : d < 0 ? what + "▼" : "";
+    }
+    function row(name, off, trl, label) {
+      var tr = el("tr");
+      tr.appendChild(el("td", null, name));
+      tr.appendChild(cell(off, label));
+      tr.appendChild(cell(trl, label));
+      var parts = [change(off.level, trl.level, label || "結果")];
+      if (off.matrix && trl.matrix) parts.push(change(off.matrix, trl.matrix, "矩陣風險"));
+      var txt = parts.filter(Boolean).join("　");
+      tr.appendChild(el("td", "delta", txt || "＝ 不變"));
+      tb.appendChild(tr);
+    }
+    items.forEach(function (it) {
+      row(it.n + ". " + it.name, official.items[it.id], res.items[it.id], it.kind === "衝擊" ? "衝擊" : "機率");
+    });
+    if (res.overall && official.overall) row("綜合研判", { level: official.overall.level }, { level: res.overall.level }, "");
+    tbl.appendChild(tb);
+    out.appendChild(el("p", "small", "以下為試算，非正式評估結果。正式結果請見上方風險評估表。"));
+    out.appendChild(tbl);
+    placeGhost(res);
+  }
+
+  if (selItem && selP && selI && out) {
+    items.forEach(function (it) { opt(selItem, it.id, it.n + ". " + it.name); });
+    syncControls(); renderTrial();
+    selItem.addEventListener("change", syncControls);
+    selP.addEventListener("change", function () { trial[selItem.value].p = selP.value ? Number(selP.value) : null; renderTrial(); });
+    selI.addEventListener("change", function () { trial[selItem.value].i = selI.value ? Number(selI.value) : null; renderTrial(); });
+    $("wiReset").addEventListener("click", function () { resetTrial(); syncControls(); renderTrial(); });
+  }
+
+  /* ---------- recommendation filters ----------------------------------- */
+  var fCat = $("fCat"), fPri = $("fPri"), fTime = $("fTime");
+  function filterRecs() {
+    var c = fCat.value, p = fPri.value, t = fTime.value, n = 0;
+    document.querySelectorAll("#recList .rec").forEach(function (li) {
+      var ok = (!c || li.dataset.cat === c) && (!p || li.dataset.pri === p) && (!t || li.dataset.time === t);
+      li.hidden = !ok; if (ok) n++;
+    });
+    $("fCount").textContent = "顯示 " + n + " 項";
+    $("recEmpty").hidden = n !== 0;
+  }
+  if (fCat && fPri && fTime) [fCat, fPri, fTime].forEach(function (s) { s.addEventListener("change", filterRecs); });
+
+  /* ---------- optional time-series chart -------------------------------- */
+  var ts = data.timeseries || [];
+  var host = $("tsChart");
+  if (host && ts.length) {
+    var series = {}; ts.forEach(function (p) { (series[p.series] = series[p.series] || []).push(p); });
+    var names = Object.keys(series).slice(0, 3);
+    var colors = ["var(--accent)", "#eb6834", "#1baf7a"];
+    var dates = Array.from(new Set(ts.map(function (p) { return p.date; }))).sort();
+    var maxV = Math.max.apply(null, ts.map(function (p) { return p.value; })) || 1;
+    var W = 640, H = 240, L = 44, R = 12, T = 12, B = 30;
+    var NS = "http://www.w3.org/2000/svg";
+    var svg = document.createElementNS(NS, "svg");
+    svg.setAttribute("viewBox", "0 0 " + W + " " + H); svg.setAttribute("role", "img");
+    svg.setAttribute("aria-label", "病例數時間序列，資料見表格檢視");
+    function x(d) { return L + (dates.length < 2 ? 0 : (W - L - R) * dates.indexOf(d) / (dates.length - 1)); }
+    function y(v) { return T + (H - T - B) * (1 - v / maxV); }
+    function line(x1, y1, x2, y2, stroke) { var l = document.createElementNS(NS, "line"); l.setAttribute("x1", x1); l.setAttribute("y1", y1); l.setAttribute("x2", x2); l.setAttribute("y2", y2); l.setAttribute("stroke", stroke); l.setAttribute("stroke-width", "1"); return l; }
+    function text(xx, yy, s, anchor) { var t = document.createElementNS(NS, "text"); t.setAttribute("x", xx); t.setAttribute("y", yy); t.setAttribute("font-size", "11"); t.setAttribute("fill", "var(--muted)"); t.setAttribute("text-anchor", anchor || "start"); t.textContent = s; return t; }
+    for (var g = 0; g <= 4; g++) { var vv = maxV * g / 4; svg.appendChild(line(L, y(vv), W - R, y(vv), "var(--grid)")); svg.appendChild(text(L - 6, y(vv) + 4, String(Math.round(vv)), "end")); }
+    svg.appendChild(text(L, H - 8, dates[0])); svg.appendChild(text(W - R, H - 8, dates[dates.length - 1], "end"));
+    names.forEach(function (nm, k) {
+      var pts = series[nm].slice().sort(function (a, b) { return a.date < b.date ? -1 : 1; });
+      var path = document.createElementNS(NS, "path");
+      path.setAttribute("d", pts.map(function (p, j) { return (j ? "L" : "M") + x(p.date) + "," + y(p.value); }).join(""));
+      path.setAttribute("fill", "none"); path.setAttribute("stroke", colors[k]); path.setAttribute("stroke-width", "2"); path.setAttribute("stroke-linejoin", "round");
+      svg.appendChild(path);
+    });
+    var cross = line(0, T, 0, H - B, "var(--axis)"); cross.style.display = "none"; svg.appendChild(cross);
+    svg.addEventListener("pointermove", function (ev) {
+      var r = svg.getBoundingClientRect(); var px = (ev.clientX - r.left) * W / r.width;
+      var best = dates[0], bd = 1e9; dates.forEach(function (d) { var dd = Math.abs(x(d) - px); if (dd < bd) { bd = dd; best = d; } });
+      cross.setAttribute("x1", x(best)); cross.setAttribute("x2", x(best)); cross.style.display = "";
+      var parts = names.map(function (nm) { var p = series[nm].filter(function (q) { return q.date === best; })[0]; return (p ? p.value : "—") + " " + nm; });
+      showTip(best + "：" + parts.join("；"), ev.clientX, ev.clientY);
+    });
+    svg.addEventListener("pointerleave", function () { cross.style.display = "none"; hideTip(); });
+    host.appendChild(svg);
+    if (names.length > 1) {
+      var lg = el("div", "matrix-legend");
+      names.forEach(function (nm, k) { var s = el("span", "small"); var sw = el("span"); sw.style.cssText = "display:inline-block;width:16px;height:2px;vertical-align:middle;margin-right:4px;background:" + colors[k]; s.appendChild(sw); s.appendChild(document.createTextNode(nm)); lg.appendChild(s); });
+      host.appendChild(lg);
+    }
+  }
+})();
+</script>
+</body>
+</html>

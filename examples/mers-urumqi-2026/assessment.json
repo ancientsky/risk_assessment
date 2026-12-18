@@ -1,0 +1,1354 @@
+{
+ "schema_version": "1.0",
+ "report_title": "中國新疆烏魯木齊 3 例中東呼吸症候群冠狀病毒感染症（MERS）：官方通報查證與我國快速風險評估",
+ "generated_at": "2026-12-18T17:30:00+08:00",
+ "data_cutoff": "2026-12-18T17:10:00+08:00",
+ "reassessment_date": "2026-12-25",
+ "generator": {
+  "mode": "claude-code-skill",
+  "model": "claude-fable-5-2",
+  "tool_version": "0.1.0",
+  "notes": "以 Claude Code 技能路徑產出。全文讀取：www.wlmq.gov.cn（通報原文）、cdc.gov.tw、who.int、ecdc.europa.eu；新華社、路透社等媒體及中國國家疾控局網站未連線，僅取得搜尋摘要。事件公布當日評估，資訊仍在發展。"
+ },
+ "event": {
+  "title": "烏魯木齊市通報 3 例 MERS 確定病例（1 例死亡），感染來源未公布",
+  "hazard": "中東呼吸症候群冠狀病毒（MERS-CoV）",
+  "event_location": "中國新疆維吾爾自治區烏魯木齊市",
+  "event_type": [
+   "人畜共通",
+   "呼吸道"
+  ],
+  "news_source_id": "S1",
+  "news_summary": "烏魯木齊市疾控中心 12/18 通報：11/30 起先後發現 3 名原因不明肺炎患者，經中國疾控中心複核，12/17 確診為 MERS；1 例治癒、1 例（79 歲女性、多重慢性病）死亡、1 例（83 歲女性）好轉；稱無新增病例、密切接觸者健康監測無異常。通報未說明感染來源、旅遊史或 3 例間之關聯。",
+  "taiwan_relevance": "MERS 為我國第五類法定傳染病，我國迄今無確定病例。本事件發生於中東以外、與我國往來頻繁之中國境內，且感染來源不明；我國目前對中國無 MERS 旅遊疫情建議，通報條件之流行地區是否涵蓋新疆亦未確認。",
+  "triage_decision": "進行完整評估",
+  "triage_reason": "高致死率之第五類法定傳染病、發生於非傳統流行區、感染來源與傳播鏈未公布，且為中國 2015 年以來首見，需立即評估並決定是否調整我國因應。"
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "url": "https://www.wlmq.gov.cn/wlmqs/c119054/202612/1f17bf8f205e42b7b5b2755fafce4a09.shtml",
+   "title": "关于乌鲁木齐市3例中东呼吸综合征病例的情况通报",
+   "publisher": "烏魯木齊市疾病預防控制中心（烏魯木齊市人民政府網站）",
+   "published_date": "2026-12-18",
+   "accessed_date": "2026-12-18",
+   "tier": 1,
+   "retrieval": "全文",
+   "is_news_item": true,
+   "note": "被查證之通報；事件所在地之官方第一手來源"
+  },
+  {
+   "id": "S2",
+   "url": "https://www.news.cn/local/20261218/c267bac2a95741d99bda1964f1a50ee4/c.html",
+   "title": "关于乌鲁木齐市3例中东呼吸综合征病例的情况通报",
+   "publisher": "新華網",
+   "published_date": "2026-12-18",
+   "accessed_date": "2026-12-18",
+   "tier": 3,
+   "retrieval": "搜尋摘要",
+   "is_news_item": false,
+   "note": "轉載同一份通報，非獨立查證；僅取得搜尋摘要"
+  },
+  {
+   "id": "S3",
+   "url": "https://www.yahoo.com/news/world/articles/china-confirms-three-mers-cases-104400152.html",
+   "title": "China confirms three MERS cases in Xinjiang, says no new cases detected",
+   "publisher": "Reuters（Yahoo News 轉載）",
+   "published_date": "2026-12-18",
+   "accessed_date": "2026-12-18",
+   "tier": 3,
+   "retrieval": "搜尋摘要",
+   "is_news_item": false,
+   "note": "僅取得搜尋摘要"
+  },
+  {
+   "id": "S4",
+   "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/18/china-confirms-first-mers-cases-since-2015-with-one-death",
+   "title": "China confirms first MERS cases since 2015, with 1 death",
+   "publisher": "Free Malaysia Today",
+   "published_date": "2026-12-18",
+   "accessed_date": "2026-12-18",
+   "tier": 3,
+   "retrieval": "搜尋摘要",
+   "is_news_item": false,
+   "note": "僅取得標題與搜尋摘要"
+  },
+  {
+   "id": "S5",
+   "url": "https://www.cdc.gov.tw/Category/Page/gVEmUF0UzFMFcsMeTn_bHg",
+   "title": "疾病介紹－中東呼吸症候群冠狀病毒感染症",
+   "publisher": "衛生福利部疾病管制署",
+   "published_date": "2026-08-20",
+   "accessed_date": "2026-12-18",
+   "tier": 1,
+   "retrieval": "全文",
+   "is_news_item": false,
+   "note": "頁面標示最後更新日期 2026/8/20"
+  },
+  {
+   "id": "S6",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus-(mers-cov)",
+   "title": "Middle East respiratory syndrome coronavirus (MERS-CoV) fact sheet",
+   "publisher": "World Health Organization",
+   "published_date": null,
+   "accessed_date": "2026-12-18",
+   "tier": 1,
+   "retrieval": "全文",
+   "is_news_item": false,
+   "note": null
+  },
+  {
+   "id": "S7",
+   "url": "https://www.ecdc.europa.eu/en/public-health-events/2012-EIP-00049",
+   "title": "Updates for Middle East respiratory syndrome coronavirus (MERS-CoV)",
+   "publisher": "European Centre for Disease Prevention and Control",
+   "published_date": "2026-11-30",
+   "accessed_date": "2026-12-18",
+   "tier": 1,
+   "retrieval": "全文",
+   "is_news_item": false,
+   "note": "最新一則資料截至 2026-11-30，尚未納入本事件"
+  },
+  {
+   "id": "S8",
+   "url": "https://www.cdc.gov.tw/CountryEpidLevel/ExportJSON",
+   "title": "國際間旅遊疫情建議等級開放資料（JSON）",
+   "publisher": "衛生福利部疾病管制署",
+   "published_date": "2026-12-04",
+   "accessed_date": "2026-12-18",
+   "tier": 1,
+   "retrieval": "全文",
+   "is_news_item": false,
+   "note": "2026-12-18 下載；最新一筆紀錄日期為 2026-12-04"
+  },
+  {
+   "id": "S9",
+   "url": "https://www.cdc.gov.tw/uploads/files/066e20f4-94e1-4ae5-a989-8475158ddee5.pdf",
+   "title": "傳染病防治工作手冊：中東呼吸症候群冠狀病毒感染症",
+   "publisher": "衛生福利部疾病管制署",
+   "published_date": "2015-06-01",
+   "accessed_date": "2026-12-18",
+   "tier": 1,
+   "retrieval": "全文",
+   "is_news_item": false,
+   "note": "通報定義之流行地區清單載於另一份「病例定義暨檢體採檢送驗事項」，本次未取得"
+  },
+  {
+   "id": "S10",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6977179",
+   "title": "Middle East Respiratory Syndrome Coronavirus Antibodies in Bactrian and Hybrid Camels from Dubai (mSphere 2020)",
+   "publisher": "mSphere（PubMed Central）",
+   "published_date": null,
+   "accessed_date": "2026-12-18",
+   "tier": 2,
+   "retrieval": "搜尋摘要",
+   "is_news_item": false,
+   "note": "pmc 未連線；內容取自搜尋摘要"
+  },
+  {
+   "id": "S11",
+   "url": "https://www.cdc.gov.tw/Bulletin/List/MmgtpeidAR5Ooai4-fgHzQ",
+   "title": "疾管署新聞稿列表",
+   "publisher": "衛生福利部疾病管制署",
+   "published_date": null,
+   "accessed_date": "2026-12-18",
+   "tier": 1,
+   "retrieval": "全文",
+   "is_news_item": false,
+   "note": "2026-12-18 讀取第 1 頁及以「MERS」關鍵字搜尋之結果"
+  }
+ ],
+ "claims": [
+  {
+   "id": "C1",
+   "text": "烏魯木齊自 11 月 30 日起先後發現 3 名原因不明肺炎患者，經中國疾控中心複核，12 月 17 日確診為 MERS。",
+   "importance": "關鍵",
+   "verdict": "部分證實",
+   "verdict_reason": "新華社、路透社等均報導此事，但內容皆轉述同一份市級通報，並非獨立查證；路透社稱中國國家疾控局未立即回覆其詢問。WHO 尚未發布疾病爆發新聞，ECDC 最新更新（截至 11/30）亦未納入。",
+   "evidence": [
+    {
+     "source_id": "S3",
+     "stance": "支持",
+     "quote_or_summary": "搜尋摘要：路透社引官媒與烏魯木齊疾控中心，報導新疆確認 3 例 MERS、1 例死亡；國家疾控局未立即回覆感染途徑或是否為境外移入之詢問。"
+    },
+    {
+     "source_id": "S2",
+     "stance": "支持",
+     "quote_or_summary": "新華網轉載通報全文（搜尋摘要）。"
+    },
+    {
+     "source_id": "S1",
+     "stance": "背景",
+     "quote_or_summary": "「12 月 17 日，确诊为中东呼吸综合征」"
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "3 例分別為 54 歲男性（已臨床治癒）、79 歲具多重慢性病之女性（死亡）、83 歲女性（病情好轉）。",
+   "importance": "關鍵",
+   "verdict": "部分證實",
+   "verdict_reason": "媒體報導之個案資料與通報一致，但均源自同一通報；個案之發病日、暴露史與彼此關聯未公布，無從另行核對。",
+   "evidence": [
+    {
+     "source_id": "S3",
+     "stance": "支持",
+     "quote_or_summary": "搜尋摘要：79 歲具嚴重基礎疾病女性死亡；54 歲男性臨床康復；83 歲女性病情好轉。"
+    },
+    {
+     "source_id": "S1",
+     "stance": "背景",
+     "quote_or_summary": "「病例 2：女，79 岁……经抢救无效死亡」"
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "截至通報時無新增病例，所有密切接觸者健康監測均無異常。",
+   "importance": "關鍵",
+   "verdict": "無法證實",
+   "verdict_reason": "僅見於通報本身；通報未提供密切接觸者人數、監測起迄日或檢驗結果，亦無第三方（WHO、國家級機關）說明可資佐證。首例發現至今 18 天，已超過 1 個最長潛伏期（14 天），但各例發病日與最後暴露日不明。",
+   "evidence": [
+    {
+     "source_id": "S1",
+     "stance": "背景",
+     "quote_or_summary": "「截至目前，无新增病例，所有密切接触者健康监测均无异常。」"
+    },
+    {
+     "source_id": "S5",
+     "stance": "背景",
+     "quote_or_summary": "潛伏期 2~14 天（中位數為 5~6 天）。"
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "全球已有 20 多個國家報告 2600 餘例確診病例，絕大多數於中東國家，並曾多次隨旅行者輸入其他國家。",
+   "importance": "次要",
+   "verdict": "已證實",
+   "verdict_reason": "與疾管署及 WHO 資料相符：27 國通報、截至 2026 年 1 月累計 2,635 例，沙烏地阿拉伯占 84%，中東以外病例多具中東旅遊史。",
+   "evidence": [
+    {
+     "source_id": "S5",
+     "stance": "支持",
+     "quote_or_summary": "「截至2026年1月，全球累計 2,635例確診，964例死亡（致死率37%），疫情高度集中於阿拉伯半島……中東以外地區之病例多具中東旅遊史。」"
+    },
+    {
+     "source_id": "S6",
+     "stance": "支持",
+     "quote_or_summary": "\"More than 84% of all human cases have been reported by Saudi Arabia\""
+    }
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "目前未發現社區存在持續人際傳播，傳播能力遠低於流感等常見呼吸道病毒。",
+   "importance": "關鍵",
+   "verdict": "部分證實",
+   "verdict_reason": "社區無持續人傳人之說法與 WHO、疾管署資料相符；但通報未提及 MERS 最主要之擴大途徑——醫療機構內傳播（2015 年韓國單一移入個案造成 186 人感染、39 人死亡）。就本事件而言，3 例間是否有傳播關係亦未說明。",
+   "evidence": [
+    {
+     "source_id": "S6",
+     "stance": "支持",
+     "quote_or_summary": "\"as a result of direct or indirect contact with infected dromedary camels or with infected individuals in health-care facilities.\""
+    },
+    {
+     "source_id": "S5",
+     "stance": "支持",
+     "quote_or_summary": "「中東地區以外最大規模的疫情為2015年5月韓國的院內感染群聚事件，造成186人感染及39人死亡。」"
+    }
+   ]
+  }
+ ],
+ "news_credibility": {
+  "proposed_level": "中",
+  "reason": "來源為事件所在地之官方通報，個案資料具體且經國家級實驗室複核；但所有報導皆源自同一通報，尚無 WHO 或國家級機關之獨立說明，且通報未交代感染來源、流行病學關聯與接觸者人數等判斷風險所需之關鍵資訊，故評為中。"
+ },
+ "pathogen": {
+  "summary": "MERS-CoV 為 beta 冠狀病毒，單峰駱駝為主要宿主，人類經直接或間接接觸受感染駱駝而感染；人傳人以醫療機構內傳播為主，社區無持續傳播。通報病例致死率約 37%，長者與具慢性病者風險最高。無核准疫苗與特效治療。",
+  "facts": [
+   {
+    "label": "主要宿主",
+    "value": "單峰駱駝；病毒基因序列與人類確診個案高度相似",
+    "source_ids": [
+     "S5"
+    ]
+   },
+   {
+    "label": "傳播途徑",
+    "value": "直接或間接接觸受感染之單峰駱駝，或醫療機構內人傳人",
+    "source_ids": [
+     "S5",
+     "S6"
+    ]
+   },
+   {
+    "label": "潛伏期",
+    "value": "2–14 天（中位數 5–6 天）",
+    "source_ids": [
+     "S5"
+    ]
+   },
+   {
+    "label": "致死率",
+    "value": "通報病例約 37%；具共病者 50%，入住加護病房者 67%（WHO 指出 37% 可能高估，因輕症易被漏失）",
+    "source_ids": [
+     "S5",
+     "S6"
+    ]
+   },
+   {
+    "label": "個案特徵",
+    "value": "男性 70%、年齡中位數 53 歲、醫護占 17%、56% 具糖尿病、高血壓、慢性肺疾、心臟或腎臟疾病等共病",
+    "source_ids": [
+     "S5"
+    ]
+   },
+   {
+    "label": "病毒分支",
+    "value": "阿拉伯半島之 A、B 分支與非洲之 C 分支；A 分支約自 2015 年後未再被偵測",
+    "source_ids": [
+     "S5"
+    ]
+   },
+   {
+    "label": "新疆之駱駝",
+    "value": "文獻指新疆無單峰駱駝；92 份新疆雙峰駱駝血清 MERS-CoV 抗體均陰性，惟作者認為雙峰及雜交駱駝仍為潛在感染來源（搜尋摘要）",
+    "source_ids": [
+     "S10"
+    ]
+   }
+  ]
+ },
+ "international": {
+  "summary": [
+   {
+    "text": "烏魯木齊 3 例：11/30 起先後發現，12/17 經國家、自治區、市專家組確診；1 例治癒、1 例死亡、1 例好轉。自首例發現至確診歷時 17 天。",
+    "source_ids": [
+     "S1"
+    ],
+    "is_inference": false
+   },
+   {
+    "text": "通報未說明：感染來源、旅遊史、駱駝或動物接觸史、3 例間之流行病學關聯、各例發病日、是否涉及醫療機構內傳播、密切接觸者人數及病毒基因定序結果。",
+    "source_ids": [
+     "S1"
+    ],
+    "is_inference": false
+   },
+   {
+    "text": "路透社報導，中國國家疾控局未立即回覆感染途徑及是否為境外移入之詢問。",
+    "source_ids": [
+     "S3"
+    ],
+    "is_inference": false
+   },
+   {
+    "text": "媒體稱此為中國 2015 年以來首見之 MERS 病例。",
+    "source_ids": [
+     "S4"
+    ],
+    "is_inference": false
+   },
+   {
+    "text": "3 例中 2 例為 79 歲與 83 歲女性，與 MERS 典型個案輪廓（男性 70%、年齡中位數 53 歲、多具駱駝或中東暴露）不同；此差異可能指向家戶或醫療機構內暴露，但通報資訊不足以判斷。",
+    "source_ids": [
+     "S1",
+     "S5"
+    ],
+    "is_inference": true
+   },
+   {
+    "text": "全球背景：ECDC 統計 2026 年截至 11/30 共 10 例、1 例死亡（含卡達 7、8 月發病之 2 例），尚未納入本事件；全球累計 2,635 例、964 例死亡（截至 2026 年 1 月）。",
+    "source_ids": [
+     "S7",
+     "S5"
+    ],
+    "is_inference": false
+   },
+   {
+    "text": "WHO 尚未就本事件發布疾病爆發新聞或風險評估（截至本報告資料截止時間）。",
+    "source_ids": [],
+    "is_inference": true
+   }
+  ],
+  "stats": [
+   {
+    "label": "烏魯木齊確定病例",
+    "value": "3 例",
+    "as_of": "2026-12-18",
+    "note": "1 例死亡、1 例治癒、1 例好轉",
+    "source_ids": [
+     "S1"
+    ]
+   },
+   {
+    "label": "首例發現至確診",
+    "value": "17 天",
+    "as_of": "2026-12-17",
+    "note": "11/30 發現，12/17 確診",
+    "source_ids": [
+     "S1"
+    ]
+   },
+   {
+    "label": "密切接觸者",
+    "value": "人數未公布",
+    "as_of": "2026-12-18",
+    "note": "通報稱健康監測均無異常",
+    "source_ids": [
+     "S1"
+    ]
+   },
+   {
+    "label": "全球累計確診",
+    "value": "2,635 例",
+    "as_of": "2026-01",
+    "note": "964 例死亡，致死率 37%",
+    "source_ids": [
+     "S5"
+    ]
+   },
+   {
+    "label": "2026 年全球病例（不含本事件）",
+    "value": "10 例",
+    "as_of": "2026-11-30",
+    "note": "ECDC；含卡達 2 例",
+    "source_ids": [
+     "S7"
+    ]
+   },
+   {
+    "label": "我國確定病例",
+    "value": "0 例",
+    "as_of": "2026-08-20",
+    "note": "迄今無確定病例",
+    "source_ids": [
+     "S5"
+    ]
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-11-30",
+    "label": "烏魯木齊發現首名原因不明肺炎患者，啟動風險排查",
+    "source_ids": [
+     "S1"
+    ]
+   },
+   {
+    "date": "2026-12-04",
+    "label": "我國將卡達 MERS 旅遊疫情建議列為第一級注意",
+    "source_ids": [
+     "S8"
+    ]
+   },
+   {
+    "date": "2026-12-17",
+    "label": "3 例經專家組確診為 MERS",
+    "source_ids": [
+     "S1"
+    ]
+   },
+   {
+    "date": "2026-12-18",
+    "label": "烏魯木齊市疾控中心發布通報；國際媒體報導",
+    "source_ids": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "time_series": [],
+  "country_counts": [
+   {
+    "country": "中國（烏魯木齊）",
+    "cases": 3,
+    "deaths": 1,
+    "period": "2026-11-30 至 12-18",
+    "source_ids": [
+     "S1"
+    ]
+   },
+   {
+    "country": "卡達",
+    "cases": 2,
+    "deaths": 0,
+    "period": "2026 年 7–8 月發病",
+    "source_ids": [
+     "S7"
+    ]
+   }
+  ],
+  "external_assessments": [
+   {
+    "text": "WHO、ECDC 及我國疾管署截至資料截止時間均未就本事件發布評估；疾管署新聞稿列表未見相關新聞稿。",
+    "source_ids": [
+     "S11",
+     "S7"
+    ],
+    "is_inference": false
+   },
+   {
+    "text": "通報方之說法：未發現社區持續人際傳播，傳播能力遠低於流感。",
+    "source_ids": [
+     "S1"
+    ],
+    "is_inference": false
+   }
+  ]
+ },
+ "taiwan": {
+  "notifiable_category": "第五類法定傳染病，醫師應於 24 小時內通報",
+  "surveillance": [
+   {
+    "text": "臺灣迄今無 MERS 確定病例。",
+    "source_ids": [
+     "S5"
+    ],
+    "is_inference": false
+   },
+   {
+    "text": "符合通報定義之病例，醫師應於 24 小時內通報；工作手冊之處置流程以「發病前 14 日內具疾病流行地區旅遊史」為流行病學判斷依據之一。",
+    "source_ids": [
+     "S9"
+    ],
+    "is_inference": false
+   },
+   {
+    "text": "現行通報定義所列之流行地區是否涵蓋中國新疆，本次未取得（載於另一份病例定義文件）；若未涵蓋，具烏魯木齊旅遊史之病人可能不會被聯想到 MERS。",
+    "source_ids": [
+     "S9"
+    ],
+    "is_inference": true
+   }
+  ],
+  "laboratory": [
+   {
+    "text": "疑似個案檢體送疾管署實驗室檢驗；本次未查得現行檢驗方法對各病毒分支之涵蓋情形。",
+    "source_ids": [
+     "S9"
+    ],
+    "is_inference": true
+   }
+  ],
+  "vectors_hosts": [
+   {
+    "text": "主要宿主為單峰駱駝；我國駱駝飼養與輸入情形本次未查得。",
+    "source_ids": [
+     "S5"
+    ],
+    "is_inference": true
+   }
+  ],
+  "border_travel": [
+   {
+    "text": "我國現行 MERS 旅遊疫情建議：沙烏地阿拉伯、卡達為第一級注意（卡達於 2026-12-04 列入）；中國未列 MERS 等級。",
+    "source_ids": [
+     "S8"
+    ],
+    "is_inference": false
+   },
+   {
+    "text": "我國對卡達 2 例散發病例即列第一級注意；本事件為 3 例、1 例死亡且感染來源不明。",
+    "source_ids": [
+     "S8",
+     "S1",
+     "S7"
+    ],
+    "is_inference": false
+   },
+   {
+    "text": "臺灣與烏魯木齊間之航班、國人赴新疆旅遊及當地臺商人數，本次未取得。",
+    "source_ids": [],
+    "is_inference": true
+   }
+  ],
+  "healthcare": [
+   {
+    "text": "疑似個案以傳染病隔離醫院收治；疫情調查應於接獲通報後 24 小時內完成。",
+    "source_ids": [
+     "S9"
+    ],
+    "is_inference": false
+   },
+   {
+    "text": "2015 年韓國經驗：單一移入個案因未及時辨識，於醫療機構內造成 186 人感染、39 人死亡。",
+    "source_ids": [
+     "S5"
+    ],
+    "is_inference": false
+   }
+  ]
+ },
+ "risk_items": [
+  {
+   "id": "R1",
+   "name": "境外移入風險",
+   "kind": "機率",
+   "question": "未來 3 個月內，我國出現自新疆（或中國其他地區）移入之 MERS 確定病例之可能性為何？",
+   "evidence": [
+    {
+     "text": "目前僅 3 例，通報稱無新增病例且密切接觸者無異常；首例發現至今已逾 1 個最長潛伏期。",
+     "source_ids": [
+      "S1",
+      "S5"
+     ],
+     "is_inference": false
+    },
+    {
+     "text": "感染來源未公布：若為中東移入之個別病例，風險已隨個案結束；若為當地動物來源或未完全掌握之傳播鏈，暴露可能持續。",
+     "source_ids": [
+      "S1",
+      "S3"
+     ],
+     "is_inference": true
+    },
+    {
+     "text": "MERS 於社區無持續人傳人；一般旅客於烏魯木齊之暴露機會極低。",
+     "source_ids": [
+      "S6",
+      "S5"
+     ],
+     "is_inference": false
+    },
+    {
+     "text": "我國歷年無確定病例，包括 2015 年韓國大規模院內群聚期間。",
+     "source_ids": [
+      "S5"
+     ],
+     "is_inference": false
+    }
+   ],
+   "level_definitions": {
+    "低": "事件侷限於少數病例且無新增，或已確認為個別境外移入",
+    "中": "出現續發病例、醫療機構群聚，或確認當地有持續之動物感染來源",
+    "高": "當地出現持續傳播並擴及其他城市，或我國／鄰近地區出現自該地移入病例"
+   },
+   "probability": 1,
+   "probability_rationale": "病例數少、通報稱無新增，一般旅客暴露之可能性極低；惟感染來源不明，此判斷之信心有限。",
+   "impact": null,
+   "proposed_level": "低",
+   "ecdc": {
+    "algorithm": "2.2",
+    "answers": [
+     {
+      "q": "Q2",
+      "answer": "否",
+      "rationale": "僅 3 例、通報稱無新增且接觸者無異常，一般旅客暴露不太可能",
+      "source_ids": [
+       "S1"
+      ]
+     }
+    ]
+   },
+   "strata": [
+    {
+     "name": "曾於烏魯木齊就醫、探病、於當地醫療機構工作，或接觸駱駝者",
+     "probability": 3,
+     "proposed_level": "中",
+     "note": "暴露是否可能取決於尚未公布之感染來源，依審慎原則循較高分支",
+     "ecdc": {
+      "algorithm": "2.2",
+      "answers": [
+       {
+        "q": "Q2",
+        "answer": "不確定",
+        "rationale": "感染來源、旅遊史、動物接觸史與 3 例間之關聯，通報均未說明",
+        "source_ids": [
+         "S1",
+         "S3"
+        ]
+       },
+       {
+        "q": "Q3",
+        "answer": "是",
+        "rationale": "無疫苗，一般人無既有免疫力",
+        "source_ids": [
+         "S5"
+        ]
+       },
+       {
+        "q": "Q4",
+        "answer": "否",
+        "rationale": "社區無持續人傳人，通報稱接觸者無異常",
+        "source_ids": [
+         "S6",
+         "S1"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "confidence": "低",
+   "confidence_reason": "事件事實僅有單一市級通報，關鍵流行病學資訊（感染來源、關聯、接觸者人數）付之闕如，且缺兩地旅運資料；主要依專家判斷。"
+  },
+  {
+   "id": "R2",
+   "name": "國內社區流行風險",
+   "kind": "機率",
+   "question": "未來 3 個月內，我國發生 MERS 社區傳播（含家戶群聚）之可能性為何？",
+   "evidence": [
+    {
+     "text": "MERS 於流行地區社區亦無持續人傳人。",
+     "source_ids": [
+      "S6",
+      "S5"
+     ],
+     "is_inference": false
+    },
+    {
+     "text": "我國無確定病例；社區傳播須先有移入病例且未被及時隔離。",
+     "source_ids": [
+      "S5"
+     ],
+     "is_inference": false
+    },
+    {
+     "text": "符合通報定義者 24 小時內通報並隔離收治。",
+     "source_ids": [
+      "S9"
+     ],
+     "is_inference": false
+    }
+   ],
+   "level_definitions": {
+    "低": "無移入病例，或移入病例於隔離下確診且無續發",
+    "中": "出現移入病例且有家戶內續發",
+    "高": "出現多起續發或無法追溯感染源之本土病例"
+   },
+   "probability": 1,
+   "probability_rationale": "須先發生移入且於社區傳播，兩者皆極不可能。",
+   "impact": null,
+   "proposed_level": "低",
+   "ecdc": {
+    "algorithm": "2.1",
+    "answers": [
+     {
+      "q": "Q1",
+      "answer": "是",
+      "rationale": "兩岸人員往來頻繁，存在導入途徑",
+      "source_ids": [
+       "S8"
+      ]
+     },
+     {
+      "q": "Q2",
+      "answer": "否",
+      "rationale": "我國無病例，社區暴露不太可能",
+      "source_ids": [
+       "S5"
+      ]
+     }
+    ]
+   },
+   "strata": [],
+   "confidence": "中",
+   "confidence_reason": "MERS 傳播特性有多個官方來源一致描述；但本事件病毒之特性（分支、是否有變異）未公布。"
+  },
+  {
+   "id": "R3",
+   "name": "院內感染風險",
+   "kind": "機率",
+   "question": "若出現未及時辨識之移入個案，未來 3 個月內我國發生 MERS 院內傳播之可能性為何？",
+   "evidence": [
+    {
+     "text": "醫療機構內傳播為 MERS 主要擴大途徑；韓國 2015 年單一移入個案造成 186 人感染。",
+     "source_ids": [
+      "S5",
+      "S6"
+     ],
+     "is_inference": false
+    },
+    {
+     "text": "本事件自發現至確診歷時 17 天，顯示在非傳統流行區，MERS 不易於第一時間被懷疑。",
+     "source_ids": [
+      "S1"
+     ],
+     "is_inference": false
+    },
+    {
+     "text": "我國醫師對 MERS 之警覺以中東旅遊史為主；具新疆旅遊史之肺炎病人可能不會觸發 MERS 通報。",
+     "source_ids": [
+      "S9"
+     ],
+     "is_inference": true
+    },
+    {
+     "text": "烏魯木齊 3 例中 2 例為高齡女性，是否涉及院內暴露未公布。",
+     "source_ids": [
+      "S1"
+     ],
+     "is_inference": true
+    }
+   ],
+   "level_definitions": {
+    "低": "無移入病例，或移入個案於就醫時即被辨識並隔離",
+    "中": "出現移入病例且曾於未防護下就醫，但無續發",
+    "高": "出現醫療機構內續發病例或群聚"
+   },
+   "probability": 1,
+   "probability_rationale": "前提（移入病例）本身極不可能；惟一旦發生，因旅遊史不在既有警覺範圍，延遲辨識之機會高於中東移入個案。",
+   "impact": null,
+   "proposed_level": "低",
+   "ecdc": {
+    "algorithm": "2.1",
+    "answers": [
+     {
+      "q": "Q1",
+      "answer": "是",
+      "rationale": "兩岸人員往來頻繁，存在導入途徑",
+      "source_ids": [
+       "S8"
+      ]
+     },
+     {
+      "q": "Q2",
+      "answer": "否",
+      "rationale": "我國無病例，醫療機構內暴露不太可能",
+      "source_ids": [
+       "S5"
+      ]
+     }
+    ]
+   },
+   "strata": [],
+   "confidence": "低",
+   "confidence_reason": "我國現行通報定義之流行地區範圍未取得；烏魯木齊是否有院內傳播亦未公布。"
+  },
+  {
+   "id": "R4",
+   "name": "衝擊",
+   "kind": "衝擊",
+   "question": "若我國出現 MERS 病例，對國人健康、醫療體系及社會之衝擊為何？",
+   "evidence": [
+    {
+     "text": "通報病例致死率約 37%；具共病者 50%，入住加護病房者 67%。本事件 3 例中 1 例死亡、2 例為重症肺部感染。",
+     "source_ids": [
+      "S5",
+      "S1"
+     ],
+     "is_inference": false
+    },
+    {
+     "text": "無核准疫苗（候選疫苗仍在發展中），亦無特效治療。",
+     "source_ids": [
+      "S5"
+     ],
+     "is_inference": false
+    },
+    {
+     "text": "人傳人主要限於醫療機構與密切接觸者，隔離、接觸者追蹤與感染管制為可行之防治策略。",
+     "source_ids": [
+      "S6",
+      "S9"
+     ],
+     "is_inference": false
+    },
+    {
+     "text": "疾管署近期曾就網傳「感染新病毒」發稿澄清；發生於中國之 MERS 事件易引發民眾對新興呼吸道疫情之聯想與關注。",
+     "source_ids": [
+      "S11"
+     ],
+     "is_inference": true
+    }
+   ],
+   "level_definitions": {
+    "低": "致死率或疾病嚴重性低，具可行之防治策略",
+    "中": "部分族群可能重症，無疫苗或特效藥，但防治策略可行且醫療量能足以因應",
+    "高": "致死率或重症比例高，無疫苗及特效治療，且可能造成院內傳播或明顯社會衝擊"
+   },
+   "probability": null,
+   "impact": 2,
+   "impact_rationale": "重症可能性高，但預期受影響人數不多。",
+   "proposed_level": "高",
+   "ecdc": {
+    "algorithm": "3",
+    "answers": [
+     {
+      "q": "Q5",
+      "answer": "是",
+      "rationale": "致死率約 37%，本事件 3 例皆為肺部感染住院、1 例死亡",
+      "source_ids": [
+       "S5",
+       "S1"
+      ]
+     },
+     {
+      "q": "Q6",
+      "answer": "否",
+      "rationale": "社區無持續傳播，預期受影響人數不多",
+      "source_ids": [
+       "S6"
+      ]
+     }
+    ]
+   },
+   "strata": [
+    {
+     "name": "長者及慢性病患者",
+     "impact": 2,
+     "proposed_level": "高",
+     "ecdc": {
+      "algorithm": "3",
+      "answers": [
+       {
+        "q": "Q5",
+        "answer": "是",
+        "rationale": "具共病者致死率 50%",
+        "source_ids": [
+         "S5"
+        ]
+       },
+       {
+        "q": "Q6",
+        "answer": "否",
+        "rationale": "預期受影響人數不多",
+        "source_ids": [
+         "S6"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "confidence": "高",
+   "confidence_reason": "嚴重度資料有 WHO 與疾管署全文一致描述。"
+  }
+ ],
+ "who_rra": {
+  "risk_question": "未來 3 個月內，我國出現自新疆（或中國其他地區）移入之 MERS 病例並造成醫療機構內續發之可能性與後果為何？",
+  "likelihood": 1,
+  "likelihood_rationale": "極不可能（<5%）：僅 3 例、通報稱無新增，我國歷年零病例；惟感染來源不明，判斷信心低。",
+  "consequences": 3,
+  "consequences_rationale": "中度：若發生，需隔離收治、大規模接觸者追蹤與院內感染管制，對特定醫療機構造成中度干擾；延遲辨識時後果可更嚴重（韓國 2015 年）。",
+  "source_ids": [
+   "S1",
+   "S5",
+   "S9"
+  ],
+  "groups": [
+   {
+    "name": "曾於烏魯木齊就醫、探病、於當地醫療機構工作，或接觸駱駝者",
+    "likelihood": 2,
+    "consequences": 3,
+    "rationale": "不太可能（5–29%，取其下緣）：感染來源未排除醫療機構或動物；後果同上。",
+    "source_ids": [
+     "S1",
+     "S5"
+    ]
+   }
+  ]
+ },
+ "hairs": {
+  "perspective": "以我國人口為評估對象（原文之 UK 換為我國）；僅供交叉核對，不併入 ECDC 矩陣",
+  "probability": [
+   {
+    "q": "Q1",
+    "answer": "是",
+    "rationale": "MERS 為已知之人類疾病",
+    "source_ids": [
+     "S5"
+    ]
+   },
+   {
+    "q": "Q3",
+    "answer": "否",
+    "rationale": "臺灣迄今無確定病例",
+    "source_ids": [
+     "S5"
+    ]
+   },
+   {
+    "q": "Q4",
+    "answer": "不確定",
+    "rationale": "我國駱駝飼養情形本次未查得",
+    "source_ids": []
+   },
+   {
+    "q": "Q5",
+    "answer": "不確定",
+    "rationale": "我國駱駝活體或產品輸入情形本次未查得",
+    "source_ids": []
+   },
+   {
+    "q": "Q6",
+    "answer": "不確定",
+    "rationale": "相關動物輸入管制措施本次未查得",
+    "source_ids": []
+   },
+   {
+    "q": "Q7",
+    "answer": "不確定",
+    "rationale": "MERS 無病媒；宿主於我國之存在情形未查得",
+    "source_ids": [
+     "S5"
+    ]
+   },
+   {
+    "q": "Q8",
+    "answer": "是",
+    "rationale": "國人赴中東或新疆旅遊、工作、就醫時可能暴露",
+    "source_ids": [
+     "S1",
+     "S5"
+    ]
+   },
+   {
+    "q": "Q9",
+    "answer": "是",
+    "rationale": "無疫苗，一般人無既有免疫力",
+    "source_ids": [
+     "S5"
+    ]
+   },
+   {
+    "q": "Q10",
+    "answer": "否",
+    "rationale": "社區無持續人傳人",
+    "source_ids": [
+     "S6"
+    ]
+   }
+  ],
+  "impact": [
+   {
+    "q": "Q1",
+    "answer": "是",
+    "rationale": "有人傳人，主要為醫療機構內傳播",
+    "source_ids": [
+     "S6",
+     "S5"
+    ]
+   },
+   {
+    "q": "Q4",
+    "answer": "是",
+    "rationale": "無疫苗，一般人無既有免疫力",
+    "source_ids": [
+     "S5"
+    ]
+   },
+   {
+    "q": "Q5",
+    "answer": "是",
+    "rationale": "致死率約 37%，長者及慢性病者為高風險族群",
+    "source_ids": [
+     "S5"
+    ]
+   },
+   {
+    "q": "Q8",
+    "answer": "否",
+    "rationale": "散發病例為主，預期受影響人數不多",
+    "source_ids": [
+     "S6"
+    ]
+   },
+   {
+    "q": "Q9",
+    "answer": "不確定",
+    "rationale": "無疫苗與特效治療，但隔離、接觸者追蹤與感染管制可行",
+    "source_ids": [
+     "S5",
+     "S9"
+    ]
+   }
+  ]
+ },
+ "overall": {
+  "proposed_level": "低",
+  "summary": "烏魯木齊 3 例 MERS 為中國 2015 年以來首見，1 例死亡，通報稱無新增病例。依現有資訊，未來 3 個月我國出現移入、社區流行或院內感染之機率皆極低，綜合研判整體風險為低。但此判斷建立在單一市級通報之上，感染來源、3 例間之關聯與接觸者人數均未公布，信心程度為低；曾於當地就醫、探病或接觸駱駝者之風險為中。在取得感染來源資訊前，應以審慎上限（中）作為整備依據，並於 1 週內再評估。",
+  "key_findings": [
+   "通報內容有多家媒體報導，但均源自同一份市級通報，尚無 WHO 或中國國家級機關之獨立說明；路透社稱國家疾控局未回覆詢問。新聞可信度為中。",
+   "通報未交代感染來源、旅遊史、駱駝接觸史、3 例間之關聯與接觸者人數——這些正是判斷風險最需要之資訊。3 例中 2 例為高齡女性，與 MERS 典型個案輪廓不同。",
+   "自首例發現（11/30）至確診（12/17）歷時 17 天，顯示在非傳統流行區 MERS 不易被及早懷疑；我國醫界之警覺亦以中東旅遊史為主。",
+   "依 ECDC 演算法，我國一般民眾之移入、社區流行與院內感染機率皆為極低，整體風險為低；高暴露族群為中。WHO 矩陣因較重視後果，結果為中。",
+   "我國對卡達 2 例散發病例已於 12/04 列第一級注意；中國目前未列 MERS 旅遊疫情建議等級。"
+  ],
+  "synthesis_note": "ECDC 推導為低（一般旅客暴露不太可能；衝擊因「不會影響相當人數」為低）。WHO 矩陣較重視後果，給中；HAIRS 之中部分來自多題「不確定」依審慎原則推高。文章式判斷對衝擊為高（致死率高、無疫苗），與 ECDC 之低並列，請審閱者裁定。本事件與 11 月卡達事件之差別在於感染來源不明：卡達 2 例已確認為駱駝職業暴露且事件結束，本事件則無從排除當地動物來源或醫療機構內傳播。因此雖綜合等級同為低，建議在中方或 WHO 公布感染來源前，以審慎上限（中）辦理醫界警覺與邊境衛教。"
+ },
+ "ihr_annex2": {
+  "perspective": "以事件發生國（中國）之角度套用 IHR 附件二四問題，作為我國研判是否需升級因應之篩檢；非我國之通報義務判定。",
+  "always_notifiable_disease": false,
+  "questions": [
+   {
+    "key": "serious_impact",
+    "answer": "是",
+    "rationale": "MERS 致死率約 37%；本事件 3 例皆為肺部感染住院、1 例死亡。",
+    "source_ids": [
+     "S1",
+     "S5"
+    ]
+   },
+   {
+    "key": "unusual_unexpected",
+    "answer": "是",
+    "rationale": "發生於中東以外之非傳統流行區、為中國 2015 年以來首見，且感染來源未明。",
+    "source_ids": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "key": "international_spread",
+    "answer": "不確定",
+    "rationale": "通報稱無新增病例，但感染來源與傳播鏈未公布，無從判斷。",
+    "source_ids": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "key": "travel_trade_restriction",
+    "answer": "否",
+    "rationale": "本次未查得任何國家或 WHO 採取旅行或貿易限制。",
+    "source_ids": [
+     "S7"
+    ]
+   }
+  ]
+ },
+ "scenarios": [
+  {
+   "kind": "最佳",
+   "description": "調查確認 3 例為具中東旅遊史或有共同境外暴露之個別病例，兩個潛伏期內無新增。",
+   "assumptions": [
+    "中方或 WHO 公布感染來源為境外移入",
+    "密切接觸者監測期滿均無發病"
+   ],
+   "implied_level": "低",
+   "implications": "事件結束；我國維持例行監測，已採行之提醒可於確認後解除。"
+  },
+  {
+   "kind": "最可能",
+   "description": "事件維持於 3 例之侷限規模，感染來源於數週內經 WHO 疾病爆發新聞或官方通報說明；期間我國可能出現少數具新疆旅遊史之疑似通報，經檢驗排除。",
+   "assumptions": [
+    "無新增病例",
+    "中方依 IHR 向 WHO 通報並提供流行病學資料"
+   ],
+   "implied_level": "低",
+   "implications": "重點在取得感染來源資訊、醫界 TOCC 警覺擴及新疆、以及對外說明以免恐慌。"
+  },
+  {
+   "kind": "最壞",
+   "description": "3 例間存在未被完全掌握之醫療機構內傳播鏈，或當地存在持續之動物感染來源，其後烏魯木齊或其他城市陸續出現病例。",
+   "assumptions": [
+    "接觸者匡列不完整",
+    "感染來源持續存在",
+    "資訊公布延遲"
+   ],
+   "implied_level": "中",
+   "implications": "需將新疆（或更大範圍）列入通報定義之流行地區，提升旅遊疫情建議等級，並強化自該地區入境旅客之健康評估。"
+  }
+ ],
+ "recommendations": [
+  {
+   "id": "A1",
+   "category": "跨部會與國際合作",
+   "text": "經 IHR 國家對口單位及 WHO 管道，向中方查證：感染來源、個案旅遊史與動物接觸史、3 例間之關聯、是否涉及醫療機構內傳播、密切接觸者人數與監測期程、病毒基因定序結果。",
+   "priority": "高",
+   "timeframe": "24小時",
+   "owner": "疾管署（建議：疫情中心／IHR 對口窗口）",
+   "rationale": "現有風險判斷之信心取決於這些尚未公布之資訊",
+   "source_ids": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "id": "A2",
+   "category": "監測通報",
+   "text": "將本事件登錄國際重要疫情並每日追蹤中國國家疾控局、新疆與烏魯木齊官方通報、WHO 疾病爆發新聞及鄰近國家（哈薩克、吉爾吉斯等）消息。",
+   "priority": "高",
+   "timeframe": "24小時",
+   "owner": "疾管署（建議：疫情中心）",
+   "rationale": "事件公布當日、資訊仍在發展",
+   "source_ids": [
+    "S1",
+    "S7"
+   ]
+  },
+  {
+   "id": "A3",
+   "category": "醫療整備",
+   "text": "發布致醫界通函：發病前 14 日內具新疆（烏魯木齊）旅遊、就醫或探病史之肺炎或急性呼吸道感染病人，應將 MERS 納入鑑別診斷、採集下呼吸道檢體並通報；就醫時落實 TOCC 與感染管制。",
+   "priority": "高",
+   "timeframe": "24小時",
+   "owner": "疾管署（建議：急性傳染病組）",
+   "rationale": "烏魯木齊歷時 17 天才確診；我國警覺以中東旅遊史為主，新疆不在既有聯想範圍",
+   "source_ids": [
+    "S1",
+    "S9",
+    "S5"
+   ]
+  },
+  {
+   "id": "A4",
+   "category": "監測通報",
+   "text": "檢視 MERS 通報定義之流行地區範圍，評估是否暫時納入中國新疆烏魯木齊，並訂定納入與移除之條件。",
+   "priority": "高",
+   "timeframe": "1週",
+   "owner": "疾管署（建議：急性傳染病組會同疫情中心）",
+   "rationale": "通報定義之流行病學條件決定疑似個案能否被通報",
+   "source_ids": [
+    "S9"
+   ]
+  },
+  {
+   "id": "A5",
+   "category": "邊境檢疫",
+   "text": "將中國新疆（烏魯木齊）列為 MERS 旅遊疫情建議第一級注意，並對自當地入境、有發燒或呼吸道症狀之旅客加強健康評估與衛教。",
+   "priority": "高",
+   "timeframe": "1週",
+   "owner": "疾管署（建議：疫情中心會同檢疫單位）",
+   "rationale": "比照卡達 2 例散發病例於 12/04 列第一級之作法；本事件病例數與嚴重度不低於卡達，且感染來源不明",
+   "source_ids": [
+    "S8",
+    "S1"
+   ]
+  },
+  {
+   "id": "A6",
+   "category": "實驗室檢驗",
+   "text": "確認現行 MERS-CoV 檢驗試劑與流程之備量，並於取得本事件病毒序列後，確認檢驗方法可偵測該病毒株。",
+   "priority": "中",
+   "timeframe": "1週",
+   "owner": "疾管署（建議：檢驗及疫苗研製中心）",
+   "rationale": "本事件病毒之分支與變異情形未公布",
+   "source_ids": [
+    "S5"
+   ]
+  },
+  {
+   "id": "A7",
+   "category": "風險溝通",
+   "text": "主動對外說明：MERS 非新病毒、社區無持續人傳人、我國無病例及已採取之措施；提醒赴新疆民眾避免接觸駱駝、非必要避免前往當地醫療院所，返國 14 天內有症狀應戴口罩就醫並告知旅遊史。",
+   "priority": "中",
+   "timeframe": "24小時",
+   "owner": "疾管署（建議：公關室）",
+   "rationale": "近期已有網傳「新病毒」之疑慮，及早說明可避免恐慌",
+   "source_ids": [
+    "S11",
+    "S6"
+   ]
+  },
+  {
+   "id": "A8",
+   "category": "跨部會與國際合作",
+   "text": "透過陸委會、海基會及臺商組織管道，向在新疆之國人與臺商傳遞防護與返臺就醫資訊。",
+   "priority": "中",
+   "timeframe": "1週",
+   "owner": "疾管署會同陸委會（建議）",
+   "rationale": "當地國人為最可能之暴露族群",
+   "source_ids": [
+    "S1"
+   ]
+  }
+ ],
+ "decision": {
+  "question": "在感染來源尚未公布之情況下，是否立即對中國新疆（烏魯木齊）發布 MERS 旅遊疫情建議並擴大醫界通報警覺？",
+  "options": [
+   {
+    "id": "D1",
+    "title": "維持現狀，待中方或 WHO 公布調查結果",
+    "description": "僅持續監測，暫不調整旅遊疫情建議與通報警覺範圍。",
+    "pros": [
+     "避免在資訊不足時過度反應",
+     "不需額外資源"
+    ],
+    "cons": [
+     "若存在未掌握之傳播鏈，我國在資訊空窗期內無任何攔截機制",
+     "與 12/04 對卡達 2 例即列第一級之作法不一致",
+     "烏魯木齊歷時 17 天才確診，等待之代價可能是延遲辨識"
+    ],
+    "recommended": false,
+    "owner": "疾管署（建議：疫情中心）",
+    "timeframe": "1週"
+   },
+   {
+    "id": "D2",
+    "title": "查證＋致醫界通函＋新疆列第一級注意",
+    "description": "24 小時內經 IHR 管道查證並發布致醫界通函（A1、A3）；1 週內將新疆（烏魯木齊）列第一級注意並檢視通報定義（A4、A5）；同步對外說明（A7）。",
+    "pros": [
+     "以最低強度措施補上「新疆旅遊史不在警覺範圍」之缺口",
+     "與卡達之處理一致，易於對外說明",
+     "措施可逆：確認為個別境外移入且無新增後即可解除"
+    ],
+    "cons": [
+     "可能增加少數疑似通報與檢驗量",
+     "需訂定並追蹤解除條件"
+    ],
+    "recommended": true,
+    "owner": "疾管署（建議：疫情中心會同急性傳染病組、公關室）",
+    "timeframe": "24小時",
+    "resources": "致醫界通函 1 則、新聞稿 1 則、旅遊疫情建議公告 1 則；既有人力可支應"
+   },
+   {
+    "id": "D3",
+    "title": "新疆列第二級警示並對自當地入境者加強檢疫",
+    "description": "提升至第二級警示，對自新疆入境旅客實施主動健康監測。",
+    "pros": [
+     "在最壞情境下提供較強之攔截"
+    ],
+    "cons": [
+     "目前無續發或持續傳播之證據，強度與證據不相稱",
+     "WHO 未建議任何限制",
+     "可能引發不必要之恐慌"
+    ],
+    "recommended": false,
+    "owner": "疾管署（建議：疫情中心會同檢疫單位）",
+    "timeframe": "1週",
+    "resources": "檢疫人力與入境旅客追蹤量能"
+   }
+  ],
+  "recommendation_reason": "整體風險為低，但信心程度低，且關鍵不確定性（感染來源、是否有院內傳播）一旦往不利方向發展，後果為院內群聚。D2 之措施成本低、可逆，且直接處理我國唯一明顯之弱點——具新疆旅遊史之病人不會被聯想到 MERS。D3 待出現續發病例或確認當地有持續感染來源時再啟動。",
+  "triggers": [
+   {
+    "indicator": "烏魯木齊或中國其他地區出現新增 MERS 病例，或密切接觸者發病",
+    "direction": "升級",
+    "threshold": "任 1 例經官方或 WHO 證實",
+    "monitoring_source": "中國國家疾控局、新疆／烏魯木齊官方通報、WHO 疾病爆發新聞",
+    "current_status": "通報稱無新增（未經獨立證實）"
+   },
+   {
+    "indicator": "官方或 WHO 證實 3 例間有人傳人，或涉及醫療機構內傳播",
+    "direction": "升級",
+    "threshold": "經證實",
+    "monitoring_source": "WHO 疾病爆發新聞、官方通報",
+    "current_status": "未公布"
+   },
+   {
+    "indicator": "當地駱駝或其他動物檢出 MERS-CoV",
+    "direction": "升級",
+    "threshold": "經證實",
+    "monitoring_source": "官方通報、WOAH、文獻",
+    "current_status": "未公布；既往文獻新疆雙峰駱駝血清陰性"
+   },
+   {
+    "indicator": "我國通報具新疆旅遊史之 MERS 疑似個案",
+    "direction": "升級",
+    "threshold": "檢驗陽性 1 例",
+    "monitoring_source": "法定傳染病通報",
+    "current_status": "無"
+   },
+   {
+    "indicator": "感染來源確認為境外（中東）移入，且最後一例隔離後滿 28 天（2 個最長潛伏期）無新增",
+    "direction": "降級",
+    "threshold": "兩項皆成立",
+    "monitoring_source": "WHO 疾病爆發新聞、官方通報",
+    "current_status": "感染來源未公布"
+   }
+  ]
+ },
+ "limitations": [
+  "事件事實僅有單一市級官方通報；媒體報導均轉述該通報，WHO 與中國國家級機關截至資料截止時間無獨立說明。新華社、路透社等報導僅取得搜尋摘要。",
+  "通報未提供感染來源、旅遊史、動物接觸史、3 例間之關聯、各例發病日、密切接觸者人數及病毒基因資訊；本報告對這些事項之敘述均為推論並已標示。",
+  "本評估於事件公布當日完成，資訊仍在發展，結論可能隨調查結果大幅改變；建議 1 週內或任一觸發指標出現時再評估。",
+  "我國現行 MERS 通報定義之流行地區清單、臺灣與新疆間之旅運量、在當地之國人人數、我國駱駝飼養與輸入情形均未取得。",
+  "新疆駱駝之血清學資料僅取得文獻之搜尋摘要，且為 2020 年發表，不代表現況。",
+  "ECDC 演算法之是／否提問較粗略；WHO 2012 矩陣之可能性與後果為評估者依其表 7、表 8 定義所作判斷。",
+  "本評估依現有資訊判定，將視新增實證適時調整。"
+ ]
+}
