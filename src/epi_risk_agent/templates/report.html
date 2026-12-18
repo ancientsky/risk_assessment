@@ -59,6 +59,24 @@
 </div>
 
 <main id="main" class="wrap">
+<section class="print-cover" aria-hidden="true">
+  <div class="pc-kicker">疫情新聞查證與快速風險評估報告</div>
+  <div class="pc-title">{{ a.report_title }}</div>
+  <div class="pc-event">{{ a.event.title }}</div>
+  <dl class="pc-meta">
+    <div><dt>地點</dt><dd>{{ a.event.event_location }}</dd></div>
+    <div><dt>危害</dt><dd>{{ a.event.hazard }}</dd></div>
+    <div><dt>資料截止</dt><dd>{{ fmt_dt(a.data_cutoff) }}</dd></div>
+    <div><dt>建議再評估</dt><dd>{{ a.reassessment_date }}</dd></div>
+  </dl>
+  <div class="pc-level">
+    <div class="pc-level-label">我國整體風險（綜合等級）</div>
+    {{ level_badge(au.overall_computed_level, "lv-xl") }}
+    {% if au.synthesis %}<div class="pc-compact">{{ au.synthesis.compact }}</div>{% endif %}
+    <div class="pc-conf">信心程度：{{ au.overall_confidence }}</div>
+  </div>
+  <div class="pc-disclaimer">本報告為 AI 產生之草稿，尚未經流行病學專業人員審閱，不得逕作為正式決策依據。</div>
+</section>
 <h1 class="report-title">{{ a.report_title }}</h1>
 <p class="meta-line">事件：{{ a.event.title }}｜地點：{{ a.event.event_location }}｜危害：{{ a.event.hazard }}</p>
 

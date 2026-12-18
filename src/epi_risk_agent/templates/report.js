@@ -32,6 +32,8 @@
   });
   window.addEventListener("afterprint", function () { reopened.forEach(function (d) { d.open = false; }); reopened = []; });
   if ($("printBtn")) $("printBtn").addEventListener("click", function () { window.print(); });
+  /* headless PDF export opens the page with "#print": beforeprint does not fire there */
+  if (location.hash === "#print") document.querySelectorAll("details:not([open])").forEach(function (d) { d.open = true; });
 
   /* ---------- tooltip --------------------------------------------------- */
   var tip = $("tip");

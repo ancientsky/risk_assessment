@@ -17,3 +17,8 @@ def example_data() -> dict:
 def data(example_data) -> dict:
     """A fresh deep copy of the worked example that tests may mutate."""
     return copy.deepcopy(example_data)
+
+
+@pytest.fixture(scope="session")
+def example_path() -> Path:
+    return EXAMPLE

@@ -83,7 +83,8 @@ epi-risk render   examples/<事件>/assessment.json -o examples/<事件>/report.
 ```bash
 epi-risk validate assessment.json            # 檢核：錯誤→結束碼 1；不符 schema→2
 epi-risk validate assessment.json --write-audit audited.json
-epi-risk render assessment.json -o report.html
+epi-risk render assessment.json -o report.html          # 互動式 HTML
+epi-risk render assessment.json -o report.html --pdf    # 另輸出 A4 PDF（report.pdf）
 epi-risk serve --port 8765                   # 本機網頁介面：上傳檔案／貼上文字或網址 → 進度 → 報告
 ```
 
@@ -152,3 +153,10 @@ API 管線以模擬（mock）客戶端測試，涵蓋請求參數、`pause_turn`
 - 網路查證品質取決於可取得之來源；查不到的資訊會標示「無法證實」或列入限制，不會補造。
 - 主責單位為建議，需依實際組織分工調整。
 - API 完整流程尚未以真實 API 金鑰端對端執行過（開發環境無金鑰），僅以模擬客戶端測試。
+
+## PDF 輸出
+
+`render` 與 `assess` 加上 `--pdf` 會另外輸出 A4 PDF（預設與 HTML 同名，亦可 `--pdf 路徑`）。PDF 含封面（事件、綜合等級、資料截止時間）、頁碼與頁尾草稿標示，摺疊內容會自動展開；互動功能（試算、篩選）不列入。
+
+- 需本機有 Chrome、Chromium 或 Edge 其一；找不到時以環境變數 `EPI_RISK_CHROME` 指定執行檔。
+- 不新增 Python 相依套件；沒有瀏覽器時，也可開啟 HTML 報告後按「列印／存 PDF」。

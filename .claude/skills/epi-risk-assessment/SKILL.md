@@ -46,7 +46,7 @@ description: 對使用者提供的疫情新聞（文字、PDF、網址或圖片�
 ### 步驟 5：驗證與產出
 ```bash
 epi-risk validate examples/<事件代稱>/assessment.json
-epi-risk render   examples/<事件代稱>/assessment.json -o examples/<事件代稱>/report.html
+epi-risk render   examples/<事件代稱>/assessment.json -o examples/<事件代稱>/report.html --pdf
 ```
 - `validate` 有「錯誤」時必須修正（例如引用不存在的來源、「已證實」缺獨立來源）。
 - 「警告」逐一檢視：屬實際資料缺口者（如未引證之資料缺口說明）可保留並於限制中說明。

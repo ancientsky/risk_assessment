@@ -416,7 +416,25 @@ select { font: inherit; font-size: 0.92rem; color: var(--ink); background: var(-
 
 /* ---------- print (A4) ----------------------------------------------- */
 @page { size: A4; margin: 14mm 12mm; }
+.print-cover { display: none; }
+@page { size: A4; margin: 16mm 14mm 18mm;
+  @bottom-left { content: "疫情風險評估報告｜AI 草稿・待審"; font: 8pt system-ui, -apple-system, "Segoe UI", "Noto Sans TC", "Noto Sans CJK TC", "PingFang TC", "Microsoft JhengHei", sans-serif; color: #666; }
+  @bottom-right { content: counter(page) " / " counter(pages); font: 8pt system-ui, -apple-system, "Segoe UI", "Noto Sans TC", sans-serif; color: #666; }
+}
+@page :first { @bottom-left { content: ""; } @bottom-right { content: ""; } }
 @media print {
+  .print-cover { display: flex; flex-direction: column; justify-content: center; min-height: 225mm; break-after: page; padding: 0 6mm; }
+  .pc-kicker { font-size: 11pt; letter-spacing: .12em; color: #1c5cab; border-top: 3pt solid #1c5cab; padding-top: 5mm; }
+  .pc-title { font-size: 25pt; font-weight: 700; line-height: 1.3; margin: 8mm 0 4mm; }
+  .pc-event { font-size: 13pt; color: #333; margin-bottom: 10mm; }
+  .pc-meta { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm 10mm; margin: 0 0 12mm; }
+  .pc-meta dt { font-size: 8.5pt; color: #666; } .pc-meta dd { margin: 0; font-size: 11pt; }
+  .pc-level { border: 1pt solid #bbb; border-radius: 3mm; padding: 6mm; }
+  .pc-level-label { font-size: 9.5pt; color: #555; margin-bottom: 3mm; }
+  .pc-compact { font-size: 10pt; margin-top: 4mm; } .pc-conf { font-size: 10pt; color: #333; margin-top: 1.5mm; }
+  .pc-disclaimer { margin-top: 12mm; font-size: 9.5pt; border-left: 3pt solid #b26a00; padding: 2mm 4mm; background: #fff6dc; }
+  details::details-content { content-visibility: visible; display: block; }
+  .wrap > .disclaimer { display: none; }
   :root, :root[data-theme="dark"] {
     color-scheme: light;
     --page: #fff; --surface: #fff; --surface-2: #f4f4f2; --ink: #000; --ink-2: #333; --muted: #555;
@@ -496,6 +514,23 @@ select { font: inherit; font-size: 0.92rem; color: var(--ink); background: var(-
 </div>
 
 <main id="main" class="wrap">
+<section class="print-cover" aria-hidden="true">
+  <div class="pc-kicker">疫情新聞查證與快速風險評估報告</div>
+  <div class="pc-title">美國麻疹疫情與孕婦感染病例：新聞查證與我國快速風險評估</div>
+  <div class="pc-event">美國麻疹恢復地方性流行，2025 年以來逾百名孕婦感染</div>
+  <dl class="pc-meta">
+    <div><dt>地點</dt><dd>美國（以賓州為主）</dd></div>
+    <div><dt>危害</dt><dd>麻疹病毒（Measles virus）</dd></div>
+    <div><dt>資料截止</dt><dd>2026-11-19 14:05（UTC+08:00）</dd></div>
+    <div><dt>建議再評估</dt><dd>2026-12-17</dd></div>
+  </dl>
+  <div class="pc-level">
+    <div class="pc-level-label">我國整體風險（綜合等級）</div>
+    <span class="lv lv-low lv-xl"><svg class="ic" aria-hidden="true"><use href="#lvicon-low"/></svg><span>低</span></span>
+<div class="pc-compact">ECDC 低｜WHO 低｜文章式判斷 低｜審慎上限 中</div>    <div class="pc-conf">信心程度：中</div>
+  </div>
+  <div class="pc-disclaimer">本報告為 AI 產生之草稿，尚未經流行病學專業人員審閱，不得逕作為正式決策依據。</div>
+</section>
 <h1 class="report-title">美國麻疹疫情與孕婦感染病例：新聞查證與我國快速風險評估</h1>
 <p class="meta-line">事件：美國麻疹恢復地方性流行，2025 年以來逾百名孕婦感染｜地點：美國（以賓州為主）｜危害：麻疹病毒（Measles virus）</p>
 
@@ -1710,6 +1745,8 @@ select { font: inherit; font-size: 0.92rem; color: var(--ink); background: var(-
   });
   window.addEventListener("afterprint", function () { reopened.forEach(function (d) { d.open = false; }); reopened = []; });
   if ($("printBtn")) $("printBtn").addEventListener("click", function () { window.print(); });
+  /* headless PDF export opens the page with "#print": beforeprint does not fire there */
+  if (location.hash === "#print") document.querySelectorAll("details:not([open])").forEach(function (d) { d.open = true; });
 
   /* ---------- tooltip --------------------------------------------------- */
   var tip = $("tip");

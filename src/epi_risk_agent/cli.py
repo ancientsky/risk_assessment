@@ -46,6 +46,22 @@ def cmd_validate(args: argparse.Namespace) -> int:
     return 1 if n_err else 0
 
 
+def _maybe_pdf(args: argparse.Namespace) -> int:
+    """Write the PDF next to the HTML when --pdf was given. Returns 0, or 3 on failure."""
+    if getattr(args, "pdf", None) is None:
+        return 0
+    from .pdf import PdfError, html_to_pdf
+
+    target = args.pdf or str(Path(args.output).with_suffix(".pdf"))
+    try:
+        html_to_pdf(args.output, target)
+    except PdfError as e:
+        print(f"PDF 輸出失敗：{e}", file=sys.stderr)
+        return 3
+    print(f"已產出 PDF：{target}")
+    return 0
+
+
 def cmd_render(args: argparse.Namespace) -> int:
     try:
         a = load_assessment(args.assessment)
@@ -56,7 +72,8 @@ def cmd_render(args: argparse.Namespace) -> int:
     Path(args.output).write_text(render_html(a), encoding="utf-8")
     n_err = _print_issues(apply_audit(a))
     print(f"已產出報告：{args.output}")
-    return 1 if (n_err and args.strict) else 0
+    pdf_rc = _maybe_pdf(args)
+    return 1 if (n_err and args.strict) else pdf_rc
 
 
 def cmd_assess(args: argparse.Namespace) -> int:
@@ -93,7 +110,7 @@ def cmd_assess(args: argparse.Namespace) -> int:
     log_path.write_text(json.dumps(result.log, ensure_ascii=False, indent=1, default=str), encoding="utf-8")
     _print_issues(result.assessment)
     print(f"已產出：{out}（評估 JSON：{json_path}；執行紀錄：{log_path}）")
-    return 0
+    return _maybe_pdf(args)
 
 
 def cmd_serve(args: argparse.Namespace) -> int:
@@ -114,6 +131,7 @@ def build_parser() -> argparse.ArgumentParser:
     a.add_argument("--model", help="模型（預設環境變數 EPI_RISK_MODEL 或 claude-opus-5-5）")
     a.add_argument("--effort", choices=["low", "medium", "high", "xhigh", "max"], help="推理強度（預設 high）")
     a.add_argument("--allowed-domains", help="限制網路搜尋網域，逗號分隔")
+    a.add_argument("--pdf", nargs="?", const="", metavar="路徑", help="同時輸出 A4 PDF（省略路徑則與 HTML 同名 .pdf）")
     a.add_argument("--no-fallbacks", action="store_true", help="停用伺服器端拒答備援模型")
     a.add_argument("--no-structured-output", action="store_true", help="不使用結構化輸出（改以提示詞要求 JSON）")
     a.set_defaults(func=cmd_assess)
@@ -122,6 +140,7 @@ def build_parser() -> argparse.ArgumentParser:
     r.add_argument("assessment")
     r.add_argument("-o", "--output", default="report.html")
     r.add_argument("--strict", action="store_true", help="檢核有錯誤時回傳非零結束碼")
+    r.add_argument("--pdf", nargs="?", const="", metavar="路徑", help="同時輸出 A4 PDF（省略路徑則與 HTML 同名 .pdf；需本機有 Chrome／Chromium／Edge）")
     r.set_defaults(func=cmd_render)
 
     v = sub.add_parser("validate", help="驗證評估 JSON 並列出檢核結果（有錯誤時結束碼 1，schema 不符為 2）")
